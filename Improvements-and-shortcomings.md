@@ -6,6 +6,9 @@
 
 ## improvements: 
 
+- if a docker template gets updated - auto update it in this repo
+- if a new config file is exported - auto update it in this repo
+
 - how to monitor data usage >.< -- https://customer.xfinity.com/MyServices/Internet/UsageMeter
 
 - create alerts when there's an outage in my zip -- https://www.xfinity.com/support/status-map/
