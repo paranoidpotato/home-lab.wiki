@@ -1,0 +1,1 @@
+Windows, macOS, Unraid, dockers.
