@@ -1,0 +1,1 @@
+Config settings for each docker app
