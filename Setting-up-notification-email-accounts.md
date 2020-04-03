@@ -1,0 +1,5 @@
+- disable all privacy settings
+- add MFA
+- add app password
+- setup forwarding to primary account
+- setup filters & labels on primary account
