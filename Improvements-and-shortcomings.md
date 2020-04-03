@@ -1,10 +1,10 @@
-# - software, hardware, configs
+# software, hardware, configs
 
-## - shortcomings:
+## shortcomings:
 
 - sonarr/radarr rename failure (especially on anime)
 
-## - improvements: 
+## improvements: 
 
 - how to monitor data usage >.< -- https://customer.xfinity.com/MyServices/Internet/UsageMeter
 
@@ -15,3 +15,5 @@
 - surveillance cameras -- on own dmz
 
 - IOT things -- on own dmz, no internet access
+
+- 10GbE switch
