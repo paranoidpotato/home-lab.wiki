@@ -1,4 +1,10 @@
-- software, hardware, configs
+# - software, hardware, configs
+
+## - shortcomings:
+
+- sonarr/radarr rename failure (especially on anime)
+
+## - improvements: 
 
 - how to monitor data usage >.< -- https://customer.xfinity.com/MyServices/Internet/UsageMeter
 
