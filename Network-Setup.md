@@ -1,6 +1,6 @@
-pfSense
+- pfSense
+- Ubiquiti
 
-access points
-
-diagram
+**diagram**
+[imgs here]
 
