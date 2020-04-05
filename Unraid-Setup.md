@@ -1,5 +1,4 @@
 ### Server Hardware List
-https://pcpartpicker.com/user/Stiev0Kniev0/saved/B96HBm
 [PCPartPicker Part List](https://pcpartpicker.com/list/F3kVwh)
 
 **config steps in unraid**
