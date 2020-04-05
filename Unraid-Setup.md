@@ -15,7 +15,7 @@ Type|Item
 **Power Supply** | SeaSonic PRIME Ultra Titanium 650W 80+ Titanium ATX Power Supply
 
 ### Unraid Config
-- Dashboard - n/a?
+- Dashboard - n/a
 - Main Disk Assignments
 ![main-disks](https://user-images.githubusercontent.com/9578875/78508245-db5fdf00-774a-11ea-8f81-65f7740767f2.PNG)
 - - **Individual disk settings** 
