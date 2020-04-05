@@ -1,24 +1,24 @@
 #### [Home](https://github.com/aesser11/home-lab/wiki)
 #### [Unraid Setup](https://github.com/aesser11/home-lab/wiki/Unraid-Setup)
 * [Plugins](https://github.com/aesser11/home-lab/wiki/Plugins)
-* [Boinc](https://github.com/aesser11/home-lab/wiki/Boinc)<br>
-* [Jackett](https://github.com/aesser11/home-lab/wiki/Jackett)<br>
-* [Ombi](https://github.com/aesser11/home-lab/wiki/Ombi)<br>
-* [Plex](https://github.com/aesser11/home-lab/wiki/Plex)<br>
-* [Radarr](https://github.com/aesser11/home-lab/wiki/Radarr)<br>
-* [Sonarr](https://github.com/aesser11/home-lab/wiki/Sonarr)<br>
-* [Transmission](https://github.com/aesser11/home-lab/wiki/Transmission)<br>
-* [Unifi](https://github.com/aesser11/home-lab/wiki/Unifi)<br>
-* [Gmail Notifiers](https://github.com/aesser11/home-lab/wiki/Gmail-Notifiers)<br>
-#### [Network](https://github.com/aesser11/home-lab/wiki/Network)<br>
-* [pfSense](https://github.com/aesser11/home-lab/wiki/pfSense)<br>
-* [Ubiquiti](https://github.com/aesser11/home-lab/wiki/Ubiquiti)<br>
-* [10GbE](https://github.com/aesser11/home-lab/wiki/10GbE)<br>
-#### [Reimaging](https://github.com/aesser11/home-lab/wiki/Reimaging)<br>
-* [HTPC](https://github.com/aesser11/home-lab/wiki/HTPC)<br>
-#### [**TeamViewer**](https://github.com/aesser11/home-lab/wiki/TeamViewer)<br>
-#### [**Archive Docs**](https://github.com/aesser11/home-lab/wiki/Archive-Docs)<br>
-#### [**Improvements**](https://github.com/aesser11/home-lab/wiki/Improvements)<br>
-#### **Bold Title** <br>
-* [Link Text](https://github.com/aesser11/home-lab/wiki/)<br> 
-* [Link Text](https://github.com/aesser11/home-lab/wiki/)<br> 
+* [Boinc](https://github.com/aesser11/home-lab/wiki/Boinc)
+* [Jackett](https://github.com/aesser11/home-lab/wiki/Jackett)
+* [Ombi](https://github.com/aesser11/home-lab/wiki/Ombi)
+* [Plex](https://github.com/aesser11/home-lab/wiki/Plex)
+* [Radarr](https://github.com/aesser11/home-lab/wiki/Radarr)
+* [Sonarr](https://github.com/aesser11/home-lab/wiki/Sonarr)
+* [Transmission](https://github.com/aesser11/home-lab/wiki/Transmission)
+* [Unifi](https://github.com/aesser11/home-lab/wiki/Unifi)
+* [Gmail Notifiers](https://github.com/aesser11/home-lab/wiki/Gmail-Notifiers)
+#### [Network](https://github.com/aesser11/home-lab/wiki/Network)
+* [pfSense](https://github.com/aesser11/home-lab/wiki/pfSense)
+* [Ubiquiti](https://github.com/aesser11/home-lab/wiki/Ubiquiti)
+* [10GbE](https://github.com/aesser11/home-lab/wiki/10GbE)
+#### [Reimaging](https://github.com/aesser11/home-lab/wiki/Reimaging)
+* [HTPC](https://github.com/aesser11/home-lab/wiki/HTPC)
+#### [**TeamViewer**](https://github.com/aesser11/home-lab/wiki/TeamViewer)
+#### [**Archive Docs**](https://github.com/aesser11/home-lab/wiki/Archive-Docs)
+#### [**Improvements**](https://github.com/aesser11/home-lab/wiki/Improvements)
+#### **Bold Title** 
+* [Link Text](https://github.com/aesser11/home-lab/wiki/) 
+* [Link Text](https://github.com/aesser11/home-lab/wiki/) 
