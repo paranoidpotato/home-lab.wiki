@@ -1,7 +1,6 @@
 [**Home**](https://github.com/aesser11/home-lab/wiki)<br>
 [**Unraid Setup**](https://github.com/aesser11/home-lab/wiki/Unraid-Setup)<br>
 [-Plugins](https://github.com/aesser11/home-lab/wiki/Plugins)<br>
-[-Docker Apps](https://github.com/aesser11/home-lab/wiki/Docker-Apps)<br>
 [-Boinc](https://github.com/aesser11/home-lab/wiki/)<br>
 [-Jackett](https://github.com/aesser11/home-lab/wiki/)<br>
 [-Ombi](https://github.com/aesser11/home-lab/wiki/)<br>
