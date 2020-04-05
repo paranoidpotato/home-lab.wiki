@@ -1,5 +1,4 @@
 [**Home**](https://github.com/aesser11/home-lab/wiki)<br>
-<br>
 [**Unraid Setup**](https://github.com/aesser11/home-lab/wiki/Unraid-Setup)<br>
 - [Plugins](https://github.com/aesser11/home-lab/wiki/Plugins)<br>
 - [Boinc](https://github.com/aesser11/home-lab/wiki/Boinc)<br>
