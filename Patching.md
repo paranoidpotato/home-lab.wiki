@@ -1,5 +1,7 @@
 ### Firmware
 - apc ups
+- firewall bios
+- unifi access point
 - poweredge idrac
 - poweredge bios
 - supermicro ipmi
@@ -7,8 +9,6 @@
 - desktop bios and driver links/list
 - abbeys desktop bios and driver links/list
 - htpc bios and driver links/list
-- firewall bios
-- unifi access point
 
 ### Apps
 - ensure auto-updates are disabled in every docker app
