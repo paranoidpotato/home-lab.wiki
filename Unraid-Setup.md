@@ -19,7 +19,7 @@ Type|Item
 - main -- individual disk/array settings partiy 1, 2, disk 1-x, cache
 - shares
 - users -- permissions
-- SETTINGS -> link to settings section below
+- [Settings](https://github.com/aesser11/home-lab/wiki/Unraid-Setup#settings)
 - plugins -> link to plugins page
 - docker -> (template config location) - link to docker apps page
 - tools
