@@ -27,7 +27,7 @@ Type|Item
 - Users (no share permissions for svc accounts, hackerman rw to all)
 - [Settings](https://github.com/aesser11/home-lab/wiki/Unraid-Setup#settings)
 - [Plugins](https://github.com/aesser11/home-lab/wiki/Plugins)
-- [Docker](https://github.com/aesser11/home-lab/wiki/Docker-Apps)
+- Docker
 - Tools
 
 ### Settings
