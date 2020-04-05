@@ -26,3 +26,11 @@
 **Unraid Future Setups**
 - How to convert ssd array to BRTFS RAID 10 when adding 2 more drives.
 - How to replace parity drives with wd red pros
+
+**Docker**
+Template config location: boot/config/plugins/dockerMan/templates-user
+New docker apps to explore
+nessus unofficial
+jenkins
+nginx linuxserver
+nginx official
