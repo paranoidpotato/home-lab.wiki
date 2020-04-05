@@ -1,4 +1,4 @@
-- interface labels/diagram
-- rules
+- interface labels/diagram (OPT0 WAN, OPT1 LAN, OPT2 ServerDMZ, OPT3 n/a, OPT4, WLAN)
+- setup/config (rules, subnets, services (vpn, dhcp, dns)
+
 - references
-- setup/config
