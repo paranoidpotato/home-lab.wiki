@@ -1,0 +1,2 @@
+- access point
+- setup
