@@ -24,11 +24,11 @@ Type|Item
 - - Cache (temps, utilization threshold)
 - - Flash (share only to hackerman rw hidden, enable uefi boot)
 - Shares
-- Users (no share permissions, except hackerman rw to all?)
+- Users (no share permissions for svc accounts, hackerman rw to all)
 - [Settings](https://github.com/aesser11/home-lab/wiki/Unraid-Setup#settings)
 - [Plugins](https://github.com/aesser11/home-lab/wiki/Plugins)
 - [Docker](https://github.com/aesser11/home-lab/wiki/Docker-Apps)
-- tools
+- Tools
 
 ### Settings
 - ups, smtp notifications, reconstruct turbo write, array setup, network, more
