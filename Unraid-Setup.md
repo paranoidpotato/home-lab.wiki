@@ -22,7 +22,6 @@ Type|Item
 - [Settings](https://github.com/aesser11/home-lab/wiki/Unraid-Setup#settings)
 - [Plugins](https://github.com/aesser11/home-lab/wiki/Plugins)
 - [Docker](https://github.com/aesser11/home-lab/wiki/Docker-Apps)
-- - -> (docker template config location: .\flash\config\plugins\dockerMan\templates-user) - 
 - tools
 
 ### Settings
