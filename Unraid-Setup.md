@@ -20,8 +20,9 @@ Type|Item
 - shares
 - users -- permissions
 - [Settings](https://github.com/aesser11/home-lab/wiki/Unraid-Setup#settings)
-- plugins -> link to plugins page
-- docker -> (template config location) - link to docker apps page
+- [Plugins](https://github.com/aesser11/home-lab/wiki/Plugins)
+- [Docker](https://github.com/aesser11/home-lab/wiki/Docker-Apps)
+- - -> (docker template config location: .\flash\config\plugins\dockerMan\templates-user) - 
 - tools
 
 ### Settings
