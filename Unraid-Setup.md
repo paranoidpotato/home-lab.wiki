@@ -3,4 +3,4 @@
 - How to replace parity drives with wd red pros
 
 **config steps in unraid**
-- ups, smtp notifications, turbo write, array setup, network
+- ups, smtp notifications, turbo write, array setup, network, more
