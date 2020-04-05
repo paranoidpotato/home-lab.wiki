@@ -6,6 +6,6 @@
 [**Archive Docs**](https://github.com/aesser11/home-lab/wiki/Archive-Docs)<br>
 [**Improvements**](https://github.com/aesser11/home-lab/wiki/Improvements)<br>
 [**Reimaging**](https://github.com/aesser11/home-lab/wiki/Reimaging)<br>
-##### Bold Title
+#### Bold Title
 [-Link Text](https://github.com/aesser11/home-lab/wiki/)<br> 
 [-Link Text](https://github.com/aesser11/home-lab/wiki/)<br> 
