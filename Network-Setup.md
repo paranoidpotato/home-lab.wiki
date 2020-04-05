@@ -3,5 +3,5 @@
 * [Ubiquiti](https://github.com/aesser11/home-lab/wiki/Ubiquiti)<br>
 ***
 **Diagram**
-[imgs here]
-
+* [imgs here]
+* [include in-wall wiring]
