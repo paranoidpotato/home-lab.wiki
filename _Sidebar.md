@@ -2,7 +2,7 @@
 [**Unraid Setup**](https://github.com/aesser11/home-lab/wiki/Unraid-Setup)<br>
 [-Plugins](https://github.com/aesser11/home-lab/wiki/Plugins)<br>
 [-Docker Apps](https://github.com/aesser11/home-lab/wiki/Docker-Apps)<br>
-[-Email Notifications](https://github.com/aesser11/home-lab/wiki/Email-Notifications)<br>
+[-Gmail Notifiers](https://github.com/aesser11/home-lab/wiki/Gmail-Notifiers)<br>
 [**Network**](https://github.com/aesser11/home-lab/wiki/Network)<br>
 [-pfSense](https://github.com/aesser11/home-lab/wiki/pfSense)<br>
 [-Ubiquiti](https://github.com/aesser11/home-lab/wiki/Ubiquiti)<br>
