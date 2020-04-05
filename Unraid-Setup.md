@@ -30,12 +30,30 @@ Type|Item
 - Tools ![config-img-here]()
 
 ### Settings
+**System Settings**
+- CPU Pinning ![config-img-here]()
+- Date and Time ![config-img-here]()
+- Disk Settings (note reconstruct turbo write) ![config-img-here]()
+- Docker ![config-img-here]()
+- Identification ![config-img-here]()
+- Management Access ![config-img-here]()
+- Network Settings ![config-img-here]()
+- Global Share Settings ![config-img-here]()
+- UPS Settings ![config-img-here]()
+- VM Manager ![config-img-here]()
+- 
+**Network Services**
+- AFP ![config-img-here]()
+- NFS ![config-img-here]()
+- SMB ![config-img-here]()
+- FTP Server ![config-img-here]()
+- Syslog Server ![config-img-here]()
+- 
+**User Preferences**
+- Confirmations ![config-img-here]()
+- Display Settings ![config-img-here]()
+- Notification Settings ![config-img-here]()
+- Scheduler ![config-img-here]()
 
-
-
-- ups [config-img-here]()
-- smtp notifications
-, reconstruct turbo write
-, array setup, 
-network,
- more
+**User Utilities**
+- n/a
