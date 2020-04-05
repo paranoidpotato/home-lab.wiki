@@ -16,7 +16,8 @@ Type|Item
 
 **config steps in unraid**
 - dashboard
-- main -- individual disk/array settings partiy 1, 2, disk 1-x, cache
+- Main 
+-- Disk assignment image -- individual disk/array settings parity 1, 2, disk 1-x, cache
 - shares
 - users -- permissions
 - [Settings](https://github.com/aesser11/home-lab/wiki/Unraid-Setup#settings)
