@@ -6,7 +6,7 @@ Type|Item
 **CPU** | Intel Xeon E5-2650L V4 1.7 GHz 14-Core Processor
 **CPU Cooler** | Noctua NH-U9DXi4 37.8 CFM CPU Cooler
 **Motherboard**| SuperMicro X10SRL-F LGA2011-3 Motherboard
-**Memory**| Micron 32GB (4x8GB) DDR4-2400 ECC REG DIMM - Micron MTA9ASF1G72PZ-2G3B1
+**Memory**| Micron 32GB (4x8GB) DDR4-2400 ECC REG DIMM - MTA9ASF1G72PZ-2G3B1
 **Storage**| LSI 9305-24i SAS HBA
 **Storage**| SanDisk 16GB Ultra Fit USB 3.1 Flash Drive - SDCZ430-016G-G46
 **Storage** | x2 Seagate IronWolf NAS 960 GB 2.5" Solid State Drive
