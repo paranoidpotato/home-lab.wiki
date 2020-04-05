@@ -1,6 +1,6 @@
-#### [Home](https://github.com/aesser11/home-lab/wiki)<br>
-#### [Unraid Setup](https://github.com/aesser11/home-lab/wiki/Unraid-Setup)<br>
-* [Plugins](https://github.com/aesser11/home-lab/wiki/Plugins)<br>
+#### [Home](https://github.com/aesser11/home-lab/wiki)
+#### [Unraid Setup](https://github.com/aesser11/home-lab/wiki/Unraid-Setup)
+* [Plugins](https://github.com/aesser11/home-lab/wiki/Plugins)
 * [Boinc](https://github.com/aesser11/home-lab/wiki/Boinc)<br>
 * [Jackett](https://github.com/aesser11/home-lab/wiki/Jackett)<br>
 * [Ombi](https://github.com/aesser11/home-lab/wiki/Ombi)<br>
