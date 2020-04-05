@@ -1,5 +1,9 @@
 [**Home**](https://github.com/aesser11/home-lab/wiki)<br>
-[**Network Setup**](https://github.com/aesser11/home-lab/wiki/Network-Setup)<br>
+[**Unraid Setup**](https://github.com/aesser11/home-lab/wiki/Unraid-Setup)<br>
+[-Plugins](https://github.com/aesser11/home-lab/wiki/Plugins)<br>
+[-Docker Apps](https://github.com/aesser11/home-lab/wiki/Docker-Apps)<br>
+[-Email Notifications](https://github.com/aesser11/home-lab/wiki/Email-Notifications)<br>
+[**Network**](https://github.com/aesser11/home-lab/wiki/Network)<br>
 [-pfSense](https://github.com/aesser11/home-lab/wiki/pfSense)<br>
 [-Ubiquiti](https://github.com/aesser11/home-lab/wiki/Ubiquiti)<br>
 [-10GbE](https://github.com/aesser11/home-lab/wiki/10GbE)<br>
