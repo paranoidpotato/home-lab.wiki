@@ -2,9 +2,9 @@
 **Windows Desktop**
 - Static IP config
 - Driver config (jumbo frames etc...)
-####Unraid Server
+#### Unraid Server
 - Static IP config
 - MTU 9000
-####references
+#### References
 - LTT video
 - Spreadsheet network map
