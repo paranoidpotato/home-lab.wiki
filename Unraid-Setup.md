@@ -16,7 +16,7 @@ Type|Item
 
 **config steps in unraid**
 - Dashboard - n/a?
-- Main Disk assignment image
+- Main Disk Assignments
 ![main-disks](https://user-images.githubusercontent.com/9578875/78508245-db5fdf00-774a-11ea-8f81-65f7740767f2.PNG)
 - - **Individual disk settings** 
 - - Parity (temps)
