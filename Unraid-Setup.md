@@ -12,7 +12,7 @@ Type|Item
 **Storage** | x2 Seagate IronWolf NAS 960 GB 2.5" Solid State Drive
 **Storage** | x8 Western Digital Red 3 TB 3.5" 5400RPM Internal Hard Drive
 **Case**| SuperMicro 846A 4U Rack Mount Chassis
-**Power Supply** | SeaSonic PRIME Ultra Titanium 650 W 80+ Titanium ATX Power Supply
+**Power Supply** | SeaSonic PRIME Ultra Titanium 650W 80+ Titanium ATX Power Supply
 
 **config steps in unraid**
 - dashboard
