@@ -15,15 +15,20 @@ Type|Item
 **Power Supply** | SeaSonic PRIME Ultra Titanium 650W 80+ Titanium ATX Power Supply
 
 **config steps in unraid**
-- dashboard
-- Main 
-- - Disk assignment image -- individual disk/array settings parity 1, 2, disk 1-x, cache
-- shares
-- users -- permissions
+- Dashboard - n/a?
+- Main Disk assignment image
+![main-disks](https://user-images.githubusercontent.com/9578875/78508245-db5fdf00-774a-11ea-8f81-65f7740767f2.PNG)
+- -**Individual disk settings** 
+- -Parity (temps)
+- -Disk x (temps, utilization threshold)
+- -Cache (temps, utilization threshold)
+- -Flash (share only to hackerman rw hidden, enable uefi boot)
+- Shares
+- Users (permissions)
 - [Settings](https://github.com/aesser11/home-lab/wiki/Unraid-Setup#settings)
 - [Plugins](https://github.com/aesser11/home-lab/wiki/Plugins)
 - [Docker](https://github.com/aesser11/home-lab/wiki/Docker-Apps)
 - tools
 
 ### Settings
-- ups, smtp notifications, turbo write, array setup, network, more
+- ups, smtp notifications, reconstruct turbo write, array setup, network, more
