@@ -14,7 +14,7 @@ Type|Item
 **Case**| SuperMicro 846A 4U Rack Mount Chassis
 **Power Supply** | SeaSonic PRIME Ultra Titanium 650W 80+ Titanium ATX Power Supply
 
-**config steps in unraid**
+### Unraid Config
 - Dashboard - n/a?
 - Main Disk Assignments
 ![main-disks](https://user-images.githubusercontent.com/9578875/78508245-db5fdf00-774a-11ea-8f81-65f7740767f2.PNG)
@@ -24,7 +24,7 @@ Type|Item
 - - Cache (temps, utilization threshold)
 - - Flash (share only to hackerman rw hidden, enable uefi boot)
 - Shares
-- Users (permissions)
+- Users (no share permissions, except hackerman rw to all?)
 - [Settings](https://github.com/aesser11/home-lab/wiki/Unraid-Setup#settings)
 - [Plugins](https://github.com/aesser11/home-lab/wiki/Plugins)
 - [Docker](https://github.com/aesser11/home-lab/wiki/Docker-Apps)
