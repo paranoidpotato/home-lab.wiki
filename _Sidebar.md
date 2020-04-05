@@ -1,4 +1,4 @@
-#### [**Home**](https://github.com/aesser11/home-lab/wiki)<br>
+#### [Home](https://github.com/aesser11/home-lab/wiki)<br>
 #### [Unraid Setup](https://github.com/aesser11/home-lab/wiki/Unraid-Setup)<br>
 * [Plugins](https://github.com/aesser11/home-lab/wiki/Plugins)<br>
 * [Boinc](https://github.com/aesser11/home-lab/wiki/Boinc)<br>
@@ -17,11 +17,8 @@
 #### [Reimaging](https://github.com/aesser11/home-lab/wiki/Reimaging)<br>
 * [HTPC](https://github.com/aesser11/home-lab/wiki/HTPC)<br>
 #### [**TeamViewer**](https://github.com/aesser11/home-lab/wiki/TeamViewer)<br>
-<br>
 #### [**Archive Docs**](https://github.com/aesser11/home-lab/wiki/Archive-Docs)<br>
-<br>
 #### [**Improvements**](https://github.com/aesser11/home-lab/wiki/Improvements)<br>
-<br>
 #### **Bold Title** <br>
 * [Link Text](https://github.com/aesser11/home-lab/wiki/)<br> 
 * [Link Text](https://github.com/aesser11/home-lab/wiki/)<br> 
