@@ -1,14 +1,14 @@
 [**Home**](https://github.com/aesser11/home-lab/wiki)<br>
 [**Unraid Setup**](https://github.com/aesser11/home-lab/wiki/Unraid-Setup)<br>
 [-Plugins](https://github.com/aesser11/home-lab/wiki/Plugins)<br>
-[-Boinc](https://github.com/aesser11/home-lab/wiki/)<br>
-[-Jackett](https://github.com/aesser11/home-lab/wiki/)<br>
-[-Ombi](https://github.com/aesser11/home-lab/wiki/)<br>
-[-Plex](https://github.com/aesser11/home-lab/wiki/)<br>
-[-Radarr](https://github.com/aesser11/home-lab/wiki/)<br>
-[-Sonarr](https://github.com/aesser11/home-lab/wiki/)<br>
-[-Transmission](https://github.com/aesser11/home-lab/wiki/)<br>
-[-Unifi](https://github.com/aesser11/home-lab/wiki/)<br>
+[-Boinc](https://github.com/aesser11/home-lab/wiki/Boinc)<br>
+[-Jackett](https://github.com/aesser11/home-lab/wiki/Jackett)<br>
+[-Ombi](https://github.com/aesser11/home-lab/wiki/Ombi)<br>
+[-Plex](https://github.com/aesser11/home-lab/wiki/Plex)<br>
+[-Radarr](https://github.com/aesser11/home-lab/wiki/Radarr)<br>
+[-Sonarr](https://github.com/aesser11/home-lab/wiki/Sonarr)<br>
+[-Transmission](https://github.com/aesser11/home-lab/wiki/Transmission)<br>
+[-Unifi](https://github.com/aesser11/home-lab/wiki/Unifi)<br>
 [-Gmail Notifiers](https://github.com/aesser11/home-lab/wiki/Gmail-Notifiers)<br>
 [**Network**](https://github.com/aesser11/home-lab/wiki/Network)<br>
 [-pfSense](https://github.com/aesser11/home-lab/wiki/pfSense)<br>
