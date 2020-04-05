@@ -7,7 +7,7 @@
 - users -- permissions
 - SETTINGS -> link to settings section below
 - plugins -> link to plugins page
-- docker -> config then link to docker apps page
+- docker -> (template config location) - link to docker apps page
 - tools
 
 ### Settings
