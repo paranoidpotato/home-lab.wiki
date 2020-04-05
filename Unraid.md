@@ -1,1 +1,0 @@
-- server hardware list
