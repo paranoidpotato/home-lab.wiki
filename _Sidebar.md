@@ -9,8 +9,8 @@
 * [Sonarr](https://github.com/aesser11/home-lab/wiki/Sonarr)<br>
 * [Transmission](https://github.com/aesser11/home-lab/wiki/Transmission)<br>
 * [Unifi](https://github.com/aesser11/home-lab/wiki/Unifi)<br>
-* [Gmail Notifiers](https://github.com/aesser11/home-lab/wiki/Gmail-Notifiers)<br><br>
-[**Network**](https://github.com/aesser11/home-lab/wiki/Network)<br>
+* [Gmail Notifiers](https://github.com/aesser11/home-lab/wiki/Gmail-Notifiers)<br>
+### [Network](https://github.com/aesser11/home-lab/wiki/Network)<br>
 * [pfSense](https://github.com/aesser11/home-lab/wiki/pfSense)<br>
 * [Ubiquiti](https://github.com/aesser11/home-lab/wiki/Ubiquiti)<br>
 * [10GbE](https://github.com/aesser11/home-lab/wiki/10GbE)<br>
