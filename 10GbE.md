@@ -1,5 +1,6 @@
-* How to wire up windows desktop to unraid server direct connections 10GbE to 10GbE
-**Windows Desktop**
+### How to wire up windows desktop to unraid server direct connections 10GbE to 10GbE
+***
+#### Windows Desktop
 - Static IP config
 - Driver config (jumbo frames etc...)
 #### Unraid Server
