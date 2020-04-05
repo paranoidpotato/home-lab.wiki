@@ -6,6 +6,8 @@
 
 ## improvements: 
 
+- disable intel AMT (active management technology) on all devices (part of management engine)
+
 - if a docker template gets updated - auto update it in this repo
 - if a new config file is exported - auto update it in this repo
 
