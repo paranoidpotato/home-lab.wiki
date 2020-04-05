@@ -1,6 +1,6 @@
 [**Clickable Title**](https://github.com/tidusjar/Ombi/wiki/Installation)<br>
-[-Docker Networking](https://github.com/tidusjar/Ombi/wiki/Docker-Containers)<br>
-[-Prerequisites](https://github.com/tidusjar/Ombi/wiki/Prerequisites)<br>
+[-Link Text](https://github.com/tidusjar/Ombi/wiki/Docker-Containers)<br>
+[-Link Text](https://github.com/tidusjar/Ombi/wiki/Prerequisites)<br>
 **Bold Title**<br> 
-[-API](https://github.com/tidusjar/Ombi/wiki/Api-Information)<br> 
-[-Building V4](https://github.com/tidusjar/Ombi/wiki/Building-V4)<br> 
+[-Link Text](https://github.com/tidusjar/Ombi/wiki/Api-Information)<br> 
+[-Link Text](https://github.com/tidusjar/Ombi/wiki/Building-V4)<br> 
