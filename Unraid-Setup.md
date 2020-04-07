@@ -14,7 +14,7 @@ Type|Item
 **Power Supply** | SeaSonic PRIME Ultra Titanium 650W 80+ Titanium ATX Power Supply
 
 * upgrade hdds to seagate exos, wd gold, or hitachi enterprise? - what capacity?
-* upgrade ssds to enterprise sas 12gbps seagate nytro, samsung, hitachi, others? - what capacity?
+* upgrade ssds to enterprise sas 12gbps seagate nytro, samsung, hitachi, others? - get 4 for raid 10 -- ~TB models.
 * compare speed, price, gotchas (like seagate's smart reporting format?), seagate nas drives come with data recovery for 2 years (neat).
 
 ### Unraid Config
