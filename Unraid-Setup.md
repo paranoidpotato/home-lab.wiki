@@ -13,8 +13,9 @@ Type|Item
 **Case**| SuperMicro 846A 4U Rack Mount Chassis
 **Power Supply** | SeaSonic PRIME Ultra Titanium 650W 80+ Titanium ATX Power Supply
 
-* upgrade hdds to seagate exos or wd gold, or hitachi enterprise? - what capacity?
+* upgrade hdds to seagate exos, wd gold, or hitachi enterprise? - what capacity?
 * upgrade ssds to enterprise sas 12gbps seagate nytro, samsung, hitachi, others? - what capacity?
+* compare speed, price, gotchas (like seagate's smart reporting format?), seagate nas drives come with data recovery for 2 years (neat).
 
 ### Unraid Config
 - Dashboard - n/a
