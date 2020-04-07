@@ -13,6 +13,9 @@ Type|Item
 **Case**| SuperMicro 846A 4U Rack Mount Chassis
 **Power Supply** | SeaSonic PRIME Ultra Titanium 650W 80+ Titanium ATX Power Supply
 
+* upgrade hdds to seagate exos or wd gold, or hitachi enterprise? - what capacity?
+* upgrade ssds to enterprise sas 12gbps seagate nytro, samsung, hitachi, others? - what capacity?
+
 ### Unraid Config
 - Dashboard - n/a
 - Main Disk Assignments
