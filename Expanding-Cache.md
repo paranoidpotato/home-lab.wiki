@@ -1,0 +1,1 @@
+Change cache from two drives in RAID 1 to four drives in RAID 10
