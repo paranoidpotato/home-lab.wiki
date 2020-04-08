@@ -20,5 +20,5 @@
 #### [**Archive Docs**](https://github.com/aesser11/home-lab/wiki/Archive-Docs)
 #### [**Improvements**](https://github.com/aesser11/home-lab/wiki/Improvements)
 #### **Unraid Tasks** 
-* [Add/Remove/Replace a Drive](https://github.com/aesser11/home-lab/wiki/) 
-* [Expanding Cache from RAID 1 to 10](https://github.com/aesser11/home-lab/wiki/) 
+* [Changing Drives](https://github.com/aesser11/home-lab/wiki/) 
+* [Expanding Cache](https://github.com/aesser11/home-lab/wiki/) 
