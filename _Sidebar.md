@@ -19,6 +19,6 @@
 #### [**TeamViewer**](https://github.com/aesser11/home-lab/wiki/TeamViewer)
 #### [**Archive Docs**](https://github.com/aesser11/home-lab/wiki/Archive-Docs)
 #### [**Improvements**](https://github.com/aesser11/home-lab/wiki/Improvements)
-#### **Bold Title** 
-* [Link Text](https://github.com/aesser11/home-lab/wiki/) 
-* [Link Text](https://github.com/aesser11/home-lab/wiki/) 
+#### **Unraid Tasks** 
+* [Add/Remove/Replace a Drive](https://github.com/aesser11/home-lab/wiki/) 
+* [Expanding Cache from RAID 1 to 10](https://github.com/aesser11/home-lab/wiki/) 
