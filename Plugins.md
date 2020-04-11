@@ -1,5 +1,9 @@
-- Unassigned devices plugin - Setup for backup drive 
+* Community Applications - https://forums.unraid.net/topic/38582-plug-in-community-applications/
+
+* Unassigned devices plugin - Setup for backup drive 
 link: https://forums.unraid.net/topic/44104-unassigned-devices-managing-disk-drives-and-remote-shares-outside-of-the-unraid-array/
 
-- Recycle bin plugin - setup in lieu of snapshots/shadow copies 
+* Recycle bin plugin - setup in lieu of snapshots/shadow copies 
 link: https://forums.unraid.net/topic/41044-recycle-bin-vfs-recycle-for-64-and-later-versions/
+
+
