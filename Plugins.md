@@ -10,7 +10,7 @@ link: https://forums.unraid.net/topic/44104-unassigned-devices-managing-disk-dri
 * Recycle bin plugin - setup in lieu of snapshots/shadow copies 
 link: https://forums.unraid.net/topic/41044-recycle-bin-vfs-recycle-for-64-and-later-versions/
 
-* CA Auto Update
+* CA Auto Update - https://forums.unraid.net/topic/51959-plugin-ca-application-auto-update/
 
 
 
