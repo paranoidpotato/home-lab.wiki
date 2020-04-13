@@ -7,7 +7,7 @@
 ## Improvements
 
 ### General
-- Disable intel AMT (active management technology) on all devices (part of management engine)
+- Disable intel AMT (active management technology) on all devices (part of management engine) -- does this affect ipmi feature?
 
 ### Network
 - how to monitor data usage >.< -- https://customer.xfinity.com/MyServices/Internet/UsageMeter
