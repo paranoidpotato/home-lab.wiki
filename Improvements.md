@@ -13,7 +13,7 @@
 - how to monitor data usage >.< -- https://customer.xfinity.com/MyServices/Internet/UsageMeter
 - create alerts when there's an outage in my zip -- https://www.xfinity.com/support/status-map/
 - build new firewall - custom 2u box? what sort of cpu/mobo/ram/ssd/psu/nic?
-- dumb switch replacement?
+- dumb switch upgrade - what could possibly be better?
 - simplify wifi? no vlan/dmz?
 - surveillance cameras -- on own dmz
 - IOT things -- on own dmz, no internet access
