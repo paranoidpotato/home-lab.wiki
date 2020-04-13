@@ -24,8 +24,7 @@
 - if a docker template gets updated - auto update the config backup to this repo
 - if a new config file is exported - auto update it in this repo
 
-* **hardware:**
-
+**Hardware:**
 * upgrade power supply to SeaSonic PRIME Ultra Titanium 650W 80+ Titanium ATX Power Supply - make sure 0db fan mode can be disabled - also enough for one pcie gpu and 4x nvme ssd, 24 hdd, hba, 100gbe, uber cpu, x8 fans.
 * upgrade hdds to seagate exos, wd gold, or wd/hgst enterprise (what about wd red pro or ironwolf pro in comparison?) - what capacity? downsides to hamr/smr/helium/etc...? seagates smart reporting format weird?
 * upgrade ssds to x4 samsung enterprise nvme - replace cache setup with x4 nvme ssds in raid 10, samsung dct 983 (or newer replacement)
