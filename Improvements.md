@@ -12,15 +12,16 @@
 ### Network
 - how to monitor data usage >.< -- https://customer.xfinity.com/MyServices/Internet/UsageMeter
 - create alerts when there's an outage in my zip -- https://www.xfinity.com/support/status-map/
-- build new firewall
+- build new firewall - custom 2u box? what sort of cpu/mobo/ram/ssd/psu/nic?
+- dumb switch replacement?
+- simplify wifi? no vlan/dmz?
 - surveillance cameras -- on own dmz
 - IOT things -- on own dmz, no internet access
-- 10GbE switch
 
 ### Unraid
-- How to convert ssd array to BRTFS RAID 10 - replace cache setup with x4 nvme ssds in raid 10, Samsung dct 983 (newer replacement)
-- How to replace parity drives, replace with enterprise Seagate exos x16, wd gold, wd hgst dc drives
-- if a docker template gets updated - auto update it in this repo
+- How to convert or replace ssd array to BRTFS RAID 10
+- How to replace parity drives
+- if a docker template gets updated - auto update the config backup to this repo
 - if a new config file is exported - auto update it in this repo
 
 ### Docker
