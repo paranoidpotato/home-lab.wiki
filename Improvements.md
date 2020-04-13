@@ -18,8 +18,8 @@
 - 10GbE switch
 
 ### Unraid
-- How to convert ssd array to BRTFS RAID 10 when adding 2 more drives
-- How to replace parity drives with wd red pros
+- How to convert ssd array to BRTFS RAID 10 - replace cache setup with x4 nvme ssds in raid 10, Samsung dct 983 (newer replacement)
+- How to replace parity drives, replace with enterprise Seagate exos x16, wd gold, wd hgst dc drives
 - if a docker template gets updated - auto update it in this repo
 - if a new config file is exported - auto update it in this repo
 
