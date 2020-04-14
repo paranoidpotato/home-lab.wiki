@@ -26,7 +26,7 @@
 
 **Hardware:**
 * upgrade power supply to SeaSonic PRIME Ultra Titanium 650W 80+ Titanium ATX Power Supply - make sure 0db fan mode can be disabled - also enough power for one pcie gpu and 4x nvme ssd, 24 hdd, hba, 100gbe, uber cpu, x8 fans.
-* upgrade hdds to dual actuator drives (currently only Seagate makes them and in 14TB - "Mach 2"). Smaller drives might be more ideal for faster array rebuild times... make sure Unraid supports these drives... Also lsi 9300 hbas do according to seagates spec page (double check at purchase time)... Current enterprise drives are at ~$0.23/GB - is seagates smart reporting format actually weird? (according to a redditor)...
+* upgrade hdds to WD Ultrastar HC510 HUH721008AL4200 8TB SAS 4Kn
 * upgrade cache ssds to x4 enterprise nvme in raid 10, make sure they have power loss protection
 * upgrade to mellanox 50GbE or 100GbE NIC (price depending) - (validate unraid support)
 * upgrade to threadripper - things to consider: no numa nodes, official ecc ram support, adequate cpu cooling, make sure enough pcie slots, ipmi, m.2 slots, amd vt-d and vt-x equivalent.
