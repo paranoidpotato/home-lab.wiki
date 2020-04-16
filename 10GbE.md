@@ -1,11 +1,10 @@
-### How to wire up windows desktop to unraid server direct connections 10GbE to 10GbE
-***
+### How to setup direct connection to desktop to server direct for 10GbE+
 #### Windows Desktop
-- Static IP config
-- Driver config (jumbo frames etc...)
+* Static IP config
+* Driver config (jumbo frames etc...)
 #### Unraid Server
-- Static IP config
-- MTU 9000
+* Static IP config
+* MTU 9000
 #### References
 * [LTT videos](https://www.youtube.com/user/LinusTechTips/search?query=10gb)
 * [LTT videos](https://www.youtube.com/user/LinusTechTips/search?query=10gb)
