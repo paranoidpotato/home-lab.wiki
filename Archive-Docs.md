@@ -1,5 +1,5 @@
-- Ubuntu server
+* Ubuntu server
 
-- FreeNAS server
+* FreeNAS server
 
-- old app arch
+* old app arch
