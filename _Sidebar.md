@@ -13,7 +13,7 @@
 #### [Network](https://github.com/aesser11/home-lab/wiki/Network)
 * [pfSense](https://github.com/aesser11/home-lab/wiki/pfSense)
 * [Ubiquiti](https://github.com/aesser11/home-lab/wiki/Ubiquiti)
-* [10GbE+](https://github.com/aesser11/home-lab/wiki/10GbE+)
+* [10GbE+](https://github.com/aesser11/home-lab/wiki/10GbE)
 #### [Reimaging](https://github.com/aesser11/home-lab/wiki/Reimaging)
 * [macOS](https://github.com/aesser11/home-lab/wiki/macOS)
 * [Windows 10](https://github.com/aesser11/home-lab/wiki/Windows-10)
