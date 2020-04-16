@@ -1,2 +1,2 @@
-- access point
-- setup
+* access point
+* setup
