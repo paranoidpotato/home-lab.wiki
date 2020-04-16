@@ -15,7 +15,7 @@
 * [Ubiquiti](https://github.com/aesser11/home-lab/wiki/Ubiquiti)
 * [10GbE](https://github.com/aesser11/home-lab/wiki/10GbE)
 #### [Reimaging](https://github.com/aesser11/home-lab/wiki/Reimaging)
-* [HTPC](https://github.com/aesser11/home-lab/wiki/HTPC)
+* [MacBook](https://github.com/aesser11/home-lab/wiki/MacBook)
 #### [**TeamViewer**](https://github.com/aesser11/home-lab/wiki/TeamViewer)
 #### [**Archive Docs**](https://github.com/aesser11/home-lab/wiki/Archive-Docs)
 #### [**Improvements**](https://github.com/aesser11/home-lab/wiki/Improvements)
