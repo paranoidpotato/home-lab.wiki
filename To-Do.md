@@ -1,3 +1,4 @@
+1. Re-order this list
 1. Simplify network architecture (wifi)
 1. Spec out parts for ~2u pfSense box cpu/mobo/ram/ssd/psu/nic?
 1. Plugins
