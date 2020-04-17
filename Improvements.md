@@ -10,6 +10,7 @@
 * Disable intel AMT (active management technology) on all devices (part of management engine) -- does this affect ipmi feature?
 
 ### Network
+* maybe just put wifi on LAN -- no vlans - static port mapping with dhcp reservation for hosts that need it, what about IOT like things like smart tv with needing firmware updates?
 * how to monitor data usage >.< -- https://customer.xfinity.com/MyServices/Internet/UsageMeter
 * create alerts when there's an outage in my zip -- https://www.xfinity.com/support/status-map/
 * build new firewall - custom 2u box? what sort of cpu/mobo/ram/ssd/psu/nic?
@@ -19,6 +20,10 @@
 * IOT things -- on own dmz, no internet access
 
 ### Unraid
+* setup backup disk password? - is this portable to other computers? 
+* set unraid array password? why? and what does this do for me?
+* Does unraid trim cache automatically or do i need that plugin?
+* list all cron expressions and schedules
 * How to convert or replace ssd array to BRTFS RAID 10
 * How to replace parity drives
 * if a docker template gets updated - auto update the config backup to this repo
