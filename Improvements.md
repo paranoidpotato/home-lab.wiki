@@ -15,21 +15,19 @@
 * create alerts when there's an outage in my zip -- https://www.xfinity.com/support/status-map/
 * build new firewall - custom 2u box? what sort of cpu/mobo/ram/ssd/psu/nic?
 * dumb switch upgrade - what could possibly be better?
-* simplify wifi? no vlan/dmz?
 * surveillance cameras -- on own dmz
 * IOT things -- on own dmz, no internet access
 
 ### Unraid
 * setup backup disk password? - is this portable to other computers? 
 * set unraid array password? why? and what does this do for me?
-* Does unraid trim cache automatically or do i need that plugin?
-* list all cron expressions and schedules
 * How to convert or replace ssd array to BRTFS RAID 10
 * How to replace parity drives
 * if a docker template gets updated - auto update the config backup to this repo
 * if a new config file is exported - auto update it in this repo
 
 **Hardware:**
+* replace fans with noctua industrial once hardware gets upgraded to higher end drives and cpu? 
 * upgrade power supply to SeaSonic PRIME Ultra Titanium 650W 80+ Titanium ATX Power Supply - make sure 0db fan mode can be disabled - also enough power for one pcie gpu and 4x nvme ssd, 24 hdd, hba, 100gbe, uber cpu, x8 fans.
 * upgrade hdds to WD Ultrastar HC510 HUH721008AL4200 8TB SAS 4Kn
 * upgrade cache ssds to x4 enterprise nvme in raid 10, make sure they have power loss protection
