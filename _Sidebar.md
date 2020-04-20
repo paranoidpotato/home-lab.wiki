@@ -1,5 +1,6 @@
 #### [Home](https://github.com/aesser11/home-lab/wiki)
 #### [Unraid Setup](https://github.com/aesser11/home-lab/wiki/Unraid-Setup)
+* [Shares](https://github.com/aesser11/home-lab/wiki/Shares)
 * [Plugins](https://github.com/aesser11/home-lab/wiki/Plugins)
 * [Gmail Notifiers](https://github.com/aesser11/home-lab/wiki/Gmail-Notifiers)
 * [Boinc](https://github.com/aesser11/home-lab/wiki/Boinc)
