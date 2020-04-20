@@ -9,3 +9,9 @@ DS_Store holds metadata such as folder locations and 'previously sorted by' in t
 ### Other configs?
 * finder settings
 * terminal settings
+
+### Time machine setup
+* mount time machine share from unraid
+* launch time machine
+* **unmount time machine share** -- do this otherwise the mount will fail
+* finish clicking connect in the time machine setup
