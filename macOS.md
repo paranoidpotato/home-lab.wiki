@@ -2,4 +2,4 @@
 
 `defaults write com.apple.desktopservices DSDontWriteNetworkStores -bool true`
 
-This holds metadata like folder locations and last sorted in the finder window.
+DS_Store holds metadata such as folder locations and 'previously sorted by' in the finder window.
