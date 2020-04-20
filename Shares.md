@@ -4,4 +4,6 @@
 
 `veto files = /._*/.DS_Store/`
 
+Also see: [disable-macOS-from-being-written](https://github.com/aesser11/home-lab/wiki/macOS#disable-ds_store-from-being-written-to-network-shares)
+
 * enable "Enhanced macOS interoperability"???
