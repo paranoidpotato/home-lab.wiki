@@ -4,8 +4,9 @@
 DS_Store holds metadata such as folder locations and 'previously sorted by' in the finder window.
 
 ## Software to install
-* Magnet (App Store)
-* Microsoft Remote Desktop (App Store)
+* **Magnet** (App Store)
+* **Microsoft Remote Desktop** (App Store)
+* [graphics switcher](https://url.com)
 * [Paragon NTFS](https://www.paragon-software.com/us/home/ntfs-mac/)
 * [Macs Fan Control](https://crystalidea.com/macs-fan-control/download)
 * [Keka](https://www.keka.io/en/)
