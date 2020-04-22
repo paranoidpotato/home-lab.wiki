@@ -4,10 +4,23 @@
 DS_Store holds metadata such as folder locations and 'previously sorted by' in the finder window.
 
 ## Software to install
+* Magnet (App Store)
+* Microsoft Remote Desktop (App Store)
 * Paragon NTFS
-* Magnet
 * Macs Fan Control
-* 
+* Keka
+* Google Chrome
+* OpenVPN Connect
+* Sublime Text
+* VLC Media Player
+* TeamViewer
+* Electrum
+* Steam
+* Battle.net
+* Moonlight
+* Discord
+* Spotify
+* Microsoft Office
 
 ## Other configs
 * Go through all settings in System Preferences
