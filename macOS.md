@@ -6,9 +6,8 @@ DS_Store holds metadata such as folder locations and 'previously sorted by' in t
 
 ### Software to install
 
-### Other configs?
-* finder settings
-* terminal settings
+### Other configs
+* Go through all settings in System Preferences
 
 ### Time machine setup
 * mount time machine share from unraid
