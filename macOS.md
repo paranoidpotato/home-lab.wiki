@@ -21,7 +21,7 @@ DS_Store holds metadata such as folder locations and 'previously sorted by' in t
 * [Moonlight](https://github.com/moonlight-stream/moonlight-qt/releases)
 * [Discord](https://discordapp.com/download)
 * [Spotify](https://www.spotify.com/us/download/mac/)
-* Microsoft Office (Offline Installer)
+* **Microsoft Office** (Offline Installer)
 
 ## Other configs
 * Go through all settings in System Preferences
