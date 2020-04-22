@@ -6,7 +6,7 @@ DS_Store holds metadata such as folder locations and 'previously sorted by' in t
 ## Software to install
 * **Magnet** (App Store)
 * **Microsoft Remote Desktop** (App Store)
-* [Graphics Switcher](https:about:blank)
+* [Graphics Switcher](https://about:blank)
 * [Paragon NTFS](https://www.paragon-software.com/us/home/ntfs-mac/)
 * [Macs Fan Control](https://crystalidea.com/macs-fan-control/download)
 * [Keka](https://www.keka.io/en/)
