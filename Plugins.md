@@ -1,8 +1,10 @@
 ### Must Have Plugins
-
-[Community Applications](https://forums.unraid.net/topic/38582-plug-in-community-applications/)
+|--|
+|[Community Applications](https://forums.unraid.net/topic/38582-plug-in-community-applications/)|
 
 [Community Applications Auto Update](https://forums.unraid.net/topic/51959-plugin-ca-application-auto-update/)
+
+[Community Applications Backup / Restore Appdata](https://forums.unraid.net/topic/61211-plugin-ca-appdata-backup-restore-v2/)
 
 [Dynamix SSD TRIM](https://forums.unraid.net/topic/34889-dynamix-v6-plugins/)
 
