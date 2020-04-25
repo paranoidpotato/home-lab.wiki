@@ -2,9 +2,7 @@
 Plugin|Description
 :----|:----
 [Community Applications](https://forums.unraid.net/topic/38582-plug-in-community-applications/)|App Repo
-
 [Community Applications Auto Update](https://forums.unraid.net/topic/51959-plugin-ca-application-auto-update/)|Auto Updates
-
 [Community Applications Backup / Restore Appdata](https://forums.unraid.net/topic/61211-plugin-ca-appdata-backup-restore-v2/)|Backups
 
 [Dynamix SSD TRIM](https://forums.unraid.net/topic/34889-dynamix-v6-plugins/)|Trim Cache Drives
