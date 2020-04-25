@@ -1,4 +1,5 @@
 #### [Home](https://github.com/aesser11/home-lab/wiki)
+* [General](https://github.com/aesser11/home-lab/wiki/General)
 #### [Unraid Setup](https://github.com/aesser11/home-lab/wiki/Unraid-Setup)
 * [Shares](https://github.com/aesser11/home-lab/wiki/Shares)
 * [Plugins](https://github.com/aesser11/home-lab/wiki/Plugins)
