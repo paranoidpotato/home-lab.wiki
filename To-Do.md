@@ -1,5 +1,4 @@
 1. Re-order this list
-1. Create afp share for MacBook?
 1. Simplify network architecture (wifi) - draw (and finish spreadsheet network map, include cron schedules there too)
 1. Spec out parts for ~2u pfSense box cpu/mobo/ram/ssd/psu/nic?
 1. Plugins
