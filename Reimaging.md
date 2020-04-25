@@ -1,5 +1,5 @@
-## General
-### LastPass Extension Settings:
+# General
+## LastPass Extension Settings:
 #### General 1:
 ![General 1](https://user-images.githubusercontent.com/9578875/80270732-43d21a00-8680-11ea-9997-ede7d6b9661c.png)
 
@@ -15,9 +15,13 @@
 #### Advanced 2:
 ![Advanced 2](https://user-images.githubusercontent.com/9578875/80270738-46cd0a80-8680-11ea-994b-3df2207100af.png)
 
-### OpenVPN Setup
+## OpenVPN Setup
 [Export Relevant Inline Configuration](https://192.168.1.1/vpn_openvpn_export.php)
 ![pfSense OpenVPN Export](https://user-images.githubusercontent.com/9578875/80271301-b3e29f00-8684-11ea-9842-d3b862fe6043.png)
+
+
+***
+
 
 ### Windows 
 - working with chocolatey 
