@@ -1,5 +1,6 @@
 #### [Home](https://github.com/aesser11/home-lab/wiki)
 * [General](https://github.com/aesser11/home-lab/wiki/General)
+* [To Do](https://github.com/aesser11/home-lab/wiki/To-Do)
 #### [Unraid Setup](https://github.com/aesser11/home-lab/wiki/Unraid-Setup)
 * [Shares](https://github.com/aesser11/home-lab/wiki/Shares)
 * [Plugins](https://github.com/aesser11/home-lab/wiki/Plugins)
@@ -24,6 +25,5 @@
 #### [**Archive Docs**](https://github.com/aesser11/home-lab/wiki/Archive-Docs)
 #### [**Improvements**](https://github.com/aesser11/home-lab/wiki/Improvements)
 #### **Unraid Tasks** 
-* [To Do](https://github.com/aesser11/home-lab/wiki/To-Do)
 * [Changing Drives](https://github.com/aesser11/home-lab/wiki/Changing-Drives) 
 * [Expanding Cache](https://github.com/aesser11/home-lab/wiki/Expanding-Cache) 
