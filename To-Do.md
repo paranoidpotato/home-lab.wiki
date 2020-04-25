@@ -1,3 +1,4 @@
+1. setup pfsense smtp notifications https://192.168.1.1/system_advanced_notifications.php
 1. Re-order this list
 1. Simplify network architecture (wifi) - draw (and finish spreadsheet network map, include cron schedules there too)
 1. Spec out parts for ~2u pfSense box cpu/mobo/ram/ssd/psu/nic?
