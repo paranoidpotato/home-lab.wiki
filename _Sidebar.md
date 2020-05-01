@@ -27,3 +27,4 @@
 * [Windows 10](https://github.com/aesser11/home-lab/wiki/Windows-10)
 * [Android](https://github.com/aesser11/home-lab/wiki/Android)
 * [TeamViewer](https://github.com/aesser11/home-lab/wiki/TeamViewer)
+* [Sublime Text](https://github.com/aesser11/home-lab/wiki/SublimeText)
