@@ -2,5 +2,5 @@
 1. Install package control for Sublime Text
 1. Install the PowerShell package:
     * `Press Shift + [Ctrl/Cmd] + P`
-    * `Select ‘Install Package’`
-    * `Select ‘PowerShell’`
+    * `Select 'Install Package'`
+    * `Select 'PowerShell'`
