@@ -1,18 +1,3 @@
-### Server Hardware List
-[PCPartPicker List](https://pcpartpicker.com/user/Stiev0Kniev0/saved/B96HBm)
-Type|Item
-:----|:----
-**CPU** | Intel Xeon E5-2650L V4 1.7 GHz 14-Core Processor
-**CPU Cooler** | Noctua NH-U9DXi4 CPU Cooler
-**Motherboard** | SuperMicro X10SRL-F LGA2011-3 Motherboard
-**Memory** | Micron 32GB (4x8GB) DDR4-2400 ECC Registered Memory
-**Storage** | LSI 9305-24i SAS HBA
-**Storage** | SanDisk 16GB Ultra Fit USB 3.1 Flash Drive
-**Storage** | x2 Seagate IronWolf NAS 960GB 2.5" Solid State Drive
-**Storage** | x8 Western Digital Red 3TB 3.5" 5400RPM Internal Hard Drive
-**Case**| SuperMicro 846A 4U Rack Mount Chassis
-**Power Supply** | EVGA SuperNOVA G2 550W 80+ Gold ATX Power Supply
-
 ### Unraid Config
 - Dashboard - n/a
 - Main Disk Assignments
@@ -28,6 +13,9 @@ Type|Item
 - [Plugins](https://github.com/aesser11/home-lab/wiki/Plugins)
 - Docker ![config-img-here]()
 - Tools ![config-img-here]()
+
+- CUSTOM 
+- edit /boot/config/go file to enable write caching for SSDs --> `hdparm -W 1 /dev/sdb /dev/sdc`
 
 ### Settings
 **System Settings**
