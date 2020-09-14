@@ -14,7 +14,7 @@
 - Docker ![config-img-here]()
 - Tools ![config-img-here]()
 
-- CUSTOM 
+#### CUSTOM 
 - edit /boot/config/go file to enable write caching for SSDs --> `hdparm -W 1 /dev/sdb /dev/sdc`
 
 ### Settings
