@@ -1,22 +1,16 @@
-## Intel BIOS Settings
-* remove power/duration limits
+# Intel BIOS Settings
 * xmp
 * disable asus armory crate
 
-Power limit settings
+## remove power/duration limits
+#### Extreme tweaker\external digi+ power control
+  * cpu current capability -> max
 
--          Extreme tweaker\external digi+ power control
+#### Extreme tweaker\internal cpu power management
+  * Long duration package power limit -> max
+  * Package power time window -> max
+  * Short duration package power limit -> max
 
-o   cpu current capability -> max
+#### Extreme tweaker
+  * cpu core/cache current limit max -> max
 
--          Extreme tweaker\internal cpu power management
-
-o   Long duration package power limit -> max
-
-o   Package power time window -> max
-
-o   Short duration package power limit -> max
-
--          Extreme tweaker
-
-o   cpu core/cache current limit max -> max
