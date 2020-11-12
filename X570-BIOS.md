@@ -3,7 +3,7 @@
 * amp/xmp
 * set pbo
 
-#### Fan Control (ncase m1 w/ ek-aio-240)
+#### Monitor (ncase m1 w/ ek-aio-240)
 * cpu 
   * speed: 40,50,60
   * temp: 65,70,75?
@@ -16,8 +16,17 @@
   * temp: 65,70,75
 
 #### Boot
+* post delay time: 0
+* setup mode: advanced
 * disable CSM
-* post time 0
+* enable secure boot
+  * set all boot modes to uefi
+* disable asus armory crate
 
 #### Other
-* disable asus armory crate
+* enable smart access memory (if paired with right GPU)
+* virtualization?
+* disable onboard graphics?
+* disable bluetooth/wifi
+* disable pxe/extra boot options
+* ensure storage is set to ahci/raid respectively
