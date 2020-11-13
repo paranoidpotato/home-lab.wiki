@@ -6,10 +6,10 @@
 #### Monitor (ncase m1 w/ ek-aio-240)
 * cpu 
   * speed: 40,50,60
-  * temp: 65,70,75?
+  * temp: 65,70,75
 * pump
   * speed: 40,50,60
-  * temp: 65,70,75?
+  * temp: 65,70,75
 
 * cha fans
   * speed: 40,40,40
