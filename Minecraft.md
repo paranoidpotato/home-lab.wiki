@@ -1,7 +1,5 @@
 ### Stuff to research
-* `itzg` the most popular maintainer for minecraft (has java and bedrock versions)
-* `binhex` also has java and bedrock versions -- does it come with a webui? might be more unraid friendly
-* `ich777` also has java and bedrock versions -- webui? easy to setup/maintain?
-* `hexparrot` is the biggest maintainer of mineOS -- a management ui that can also host a java version of the server
-
-* do any of these come with a management ui?
+* `ich777` also has java and bedrock versions -- specifically unraid friendly -- recommended to install through community applications plugin - 
+* (unraid forum)[https://forums.unraid.net/topic/79530-support-ich777-gameserver-dockers/]
+* (java server dockerhub)[https://hub.docker.com/r/ich777/minecraftbasicserver/]
+* (bedrock server dockerhub)[https://hub.docker.com/r/ich777/minecraftbedrockserver/]
