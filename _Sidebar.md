@@ -15,6 +15,7 @@
 * [Sonarr](https://github.com/aesser11/home-lab/wiki/Sonarr)
 * [Transmission](https://github.com/aesser11/home-lab/wiki/Transmission)
 * [Unifi](https://github.com/aesser11/home-lab/wiki/Unifi)
+* [Minecraft](https://github.com/aesser11/home-lab/wiki/Minecraft)
 #### **Unraid Tasks** 
 * [Changing Drives](https://github.com/aesser11/home-lab/wiki/Changing-Drives) 
 * [Expanding Cache](https://github.com/aesser11/home-lab/wiki/Expanding-Cache) 
