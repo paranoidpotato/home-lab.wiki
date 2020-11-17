@@ -7,12 +7,6 @@
 
 [bedrock server dockerhub](https://hub.docker.com/r/ich777/minecraftbedrockserver/)
 
-***
-
-* `clowrym` maintains a community plugin docker for mineos based off of the docker from `hexparrot` check that out for gui management
-
-***
-
 * `itzg` has the most popular minecraft docker images 
 
 [java server docker](https://hub.docker.com/r/itzg/minecraft-server)
@@ -58,6 +52,10 @@ services:
       TYPE: PAPER
       ONLINE_MODE: 'true'
 ```
+
+***
+
+* check out gui management solutions if needed - mineos looks promising?
 
 ## Setup
 * 
