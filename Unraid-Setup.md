@@ -1,3 +1,7 @@
+### hardware to get
+* Intel DC SSDs:
+  * half height half length pcie - 3700, 3608, 4600
+
 ### Unraid Config
 - Dashboard - n/a
 - Main Disk Assignments
