@@ -14,3 +14,6 @@
 [java server docker](https://hub.docker.com/r/itzg/minecraft-server)
 
 [bedrock server dockerhub](https://hub.docker.com/r/itzg/minecraft-bedrock-server)
+
+## Setup
+* 
