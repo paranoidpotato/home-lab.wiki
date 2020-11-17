@@ -13,7 +13,7 @@
 
 [bedrock server dockerhub](https://hub.docker.com/r/itzg/minecraft-bedrock-server)
 
-https://www.reddit.com/r/unRAID/comments/ejusif/recommended_minecraft_server_docker/
+[/r/unRaid/.../recommended_minecraft_server_docker/](https://www.reddit.com/r/unRAID/comments/ejusif/recommended_minecraft_server_docker/)
 
 ```
 version: '3'
