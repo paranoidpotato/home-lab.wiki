@@ -5,7 +5,9 @@
 
 [java server dockerhub](https://hub.docker.com/r/ich777/minecraftbasicserver/)
 
-[bedrock server dockerhub([https://hub.docker.com/r/ich777/minecraftbedrockserver/)
+[bedrock server dockerhub](https://hub.docker.com/r/ich777/minecraftbedrockserver/)
+
+***
 
 * `itzg` has the most popular minecraft docker images 
 
