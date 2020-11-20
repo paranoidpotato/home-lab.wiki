@@ -1,2 +1,4 @@
 #### Settings
-* 1
+* Advanced
+  * Sata Configuration
+    * ssd ports as SSD
