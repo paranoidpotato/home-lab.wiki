@@ -8,7 +8,7 @@ has java and bedrock versions -- specifically unraid friendly -- recommended to 
 ### `itzg` 
 has the most popular minecraft docker images 
 * [java server docker](https://hub.docker.com/r/itzg/minecraft-server)
-* [bedrock server dockerhub](https://hub.docker.com/r/itzg/minecraft-bedrock-server)
+* [bedrock server docker](https://hub.docker.com/r/itzg/minecraft-bedrock-server)
 
 ***
 
