@@ -28,13 +28,29 @@ to exit the screen session press `CTRL+A` and then `CTRL+D`
 * using `ich777` images - [unraid forum](https://forums.unraid.net/topic/79530-support-ich777-gameserver-dockers/)
 * install through the community applications plugin
 
-bedrock links: 
+#### java: 
+* https://hub.docker.com/r/ich777/minecraftbasicserver
+* https://github.com/ich777/docker-minecraft-basic-server
+
+docker template modifications:
+* Name: minecraftjava
+* ServerFiles: /mnt/user/apps/docker/appdata/minecraft
+* XMS Size: 8192
+* XMX Size: 8192
+* Accept EULA: true
+* UDP - Game Port: 25565
+* UID: 1011 (minecraftjavasvc)
+* GID: 100
+
+#### bedrock: 
 * https://hub.docker.com/r/ich777/minecraftbedrockserver/
 * https://github.com/ich777/docker-minecraft-bedrock
 
-java links: 
-* https://hub.docker.com/r/ich777/minecraftbasicserver
-* https://github.com/ich777/docker-minecraft-basic-server
+docker template modifications:
+* Name: minecraftbedrock
+* ServerFiles: /mnt/user/apps/docker/appdata/minecraftbedrockedition
+* UID: 1010 (minecraftbedrocksvc)
+* GID: 100
 
 ***
 
@@ -51,18 +67,29 @@ add usernames
 
 #### server.properties
 ``` json
-white-list=true
-enforce-whitelist=true
 pvp=false
-view-distance=10 (3-32, default 10)
-difficulty=easy
+snooper-enabled=false
 max-players=32
-level-name=Snarftastic
+enforce-whitelist=true
+white-list=true
+difficulty=easy
+level-name=snarftastic
 enable-rcon=true
 rcon.password=saved in password manager
 online-mode=true
-motd=snarftastic
+motd=snarf snarf
 ```
+
+**might want to modify in the future:**
+
+`view-distance=10` (3-32, default 10)
+
+`network-compression-threshold=256`
+By default it allows packets that are n-1 bytes big to go normally, but a packet of n bytes or more gets compressed down. So, a lower number means more compression but compressing small amounts of bytes might actually end up with a larger result than what went in.
+-1 - disable compression entirely
+0 - compress everything
+Note: The Ethernet spec requires that packets less than 64 bytes become padded to 64 bytes. Thus, setting a value lower than 64 may not be beneficial. It is also not recommended to exceed the MTU, typically 1500 bytes.
+
 
 ## bedrock server setup checklist
 #### ops.json
