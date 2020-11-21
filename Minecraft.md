@@ -1,4 +1,4 @@
-## Setup
+## setup
 * using `ich777` images - [unraid forum](https://forums.unraid.net/topic/79530-support-ich777-gameserver-dockers/)
 * install through the community applications plugin
 
@@ -11,17 +11,6 @@ java links:
 * https://github.com/ich777/docker-minecraft-basic-server
 
 ***
-
-## console commands
-* https://minecraft.gamepedia.com/Commands
-* regenerate world?
-* ban players/ips
-* set server password
-* make myself admin?
-
-## server properties
-* https://minecraft.gamepedia.com/Server.properties
-
 
 ## java server setup checklist
 #### `ops.json`
@@ -60,6 +49,21 @@ motd=Snarftastic
 *** 
 
 ## notes and references
+
+## console commands
+* https://minecraft.gamepedia.com/Commands
+* https://www.ign.com/wikis/minecraft/Admin_and_Server_Commands#All_Minecraft_Server_Commands
+***
+* regenerate world?
+* ban players/ips
+* set server password
+* make myself admin?
+
+## server properties
+* https://minecraft.gamepedia.com/Server.properties
+
+***
+
 ### `itzg` 
 has the most popular minecraft docker images 
 * [java server docker](https://hub.docker.com/r/itzg/minecraft-server)
