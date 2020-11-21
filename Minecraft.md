@@ -1,24 +1,14 @@
 ## console command quick reference
-* regenerate world?
-* kick user
-* kick ip
-* ban user
-* ban ip
-* grant admin privileges
-* remove admin privileges
-* add user to whitelist 
-* save world save-all
-
 | command | description |
 |----------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **ban** `<playername> [reason]` | Blacklists the name playername from the server so that they can no longer connect. Note: Bans supersede any whitelisting in place. |
-| **ban-ip** `<ip-address \| playername>` | Blacklists an IP address so that all subsequent connections from it are rejected. |
+| **ban-ip** `<ip \| playername>` | Blacklists an IP address so that all subsequent connections from it are rejected. |
 | **banlist** `[ips]` | Displays the banlist. To display banned IP addresses, use the command "banlist ips" |
-| **deop**`<playername>` | Revokes a player's operator status. |
+| **deop** `<playername>` | Revokes a player's operator status. |
 | **kick** `<playername> [reason]` | Forcibly disconnects playername from the server, displaying an optionalreason to them. |
 | **list** | Shows the names of all currently-connected players (the same can be achieved when pressing tab) |
 | **op** `<playername>` | Grants playername operator status on the server. |
-| **pardon**`<playername>` | Removes playername from the blacklist, allowing them to connect again. |
+| **pardon** `<playername>` | Removes playername from the blacklist, allowing them to connect again. |
 | **pardon** `>` | Removes ip-address from the IP blacklist, allowing players from that IP address to connect to the server. |
 | **save-all** | Forces the server to write all pending changes to the world to disk. |
 | **save-off** | Disables the server writing to the world files. All changes will temporarily be queued. |
