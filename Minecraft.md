@@ -23,3 +23,23 @@ java links:
 * https://hub.docker.com/r/ich777/minecraftbasicserver
 * https://github.com/ich777/docker-minecraft-basic-server
 
+***
+
+## console commands
+* https://minecraft.gamepedia.com/Commands
+* regenerate world?
+* ban players/ips
+* set server password
+* make myself admin?
+
+
+
+## server properties
+* https://minecraft.gamepedia.com/Server.properties
+
+
+## server.properties setup checklist
+1. make myself admin - 
+1. create user whitelist - 
+1. disable pvp - `pvp=false`
+1. 
