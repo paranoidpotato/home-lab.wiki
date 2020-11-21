@@ -1,19 +1,6 @@
-## Stuff to research
-### `ich777` 
-has java and bedrock versions -- specifically unraid friendly -- recommended to install through community applications plugin
-* [unraid forum](https://forums.unraid.net/topic/79530-support-ich777-gameserver-dockers/)
-
-***
-
-### `itzg` 
-has the most popular minecraft docker images 
-* [java server docker](https://hub.docker.com/r/itzg/minecraft-server)
-* [bedrock server docker](https://hub.docker.com/r/itzg/minecraft-bedrock-server)
-
-***
-
 ## Setup
-* going with `ich777` images
+* using `ich777` images - [unraid forum](https://forums.unraid.net/topic/79530-support-ich777-gameserver-dockers/)
+* install through the community applications plugin
 
 bedrock links: 
 * https://hub.docker.com/r/ich777/minecraftbedrockserver/
@@ -69,3 +56,11 @@ motd=Snarftastic
 ```
 
 ```
+
+*** 
+
+## notes and references
+### `itzg` 
+has the most popular minecraft docker images 
+* [java server docker](https://hub.docker.com/r/itzg/minecraft-server)
+* [bedrock server docker](https://hub.docker.com/r/itzg/minecraft-bedrock-server)
