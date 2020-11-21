@@ -32,14 +32,40 @@ java links:
 * set server password
 * make myself admin?
 
-
-
 ## server properties
 * https://minecraft.gamepedia.com/Server.properties
 
 
-## server.properties setup checklist
-1. make myself admin - 
-1. create user whitelist - 
-1. disable pvp - `pvp=false`
-1. 
+## java server setup checklist
+#### `ops.json`
+1. add usernames
+
+#### `whitelist.json`
+1. add usernames
+
+#### `server.properties`
+```
+white-list=true
+enforce-whitelist=true
+pvp=false
+view-distance=10 (3-32, default 10)
+difficulty=easy
+max-players=32
+level-name=Snarftastic
+enable-rcon=true
+rcon.password=saved in password manager
+online-mode=true
+motd=Snarftastic
+```
+
+## bedrock server setup checklist
+#### `ops.json`
+1. add usernames
+
+#### `whitelist.json`
+1. add usernames
+
+#### `server.properties`
+```
+
+```
