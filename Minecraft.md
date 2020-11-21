@@ -83,12 +83,8 @@ add usernames
 *** 
 
 ## references and additional notes
-#### console command quick reference
-* https://minecraft.gamepedia.com/Commands
-* https://www.ign.com/wikis/minecraft/Admin_and_Server_Commands#All_Minecraft_Server_Commands
-
-#### server properties
-* https://minecraft.gamepedia.com/Server.properties
+* console commands - https://minecraft.gamepedia.com/Commands
+* server.properties reference - https://minecraft.gamepedia.com/Server.properties
 
 ***
 
