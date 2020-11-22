@@ -77,6 +77,7 @@ enable-rcon=true
 rcon.password=saved in password manager
 online-mode=true
 motd=snarf snarf
+spawn-protection=0
 enforce-whitelist=true
 white-list=true
 ```
