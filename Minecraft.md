@@ -1,6 +1,4 @@
 ## quick to-do
-* start bedrock server
-* login with win10 version with updated gamertag
 * add self as op
 * add self to whitelist
 * enable whitelist
@@ -28,6 +26,7 @@
 
 ## remote console access from command line
 `docker exec -u minecraft -ti minecraftjava screen -xS Minecraft`
+`docker exec -u minecraft -ti minecraftbedrock screen -xS Minecraft`
 
 to exit the screen session press `CTRL+A` and then `CTRL+D`
 
