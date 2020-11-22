@@ -66,29 +66,30 @@ add usernames
 ```
 
 #### server.properties
+change from defaults
 ``` json
 pvp=false
 snooper-enabled=false
 max-players=32
 enforce-whitelist=true
 white-list=true
-difficulty=easy
-level-name=snarftastic
 enable-rcon=true
 rcon.password=saved in password manager
 online-mode=true
 motd=snarf snarf
 ```
-
-**might want to modify in the future:**
-
-`view-distance=10` (3-32, default 10)
-
-`network-compression-threshold=256`
-By default it allows packets that are n-1 bytes big to go normally, but a packet of n bytes or more gets compressed down. So, a lower number means more compression but compressing small amounts of bytes might actually end up with a larger result than what went in.
+set this if config allows
+``` json
+server-name=Snarftastic Java??? does java server support this option?
+```
+possibly change in the future
+``` json
+view-distance=10 [3-32]
+network-compression-threshold=256 [-1,0,64-1500]
+```
 -1 - disable compression entirely
 0 - compress everything
-Note: The Ethernet spec requires that packets less than 64 bytes become padded to 64 bytes. Thus, setting a value lower than 64 may not be beneficial. It is also not recommended to exceed the MTU, typically 1500 bytes.
+MTU max 1500
 
 
 ## bedrock server setup checklist
@@ -103,8 +104,24 @@ add usernames
 ```
 
 #### server.properties
+change from defaults
 ``` json
-
+server-name=Snarftastic Bedrock
+max-players=32
+white-list=true
+player-idle-timeout=0
+max-threads=20
+online-mode=true
+```
+possibly change in the future
+``` json
+view-distance=10
+tick-distance=4 [4-12]
+compression-threshold=1 [1-65535]
+```
+set this if config allows
+``` json
+motd=snarf snarf
 ```
 
 *** 
