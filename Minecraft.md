@@ -71,12 +71,12 @@ change from defaults
 pvp=false
 snooper-enabled=false
 max-players=32
-enforce-whitelist=true
-white-list=true
 enable-rcon=true
 rcon.password=saved in password manager
 online-mode=true
 motd=snarf snarf
+enforce-whitelist=true
+white-list=true
 ```
 set this if config allows
 ``` json
@@ -111,10 +111,10 @@ change from defaults
 ``` json
 server-name=Snarftastic Bedrock
 max-players=32
-white-list=true
 player-idle-timeout=0
 max-threads=20
 online-mode=true
+white-list=true
 ```
 possibly change in the future
 ``` json
