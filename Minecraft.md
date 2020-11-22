@@ -20,7 +20,7 @@
 | **whitelist** `reload` | Reloads the list of playernames in white-list.txt from disk (used when white-list.txt has been modified outside of Minecraft). |
 
 ## remote console access from command line
-`docker exec -u minecraft -ti NAMEOFYOURCONTAINER screen -xS Minecraft`
+`docker exec -u minecraft -ti minecraftjava screen -xS Minecraft`
 
 to exit the screen session press `CTRL+A` and then `CTRL+D`
 
