@@ -26,6 +26,7 @@
 
 ## remote console access from command line
 `docker exec -u minecraft -ti minecraftjava screen -xS Minecraft`
+
 `docker exec -u minecraft -ti minecraftbedrock screen -xS Minecraft`
 
 to exit the screen session press `CTRL+A` and then `CTRL+D`
