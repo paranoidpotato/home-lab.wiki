@@ -1,3 +1,10 @@
+## quick to-do
+* start bedrock server
+* login with win10 version with updated gamertag
+* add self as op
+* add self to whitelist
+* enable whitelist
+
 ## console command quick reference
 | command | description |
 |----------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
