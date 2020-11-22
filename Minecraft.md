@@ -87,10 +87,13 @@ possibly change in the future
 view-distance=10 [3-32]
 network-compression-threshold=256 [-1,0,64-1500]
 ```
+
+**network-compression-threshold** fyi
+```
 -1 - disable compression entirely
 0 - compress everything
 MTU max 1500
-
+```
 
 ## bedrock server setup checklist
 #### ops.json
