@@ -15,5 +15,9 @@
   * reorder boot menu to only include flash drive (1) and application (2) boot order
 
 ## IPMI
-#### fixing fan controller thresholds
-* 
+### fixing fan controller thresholds
+* ssh into ipmi box
+* update fan thresholds
+
+#### references: 
+https://calvin.me/quick-how-to-decrease-ipmi-fan-threshold
