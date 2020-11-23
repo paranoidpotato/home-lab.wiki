@@ -3,6 +3,7 @@
   * set date/time
 * advanced
   * sata configuration
+    * disable hot plug (could cause issues with OS defaulting to write_caching)
     * ssd ports as ssd
   * pci bus settings
     * all modes to efi
