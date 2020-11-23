@@ -14,10 +14,27 @@
   * boot mode select = uefi
   * reorder boot menu to only include flash drive (1) and application (2) boot order
 
-## IPMI
-### fixing fan controller thresholds
-* ssh into ipmi box
+## IPMI SSH commands 
 * update fan thresholds
+```
+FAN1: /system1/sensors1/sensor017
+FAN2: /system1/sensors1/sensor018
+FAN3: /system1/sensors1/sensor019
+FAN4: /system1/sensors1/sensor020
+FAN5: /system1/sensors1/sensor021
+FANA: /system1/sensors1/sensor022
+```
+`cd /system1/sensors1/`
+`show sensor017
+
+`cd sensor017` -- not sure about this one
+
+`set [-options] [target] <property name => <value>` -- help for the **show** command but can't use set on fan sensors
+
 
 #### references: 
+https://www.supermicro.com/manuals/other/IPMI_Users_Guide.pdf
+
+https://www.dinotools.de/en/2020/01/21/use-supermicros-ipmi-and-ssh-to-power-on-a-server/
+
 https://calvin.me/quick-how-to-decrease-ipmi-fan-threshold
