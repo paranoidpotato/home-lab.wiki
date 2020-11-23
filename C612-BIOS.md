@@ -1,4 +1,4 @@
-#### Settings
+## Settings
 * main
   * set date/time
 * advanced
@@ -14,5 +14,6 @@
   * boot mode select = uefi
   * reorder boot menu to only include flash drive (1) and application (2) boot order
 
-### fixing fan controller thresholds
+## IPMI
+#### fixing fan controller thresholds
 * 
