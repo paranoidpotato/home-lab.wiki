@@ -14,6 +14,16 @@
   * boot mode select = uefi
   * reorder boot menu to only include flash drive (1) and application (2) boot order
 
+## Using ipmitool with linux live cd to fix fan thresholds on bios/ipmi update
+`sudo apt-get install ipmitool`
+
+`ipmitool -I lan -U ADMIN -H 192.168.1.70`
+
+`ipmitool sensor list all | grep FAN`
+
+`ipmitool sensor thresh FAN1 lower 200 200 200`
+
+
 ## IPMI SSH commands 
 * update fan thresholds
 ```
