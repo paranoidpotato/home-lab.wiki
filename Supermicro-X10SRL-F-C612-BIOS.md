@@ -18,13 +18,29 @@
 
 https://github.com/ipmitool/ipmitool
 
-`sudo apt-get install ipmitool`
+`sudo apt-get install automake gcc git libreadline-dev libssl-dev libtool make wget`
 
-`ipmitool -I lan -U ADMIN -H 192.168.1.70`
+`sudo apt-get install musl-dev`
 
-`ipmitool sensor list all | grep FAN`
+`./bootstrap && ./configure && make && sudo make install`
 
-`ipmitool sensor thresh FAN1 lower 200 200 200`
+`./configure`
+
+`ipmitool -I lan -U ADMIN -H 192.168.1.70 sensor list all | grep FAN`
+
+`ipmitool -I lan -U ADMIN -H 192.168.1.70 sensor thresh FAN1 lower 200 200 200`
+
+`ipmitool -I lan -U ADMIN -H 192.168.1.70 sensor thresh FAN2 lower 200 200 200`
+
+`ipmitool -I lan -U ADMIN -H 192.168.1.70 sensor thresh FAN3 lower 200 200 200`
+
+`ipmitool -I lan -U ADMIN -H 192.168.1.70 sensor thresh FAN4 lower 200 200 200`
+
+`ipmitool -I lan -U ADMIN -H 192.168.1.70 sensor thresh FAN5 lower 200 200 200`
+
+`ipmitool -I lan -U ADMIN -H 192.168.1.70 sensor thresh FANA lower 200 200 200`
+
+
 
 
 ## IPMI key reverse engineering
