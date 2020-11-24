@@ -24,6 +24,9 @@
 `ipmitool sensor thresh FAN1 lower 200 200 200`
 
 
+## IPMI key reverse engineering
+* https://peterkleissner.com/2018/05/27/reverse-engineering-supermicro-ipmi/
+
 ## IPMI SSH commands 
 * update fan thresholds
 ```
