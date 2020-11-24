@@ -15,6 +15,9 @@
   * reorder boot menu to only include flash drive (1) and application (2) boot order
 
 ## Using ipmitool with linux live cd to fix fan thresholds on bios/ipmi update
+
+https://github.com/ipmitool/ipmitool
+
 `sudo apt-get install ipmitool`
 
 `ipmitool -I lan -U ADMIN -H 192.168.1.70`
