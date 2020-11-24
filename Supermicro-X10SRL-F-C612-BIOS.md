@@ -28,20 +28,19 @@ https://github.com/ipmitool/ipmitool
 
 `ipmitool -I lan -U ADMIN -H 192.168.1.70 sensor list all | grep FAN`
 
-`ipmitool -I lan -U ADMIN -H 192.168.1.70 sensor thresh FAN1 lower 200 200 200`
+`ipmitool -I lan -U ADMIN -H 192.168.1.70 sensor thresh FAN1 lower 100 200 300`
 
-`ipmitool -I lan -U ADMIN -H 192.168.1.70 sensor thresh FAN2 lower 200 200 200`
+`ipmitool -I lan -U ADMIN -H 192.168.1.70 sensor thresh FAN2 lower 100 200 300`
 
-`ipmitool -I lan -U ADMIN -H 192.168.1.70 sensor thresh FAN3 lower 200 200 200`
+`ipmitool -I lan -U ADMIN -H 192.168.1.70 sensor thresh FAN3 lower 100 200 300`
 
-`ipmitool -I lan -U ADMIN -H 192.168.1.70 sensor thresh FAN4 lower 200 200 200`
+`ipmitool -I lan -U ADMIN -H 192.168.1.70 sensor thresh FAN4 lower 100 200 300`
 
-`ipmitool -I lan -U ADMIN -H 192.168.1.70 sensor thresh FAN5 lower 200 200 200`
+`ipmitool -I lan -U ADMIN -H 192.168.1.70 sensor thresh FAN5 lower 100 200 300`
 
-`ipmitool -I lan -U ADMIN -H 192.168.1.70 sensor thresh FANA lower 200 200 200`
+`ipmitool -I lan -U ADMIN -H 192.168.1.70 sensor thresh FANA lower 100 200 300`
 
-
-
+# YOU MUST PERFORM A COLD BOOT FOR IPMI TO RE-INITIALIZE!
 
 ## IPMI key reverse engineering
 * https://peterkleissner.com/2018/05/27/reverse-engineering-supermicro-ipmi/
