@@ -69,3 +69,5 @@ https://www.supermicro.com/manuals/other/IPMI_Users_Guide.pdf
 https://www.dinotools.de/en/2020/01/21/use-supermicros-ipmi-and-ssh-to-power-on-a-server/
 
 https://calvin.me/quick-how-to-decrease-ipmi-fan-threshold
+
+https://forums.servethehome.com/index.php?resources/supermicro-x9-x10-x11-fan-speed-control.20/
