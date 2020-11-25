@@ -14,3 +14,12 @@
 #### Extreme tweaker
   * cpu core/cache current limit max -> max
 
+##
+* Enable vtd
+* Enable vmx
+* Primary display pcie
+* Disable igpu
+* Q-led to show cpu temp
+* Fan config
+
+xmp1 vs xmp2? timings changed
