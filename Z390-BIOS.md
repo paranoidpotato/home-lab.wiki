@@ -22,4 +22,6 @@
 * Q-led to show cpu temp
 * Fan config
 
+Re enable fast boot
+
 xmp1 vs xmp2? timings changed
