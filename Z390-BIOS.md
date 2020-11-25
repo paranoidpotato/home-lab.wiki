@@ -14,7 +14,7 @@
 #### Extreme tweaker
   * cpu core/cache current limit max -> max
 
-##
+## other settings
 * Enable vtd
 * Enable vmx
 * Primary display pcie
