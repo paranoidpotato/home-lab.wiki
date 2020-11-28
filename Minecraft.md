@@ -13,9 +13,11 @@ https://www.reddit.com/r/admincraft/comments/87i0hi/keeping_up_with_cant_keep_up
 check http://192.168.1.69/Tools/Processes for actual args that were passed
 
 #### docker config change
-* Xms change to `4096`
+* Xms change to `8192`
+* Xmx change to `8192`
 
-#### `${EXTRA_JVM_PARAMS}`
+#### params to change later
+`${EXTRA_JVM_PARAMS}`
 * add `-XX:+UseG1GC`
 * add `-server`
 
