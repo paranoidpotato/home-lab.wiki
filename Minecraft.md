@@ -1,3 +1,12 @@
+## remote console access from command line
+`docker exec -u minecraft -ti minecraftjava screen -xS Minecraft`
+
+`docker exec -u minecraft -ti minecraftbedrock screen -xS Minecraft`
+
+to exit the screen session press `CTRL+A` and then `CTRL+D`
+
+https://www.reddit.com/r/admincraft/comments/87i0hi/keeping_up_with_cant_keep_up_an_overloaded_guide/
+
 ## console command quick reference
 | command | description |
 |----------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -18,13 +27,6 @@
 | **whitelist** `list` | Displays all players in the whitelist. |
 | **whitelist** `<on \| off>` | Enables/disables the server's use of a whitelist. Note: Server ops will alwaysbe able to connect when the whitelist is active, even if their names do not appear in the whitelist. |
 | **whitelist** `reload` | Reloads the list of playernames in white-list.txt from disk (used when white-list.txt has been modified outside of Minecraft). |
-
-## remote console access from command line
-`docker exec -u minecraft -ti minecraftjava screen -xS Minecraft`
-
-`docker exec -u minecraft -ti minecraftbedrock screen -xS Minecraft`
-
-to exit the screen session press `CTRL+A` and then `CTRL+D`
 
 ## installation
 * using `ich777` images - [unraid forum](https://forums.unraid.net/topic/79530-support-ich777-gameserver-dockers/)
