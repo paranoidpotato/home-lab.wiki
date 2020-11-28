@@ -25,9 +25,9 @@ https://aikar.co/2018/07/02/tuning-the-jvm-g1gc-garbage-collector-flags-for-mine
 #### params to change later
 `${EXTRA_JVM_PARAMS}`
 1. `-server`
-1. `-XX:+UseG1GC`
-1. `-XX:MaxGCPauseMillis=50`
 1. `-XX:ParallelGCThreads=10`
+1. `-XX:MaxGCPauseMillis=50`
+1. `-XX:+UseG1GC`
 1. `-XX:+UnlockExperimentalVMOptions`
 
 
