@@ -7,6 +7,9 @@ to exit the screen session press `CTRL+A` and then `CTRL+D`
 
 https://www.reddit.com/r/admincraft/comments/87i0hi/keeping_up_with_cant_keep_up_an_overloaded_guide/
 
+#### launch parameters
+`screen -S Minecraft -L -Logfile ${SERVER_DIR}/masterLog.0 -d -m ${SERVER_DIR}/runtime/${RUNTIME_NAME}/bin/java ${EXTRA_JVM_PARAMS} -Xmx${XMX_SIZE}M -Xms${XMS_SIZE}M -jar ${SERVER_DIR}/${JAR_NAME}.jar nogui ${GAME_PARAMS}`
+
 ## console command quick reference
 | command | description |
 |----------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
