@@ -10,7 +10,9 @@ https://www.reddit.com/r/admincraft/comments/87i0hi/keeping_up_with_cant_keep_up
 #### launch parameters
 `screen -S Minecraft -L -Logfile ${SERVER_DIR}/masterLog.0 -d -m ${SERVER_DIR}/runtime/${RUNTIME_NAME}/bin/java ${EXTRA_JVM_PARAMS} -Xmx${XMX_SIZE}M -Xms${XMS_SIZE}M -jar ${SERVER_DIR}/${JAR_NAME}.jar nogui ${GAME_PARAMS}`
 
-check http://192.168.1.69/Tools/Processes for actual args that were passed
+`/serverdata/serverfiles/runtime/jre1.8.0_261/bin/java -Xmx16384M -Xms16384M -jar /serverdata/serverfiles/server.jar nogui`
+
+^^ check http://192.168.1.69/Tools/Processes for actual args that were passed
 
 #### docker config change
 * Xms change to `8192`
