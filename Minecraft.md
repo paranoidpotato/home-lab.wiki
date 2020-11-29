@@ -1,7 +1,5 @@
 server.properties sync-chunk-writes=false
 
-Xms and Xmx to 10240
-
 ## remote console access from command line
 `docker exec -u minecraft -ti minecraftjava screen -xS Minecraft`
 
