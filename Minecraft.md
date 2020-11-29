@@ -19,16 +19,12 @@ https://aikar.co/2018/07/02/tuning-the-jvm-g1gc-garbage-collector-flags-for-mine
 ^^ check http://192.168.1.69/Tools/Processes for actual args that were passed
 
 #### docker config change
-* Xms change to `8192`
-* Xmx change to `8192`
+* Xms change to `10240`
+* Xmx change to `10240`
 
 #### params to change later
 `${EXTRA_JVM_PARAMS}`
 1. `-server`
-1. `-XX:ParallelGCThreads=10`
-1. `-XX:MaxGCPauseMillis=50`
-1. `-XX:+UseG1GC`
-1. `-XX:+UnlockExperimentalVMOptions`
 
 
 ## console command quick reference
