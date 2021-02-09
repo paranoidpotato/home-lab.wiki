@@ -5,8 +5,7 @@
 ### Unraid Config
 - Dashboard - n/a
 - Main Disk Assignments
-![main-disk-assignments](https://user-images.githubusercontent.com/9578875/78508245-db5fdf00-774a-11ea-8f81-65f7740767f2.PNG)
-![main-disk-assignments](https://user-images.githubusercontent.com/9578875/107438731-9fc63c00-6af6-11eb-939f-2e53da36e7e8.PNG)
+![main-disk-assignments](https://user-images.githubusercontent.com/9578875/107438898-e0be5080-6af6-11eb-9e8b-e7e2f5775d30.PNG)
 - - **Individual Disk Settings** 
 - - Parity (temps) [config-img-here]()
 - - Disk x (temps, utilization threshold) [config-img-here]()
