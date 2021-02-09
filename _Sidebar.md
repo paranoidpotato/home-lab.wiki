@@ -19,6 +19,7 @@
 #### **Unraid Tasks** 
 * [Changing Drives](https://github.com/aesser11/home-lab/wiki/Changing-Drives) 
 * [Expanding Cache](https://github.com/aesser11/home-lab/wiki/Expanding-Cache) 
+* [Changing the Flash Drive](https://github.com/aesser11/home-lab/wiki/Changing-the-Flash-Drive) 
 #### [Network](https://github.com/aesser11/home-lab/wiki/Network)
 * [pfSense](https://github.com/aesser11/home-lab/wiki/pfSense)
 * [Ubiquiti](https://github.com/aesser11/home-lab/wiki/Ubiquiti)
