@@ -6,6 +6,7 @@
 - Dashboard - n/a
 - Main Disk Assignments
 ![main-disk-assignments](https://user-images.githubusercontent.com/9578875/78508245-db5fdf00-774a-11ea-8f81-65f7740767f2.PNG)
+![main-disk-assignments](https://user-images.githubusercontent.com/9578875/107438731-9fc63c00-6af6-11eb-939f-2e53da36e7e8.PNG)
 - - **Individual Disk Settings** 
 - - Parity (temps) [config-img-here]()
 - - Disk x (temps, utilization threshold) [config-img-here]()
