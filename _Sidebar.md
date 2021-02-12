@@ -21,6 +21,7 @@
 * [Changing Drives](https://github.com/aesser11/home-lab/wiki/Changing-Drives) 
 * [Expanding Cache](https://github.com/aesser11/home-lab/wiki/Expanding-Cache) 
 * [Changing the Flash Drive](https://github.com/aesser11/home-lab/wiki/Changing-the-Flash-Drive) 
+* [Increasing the Log Size](https://github.com/aesser11/home-lab/wiki/Increasing-the-Log-Size)
 #### [Network](https://github.com/aesser11/home-lab/wiki/Network)
 * [pfSense](https://github.com/aesser11/home-lab/wiki/pfSense)
 * [Ubiquiti](https://github.com/aesser11/home-lab/wiki/Ubiquiti)
