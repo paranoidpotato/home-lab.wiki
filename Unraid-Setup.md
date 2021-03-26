@@ -1,3 +1,7 @@
+### useful application addition for importing already purchased dvds and blurays
+* https://github.com/automatic-ripping-machine/automatic-ripping-machine
+
+
 ### hardware to get
 * Intel DC SSDs:
   * half height half length pcie - 3700, 3608, 4600
