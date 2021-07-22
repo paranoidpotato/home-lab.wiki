@@ -9,6 +9,10 @@ qmk new-keymap -kb <keyboard_name>
 ```
 ### Compile
 ``` bash
+cd <keymap.c directory>
+make <keyboard>:<keymap>
+```
+``` bash
 qmk compile -kb <keyboard> -km <keymap>
 ```
 default: 
