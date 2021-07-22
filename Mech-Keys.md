@@ -42,6 +42,6 @@ qmk flash -kb <keyboard> -km <keymap>
 * https://github.com/qmk/qmk_toolbox
 ### Gmmk Pro Specific
 * https://www.reddit.com/r/osugame/comments/mql0zr/psa_gmmk_pros_may_still_have_latency_issues/
-* https://cdn.shopify.com/s/files/1/0549/2681/files/GMMK_Pro_User_Guide.pdf
+* https://www.pcgamingrace.com/pages/product-guides?guide=GMMK_PRO#How-To-Use
 ### Drop ALT Specific
 * 
