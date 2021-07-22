@@ -19,7 +19,7 @@ default:
 ``` bash 
 qmk compile -kb <keyboard> -km default 
 ```
-Ex: gmmk pro with user defined config:
+Ex: gmmk pro with user defined config named `aesser11`:
 ``` bash
 qmk compile -kb gmmk/pro -km aesser11
 ```
