@@ -11,7 +11,7 @@ qmk new-keymap -kb <keyboard_name>
 ``` bash
 qmk compile -kb <keyboard> -km <keymap>
 ```
-default: 
+Ex: default: 
 ``` bash 
 qmk compile -kb <keyboard> -km default 
 ```
