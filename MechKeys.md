@@ -1,7 +1,4 @@
-## QMK
-* 
-
-## Setup
+## QMK Setup
 * install qmk msys [QMK MSYS](https://msys.qmk.fm/)
 * setup build env `qmk setup`
 
@@ -10,19 +7,24 @@
 ``` bash 
 qmk new-keymap -kb <keyboard_name>
 ```
-### Compile and flash
+### Compile
 ``` bash
 qmk compile -kb <keyboard> -km <keymap>
 ```
-default:
-``` bash
-qmk compile -kb <keyboard> -km default
+default: 
+``` bash 
+qmk compile -kb <keyboard> -km default 
 ```
 Ex: gmmk pro with user defined config:
 ``` bash
 qmk compile -kb gmmk/pro -km keymap.c
 ```
+### Flash
+``` bash
+qmk flash -kb <keyboard> -km <keymap>
+```
 
+### Putting keyboard into dfu/bootloader mode
 * Hold down both `shift` keys and press `Pause`
 * Hold down both `shift` keys and press `B`
 * Unplug your keyboard, hold down the `Spacebar` and `B` at the same time, plug in your keyboard and wait a second before releasing the keys
@@ -37,3 +39,9 @@ qmk compile -kb gmmk/pro -km keymap.c
 ### Repos
 * https://github.com/qmk/qmk_firmware
 * https://msys.qmk.fm/
+* https://github.com/qmk/qmk_toolbox
+### Gmmk Pro Specific
+* https://www.reddit.com/r/osugame/comments/mql0zr/psa_gmmk_pros_may_still_have_latency_issues/
+* https://docs.google.com/viewerng/viewer?url=https://cdn.shopify.com/s/files/1/0549/2681/files/GMMK_Pro_User_Guide.pdf
+### Drop ALT Specific
+* 
