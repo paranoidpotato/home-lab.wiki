@@ -11,11 +11,11 @@ qmk new-keymap -kb <keyboard_name>
 ``` bash
 qmk compile -kb <keyboard> -km <keymap>
 ```
-Ex: default: 
+default Ex: 
 ``` bash 
 qmk compile -kb <keyboard> -km default 
 ```
-Ex: gmmk pro with user defined config named `aesser11`:
+gmmk pro with user defined config named `aesser11` Ex:
 ``` bash
 qmk compile -kb gmmk/pro -km aesser11
 ```
