@@ -1,15 +1,39 @@
 ## QMK
-* https://docs.qmk.fm/#/newbs
+* 
 
 ## Setup
-* install qmk msys
+* install qmk msys [QMK MSYS](https://msys.qmk.fm/)
+* setup build env `qmk setup`
 
 ## Useful QMK commands
-### Compile
+### Create a new keymap
+``` bash 
+qmk new-keymap -kb <keyboard_name>
+```
+### Compile and flash
 ``` bash
 qmk compile -kb <keyboard> -km <keymap>
 ```
-Ex:
+default:
 ``` bash
-qmk compile -kb gmmk/pro -km keymac.c
-### Create a new keymap
+qmk compile -kb <keyboard> -km default
+```
+Ex: gmmk pro with user defined config:
+``` bash
+qmk compile -kb gmmk/pro -km keymap.c
+```
+
+* Hold down both `shift` keys and press `Pause`
+* Hold down both `shift` keys and press `B`
+* Unplug your keyboard, hold down the `Spacebar` and `B` at the same time, plug in your keyboard and wait a second before releasing the keys
+* Unplug your keyboard, hold down the top or bottom left key (usually `Escape` or `Left Control`) and plug in your keyboard
+* Press the physical `RESET` button, usually located on the underside of the PCB
+* Locate header pins on the PCB labeled `RESET` and `GND`, and short them together while plugging your PCB in
+
+## References
+### Docs
+* https://config.qmk.fm/#/
+* https://docs.qmk.fm/#/newbs
+### Repos
+* https://github.com/qmk/qmk_firmware
+* https://msys.qmk.fm/
