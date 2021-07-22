@@ -21,7 +21,7 @@ qmk compile -kb <keyboard> -km default
 ```
 Ex: gmmk pro with user defined config:
 ``` bash
-qmk compile -kb gmmk/pro -km keymap.c
+qmk compile -kb gmmk/pro -km aesser11
 ```
 ### Flash
 ``` bash
