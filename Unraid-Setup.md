@@ -4,7 +4,7 @@
 
 ### hardware to get
 * Intel DC SSDs:
-  * half height half length pcie - 3700, 3608, 4600
+  * DC 3700, 4510, 4610
 
 ### Unraid Config
 - Dashboard - n/a
