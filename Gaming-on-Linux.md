@@ -132,4 +132,7 @@ These libraries may be used by games, launchers, or applications. E.g. Origin, B
     sudo apt update
     sudo apt install lutris
 
-# Other
+# Other Considerations
+* install steam and enable steamplay in settings
+* install qemu/kvm
+* install looking glass
