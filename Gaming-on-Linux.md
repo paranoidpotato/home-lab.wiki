@@ -1,4 +1,9 @@
-## The setup with Ubuntu on an Nvidia GPU
+# Overview
+
+Install drivers, and wine per the documentation below.
+
+Then install Lutris, Steam, and 
+
 #### Install Drivers
 * https://github.com/lutris/docs/blob/master/InstallingDrivers.md#ubuntu
 #### Install Wine
@@ -135,5 +140,5 @@ These libraries may be used by games, launchers, or applications. E.g. Origin, B
 ---
 # Other Considerations
 * install steam and enable steamplay in settings (this enables proton)
-* install qemu/kvm
-* install looking glass
+* install qemu-kvm
+  * install looking glass
