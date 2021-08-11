@@ -1,4 +1,4 @@
-## The setup for with ubuntu on an nvidia GPU
+## The setup with Ubuntu on an Nvidia GPU
 #### Install Drivers
 * https://github.com/lutris/docs/blob/master/InstallingDrivers.md#ubuntu
 #### Install Wine
@@ -6,7 +6,7 @@
 #### Install Lutris
 * https://lutris.net/downloads/
 
---
+---
 
 # Install Drivers
 ## Ubuntu
