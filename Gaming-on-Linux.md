@@ -14,30 +14,27 @@ For any games that won't work -- install qemu-kvm with looking glass (docs comin
 * https://lutris.net/downloads/
 
 ---
+# 0. Pre-reqs
+Enable 32 bit architecture:
+
+    sudo dpkg --add-architecture i386 
 
 # 1. Install Drivers
 ## Ubuntu
-
 ### Nvidia:
-
-To get the latest Nvidia drivers it is necessary to add the [Proprietary GPU Drivers PPA](https://launchpad.net/~graphics-drivers/+archive/ubuntu/ppa):
+[Proprietary Nvidia GPU Drivers PPA](https://launchpad.net/~graphics-drivers/+archive/ubuntu/ppa):
 
     sudo add-apt-repository ppa:graphics-drivers/ppa
-
-Enable 32 bit architecture (if you haven't already):
-
-    sudo dpkg --add-architecture i386 
 
 Update to refresh packages:
 
     sudo apt update
 
-_**Warning**: Please ensure your graphics card is supported by the 465 driver before installing._
-_For a list of supported GPUs click here: https://www.nvidia.com/Download/driverResults.aspx/163238/en-us
+_**Warning**: Please ensure your graphics card is supported by the driver before installing._
 
-Install the 465 driver:
+Install the 470 driver:
 
-    sudo apt install nvidia-driver-465
+    sudo apt install nvidia-driver-470
 
 Install support for Vulkan API (will be functional only if you have a [Vulkan capable GPU](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility)):
 
@@ -51,9 +48,6 @@ Add [kisak-mesa PPA](https://launchpad.net/~kisak/+archive/ubuntu/kisak-mesa):
 
     sudo add-apt-repository ppa:kisak/kisak-mesa
 
-Enable 32 bit architecture (if you haven't already):
-
-    sudo dpkg --add-architecture i386 
 
 Upgrade your system:
 
@@ -75,19 +69,9 @@ _Note: Only Ubuntu 18.04 and higher is supported for AMD and Intel graphics._
 _Note for Intel integrated graphics users: Only Skylake, Kaby Lake, and Coffee Lake offer full Vulkan support. Broadwell, Haswell and Ivy Bridge only offer partial support, which may not work with a lot of games. Sandy Bridge and older lack any Vulkan support whatsoever._
 
 # 2. Install Wine
-Although Lutris provides and uses its own Wine builds, we still recommend you install all of Wine's dependencies to ensure a working experience. The easiest way to get them is to install Wine system-wide through your package manager.
-
-The version of Wine installed should not matter, it is not even required for Wine to be present as long as all dependencies are satisfied. Although, Lutris will display a warning message if it cannot detect an existing installation of Wine.
-
-# Distribution-specific instructions
-
-Below are a list of commands specific to your distribution. Please, follow them before asking for support.
+It is recommended to install Wine system-wide through your package manager.
 
 ## Ubuntu/Linux Mint/Ubuntu derivatives
-
-Enable 32 bit architecture (if you haven't already): 
-
-    sudo dpkg --add-architecture i386 
 
 Download and add the repository key:
 
@@ -104,25 +88,16 @@ Add the repository:
 |Ubuntu 19.10      | sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/ubuntu/ eoan main'
 |Ubuntu 19.04      | sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/ubuntu/ disco main'
 |Ubuntu 18.10      | sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/ubuntu/ cosmic main'
-|Ubuntu 18.04<br>Linux Mint 19.x | sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/ubuntu/ bionic main'
-
-**Only for Ubuntu 18.04:**
-Add SDL2 Backports PPA (for Faudio package):
-
-    sudo add-apt-repository ppa:cybermax-dexter/sdl2-backport
 
 Update packages:
 
-    sudo apt-get update
-    sudo apt-get upgrade
+    sudo apt-get update && apt-get upgrade
     
-Install Wine
+Install Wine 
 
-    sudo apt-get install --install-recommends winehq-staging
+    sudo apt-get install --install-recommends winehq-stable
 
-If you receive this error: `The following packages have unmet dependencies`, execute following command instead:
-
-    sudo apt-get install --install-recommends winehq-staging wine-staging wine-staging-i386 wine-staging-amd64
+If you receive this error: `The following packages have unmet dependencies`, refer to the Lutris docs linked above 
 
 For compatibility reasons, install these additional libraries:
 
@@ -132,7 +107,6 @@ libsdl2-2.0-0:i386 libfreetype6:i386 libdbus-1-3:i386 libsqlite3-0:i386
 ```
 
 These libraries may be used by games, launchers, or applications. E.g. Origin, Battle.net, Uplay etc. It's good practice to install these in addition to Wine.
-
 
 # 3. Install Lutris
     sudo add-apt-repository ppa:lutris-team/lutris
