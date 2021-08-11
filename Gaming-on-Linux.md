@@ -8,7 +8,7 @@
 
 ---
 
-# Install Drivers
+# 1. Install Drivers
 ## Ubuntu
 
 ### Nvidia:
@@ -67,7 +67,7 @@ _Note: Only Ubuntu 18.04 and higher is supported for AMD and Intel graphics._
 
 _Note for Intel integrated graphics users: Only Skylake, Kaby Lake, and Coffee Lake offer full Vulkan support. Broadwell, Haswell and Ivy Bridge only offer partial support, which may not work with a lot of games. Sandy Bridge and older lack any Vulkan support whatsoever._
 
-# Install Wine
+# 2. Install Wine
 Although Lutris provides and uses its own Wine builds, we still recommend you install all of Wine's dependencies to ensure a working experience. The easiest way to get them is to install Wine system-wide through your package manager.
 
 The version of Wine installed should not matter, it is not even required for Wine to be present as long as all dependencies are satisfied. Although, Lutris will display a warning message if it cannot detect an existing installation of Wine.
@@ -127,7 +127,7 @@ libsdl2-2.0-0:i386 libfreetype6:i386 libdbus-1-3:i386 libsqlite3-0:i386
 These libraries may be used by games, launchers, or applications. E.g. Origin, Battle.net, Uplay etc. It's good practice to install these in addition to Wine.
 
 
-# Install Lutris
+# 3. Install Lutris
     sudo add-apt-repository ppa:lutris-team/lutris
     sudo apt update
     sudo apt install lutris
