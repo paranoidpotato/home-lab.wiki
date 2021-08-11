@@ -40,7 +40,7 @@ Install support for Vulkan API (will be functional only if you have a [Vulkan ca
 
     sudo apt install libvulkan1 libvulkan1:i386
 
-Reboot to apply changes.
+**Reboot to apply changes.**
 
 ### AMD / Intel:
 
