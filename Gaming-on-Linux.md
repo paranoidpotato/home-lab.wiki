@@ -1,8 +1,10 @@
 # Overview
 
-Install drivers, and wine per the documentation below.
+Install drivers, and wine per the documentation below (pulled from Lutris docs).
 
-Then install Lutris, Steam, and 
+Then install Lutris, and Steam. 
+
+For any games that won't work -- install qemu-kvm with looking glass (docs coming for these)
 
 #### Install Drivers
 * https://github.com/lutris/docs/blob/master/InstallingDrivers.md#ubuntu
