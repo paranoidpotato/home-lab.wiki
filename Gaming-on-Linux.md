@@ -62,7 +62,7 @@ Install support for Vulkan API (will be functional only if you have a [Vulkan ca
     sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 
 
-Reboot to apply changes.
+**Reboot to apply changes.**
 
 _Note: Only Ubuntu 18.04 and higher is supported for AMD and Intel graphics._
 
