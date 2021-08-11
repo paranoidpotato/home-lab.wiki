@@ -116,5 +116,5 @@ These libraries may be used by games, launchers, or applications. E.g. Origin, B
 ---
 # Other Considerations
 * install steam and enable steamplay in settings (this enables proton)
-* install qemu-kvm
+* install qemu-kvm `sudo apt install virt-manager qemu-kvm`
   * install looking glass
