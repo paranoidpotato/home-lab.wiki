@@ -17,6 +17,8 @@
 * [Unifi](https://github.com/aesser11/home-lab/wiki/Unifi)
 * [Minecraft](https://github.com/aesser11/home-lab/wiki/Minecraft)
 * [Valheim](https://github.com/aesser11/home-lab/wiki/Valheim)
+* [ruTorrent](https://github.com/aesser11/home-lab/wiki/ruTorrent)
+* [lancache](https://github.com/aesser11/home-lab/wiki/lancache)
 #### **Unraid Tasks** 
 * [Changing Drives](https://github.com/aesser11/home-lab/wiki/Changing-Drives) 
 * [Expanding Cache](https://github.com/aesser11/home-lab/wiki/Expanding-Cache) 
