@@ -9,6 +9,17 @@
 #### Parity swap procedure
 * https://wiki.unraid.net/The_parity_swap_procedure
 
+## Removing old drives from the array
+* https://wiki.unraid.net/Shrink_array
 
-## Adding new drives to the array
-* 
+## Replace A Cache Drive
+* https://wiki.unraid.net/Replace_A_Cache_Drive
+
+## Replacing a failed Data Drive
+* https://wiki.unraid.net/Replacing_a_Data_Drive
+
+
+
+
+
+
