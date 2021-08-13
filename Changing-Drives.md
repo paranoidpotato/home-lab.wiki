@@ -2,7 +2,7 @@
 * https://wiki.unraid.net/The_parity_swap_procedure
 
 ## Replacing Multiple Data Drives with a Single Larger Drive
-https://wiki.unraid.net/index.php/Replacing_Multiple_Data_Drives_with_a_Single_Larger_Drive
+* https://wiki.unraid.net/index.php/Replacing_Multiple_Data_Drives_with_a_Single_Larger_Drive
 
 ## Removing old drives from the array
 * https://wiki.unraid.net/Shrink_array
