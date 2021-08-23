@@ -1,10 +1,8 @@
 ### useful application addition for importing already purchased dvds and blurays
 * https://github.com/automatic-ripping-machine/automatic-ripping-machine
 
-
-### hardware to get
-* Intel DC SSDs:
-  * DC 3700, 4510, 4610
+### Current nvme cache ssds
+* Intel DC P4510 8TB SSDs
 
 ### Unraid Config
 - Dashboard - n/a
