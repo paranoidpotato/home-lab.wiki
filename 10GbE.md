@@ -8,7 +8,5 @@
 #### References
 * [LTT videos](https://www.youtube.com/user/LinusTechTips/search?query=10gb)
 * [LTT videos](https://www.youtube.com/user/LinusTechTips/search?query=10gb)
-* [LTT videos](https://www.youtube.com/user/LinusTechTips/search?query=10gb)
-* [LTT videos](https://www.youtube.com/user/LinusTechTips/search?query=10gb)
 * [Spreadsheet network map](https://docs.google.com/spreadsheets/d/1jtTP8fYkxbloFGa02qnnmp8nyd9SS7nWSwL_24jDjhU/)
 
