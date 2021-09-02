@@ -1,6 +1,6 @@
 ## Setup steps here
-- settings to change
-- config location
+- import saved docker template
+- update host overrides in pfsense to point to cache server
 
 ### Nuances: 
 - 504 connection resets when slice size was configured to be greater than 2m on steam
