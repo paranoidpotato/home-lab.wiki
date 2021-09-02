@@ -2,6 +2,7 @@
 - import saved docker template https://github.com/aesser11/home-lab/tree/master/unraid/docker-templates
   - see additional env variables here https://lancache.net/docs/containers/monolithic/variables/
 - update host overrides in pfsense to point respective uklans CND domains to cache server
+  - steam is officially supported by simply point `lancache.steamcontent.com` to cache server
 
 ### Issues: 
 - battle.net saw best performance at ~8m slice size still tops out at ~`200mbps`
