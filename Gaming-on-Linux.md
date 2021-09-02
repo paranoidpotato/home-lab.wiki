@@ -1,5 +1,7 @@
 # Overview
 
+Main thing to note: Try and use the windows versions of games with proton as much as possible (it'll interact with existing cache in lancache and those games typically receive more development than a native linux version).
+
 Install drivers, and wine per the documentation below (pulled from Lutris docs).
 
 Then install Lutris, and Steam. 
