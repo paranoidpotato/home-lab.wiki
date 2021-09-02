@@ -5,7 +5,7 @@
   - steam is officially supported by simply point `lancache.steamcontent.com` to cache server
 
 ### Issues: 
-- battle.net saw best performance at ~8m slice size still tops out at ~`200mbps`
+- battle.net saw best performance at ~8m slice size, but still only tops out at ~`200mbps`
 - steam saw best performance at 1m or 2m slice size, but threw 504 errors when slice was configured to be 2m or greater
 - haven't benchmarked other services, origin was slow -- similar to battle.net
 ```
