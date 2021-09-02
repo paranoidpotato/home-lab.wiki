@@ -1,9 +1,3 @@
-### useful application addition for importing already purchased dvds and blurays
-* https://github.com/automatic-ripping-machine/automatic-ripping-machine
-
-### Current nvme cache ssds
-* Intel DC P4510 8TB SSDs
-
 ### Unraid Config
 - Dashboard - n/a
 - Main Disk Assignments
@@ -38,11 +32,7 @@
 - VM Manager ![config-img-here]()
 - 
 **Network Services**
-- AFP ![config-img-here]()
-- NFS ![config-img-here]()
 - SMB ![config-img-here]()
-- FTP Server ![config-img-here]()
-- Syslog Server ![config-img-here]()
 - 
 **User Preferences**
 - Confirmations ![config-img-here]()
