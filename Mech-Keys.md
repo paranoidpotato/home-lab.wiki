@@ -1,6 +1,7 @@
 ## QMK Setup
 * install qmk msys [QMK MSYS](https://msys.qmk.fm/)
 * setup build env `qmk setup`
+* for reference see: https://github.com/aesser11/home-lab/tree/master/keyboards 
 
 ## Useful QMK commands
 ### Create a new keymap
