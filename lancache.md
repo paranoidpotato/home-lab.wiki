@@ -1,5 +1,6 @@
 ## Setup steps here
 - import saved docker template
+  - see additional env variables here https://lancache.net/docs/containers/monolithic/variables/
 - update host overrides in pfsense to point to cache server
 
 ### Nuances: 
@@ -19,7 +20,7 @@ normal cache entry - star wars squadrons
 ```
 - battle.net saw best performance at ~8m slice size
 
-### unbound custom config as of 2021-08-12
+### Unbound custom config as of 2021-08-12
 ```
 server:
 
