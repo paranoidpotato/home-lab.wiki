@@ -1,12 +1,17 @@
 ### How to setup direct connection to desktop to server direct for 10GbE+
 #### Windows Desktop
 * Static IP config
-* Driver config (jumbo frames etc...)
+* Driver config 
+  * Jumbo frames
+  * Max out Transmit buffers 
+  * Max out Receive buffers
+  * Enable receive side scaling
+  * Max out RSS processors
+  * Max out RSS queues
 #### Unraid Server
 * Static IP config
 * MTU 9000
 #### References
-* [LTT videos](https://www.youtube.com/user/LinusTechTips/search?query=10gb)
-* [LTT videos](https://www.youtube.com/user/LinusTechTips/search?query=10gb)
-* [Spreadsheet network map](https://docs.google.com/spreadsheets/d/1jtTP8fYkxbloFGa02qnnmp8nyd9SS7nWSwL_24jDjhU/)
+* https://www.youtube.com/watch?v=D03t890dKTU
+* https://docs.google.com/spreadsheets/d/1jtTP8fYkxbloFGa02qnnmp8nyd9SS7nWSwL_24jDjhU/
 
