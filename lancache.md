@@ -3,8 +3,9 @@
   - see additional env variables here https://lancache.net/docs/containers/monolithic/variables/
 - update host overrides in pfsense to point to cache server
 
-### Nuances: 
-- 504 connection resets when slice size was configured to be greater than 2m on steam
+### Issues: 
+- battle.net saw best performance at ~8m slice size still tops out at ~`200mbps`
+- steam saw best performance at 1m or 2m slice size, but threw 504 errors when slice was configured to be 2m or greater
 ```
 civ
 [steam] 192.168.1.188 / - - - [01/Sep/2021:21:50:51 -0500] "GET /depot/8931/chunk/0ce23b67c7cbc5b99ee78484c0597eee7515c790 HTTP/1.1" 504 192 "-" "Valve/Steam HTTP Client 1.0" "MISS" "cache4-atl1.steamcontent.com" "-"
@@ -18,7 +19,6 @@ normal cache entry - star wars squadrons
 [steam] 192.168.1.188 / - - - [01/Sep/2021:22:07:59 -0500] "GET /depot/1222731/chunk/1d1453eb7488b9b6561c258f87d7eb51c48ad181 HTTP/1.1" 200 1059232 "-" "Valve/Steam HTTP Client 1.0" "MISS" "cache25-iad1.steamcontent.com" "-"
 
 ```
-- battle.net saw best performance at ~8m slice size
 
 ### Unbound custom config as of 2021-08-12
 ```
