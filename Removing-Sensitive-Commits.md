@@ -1,27 +1,27 @@
 Deleting the .git folder may cause problems in your git repository. If you want to delete all your commit history but keep the code in its current state, it is very safe to do it as in the following:
 
-Checkout
+1. Checkout
 
-git checkout --orphan latest_branch
+`git checkout --orphan new_branch`
 
-Add all the files
+2. Add all the files
 
-git add -A
+`git add -A`
 
-Commit the changes
+3. Commit the changes
 
-git commit -am "commit message"
+`git commit -am "commit message"`
 
-Delete the branch
+3. Delete the branch
 
-git branch -D main
+`git branch -D bad_branch`
 
-Rename the current branch to main
+4. Rename the current branch to main
 
-git branch -m main
+`git branch -m main`
 
-Finally, force update your repository
+5. Finally, force update your repository
 
-git push -f origin main
+`git push -f origin main`
 
-PS: this will not keep your old commit history around
+PS: this will not keep the old commit history around
