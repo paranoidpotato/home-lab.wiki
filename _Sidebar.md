@@ -2,6 +2,8 @@
 * [General](https://github.com/aesser11/home-lab/wiki/General)
 * [To Do](https://github.com/aesser11/home-lab/wiki/To-Do)
 * [Improvements](https://github.com/aesser11/home-lab/wiki/Improvements)
+#### **Programming**
+* [Removing Sensitive Commits](https://github.com/aesser11/home-lab/wiki/Removing-Sensitive-Commits)
 #### [Unraid](https://github.com/aesser11/home-lab/wiki/Unraid-Setup)
 * [Shares](https://github.com/aesser11/home-lab/wiki/Shares)
 * [Plugins](https://github.com/aesser11/home-lab/wiki/Plugins)
