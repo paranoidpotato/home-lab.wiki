@@ -1,3 +1,5 @@
 ## Setup steps here
-- settings to change
-- config location
+- docker template
+- wg0.conf -> canada?
+- rtorrent.rc -> persistent settings?
+- 
