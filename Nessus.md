@@ -1,5 +1,5 @@
 ### Initial Setup
-- Load from template
+- Load from docker template (or install from community apps plugin)
 - Get setup key from nessus essentials
 - Container takes a long time to initialize plugins/packages for a first time run
 
