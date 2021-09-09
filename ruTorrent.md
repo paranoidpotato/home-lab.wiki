@@ -9,7 +9,7 @@
 [info] ca-ontario.privacy.network
 ```
 
-- copy `/rtorrent/config/rtorrent.rc` (disable dht/pex, enable 1mbps up cap, set dirs)
+- copy `/rtorrent/config/rtorrent.rc` (disable dht/pex, enable 1mbps up cap, set dirs, enable watch)
 
 - torrents are located in /conf/torrents?
 
