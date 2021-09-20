@@ -26,7 +26,7 @@ Re enable fast boot and set to 1 sec post delay
 
 ## Others (need to organize)
 
-xmp2 and maximums memory enhancement level 1, verify with spd settings
+xmp2 and maximums memory enhancement level 1 (lvl 1 for compatibility lvl 2 for overclocking), verify with spd settings
 
 Enable 4g decoding and enable resizable bar
 
