@@ -22,6 +22,14 @@
 * Q-led to show cpu temp
 * Fan config
 
-Re enable fast boot
+Re enable fast boot and set to 1 sec post delay
 
-xmp1 vs xmp2? timings changed
+## Others (need to organize)
+
+xmp2 and maximums memory enhancement level 1, verify with spd settings
+
+Enable 4g decoding and enable resizable bar
+
+Set pch pcie slot to x4 mode
+
+Disable network stack
