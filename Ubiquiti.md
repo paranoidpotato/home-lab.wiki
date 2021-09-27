@@ -1,8 +1,8 @@
 ## WiFi setup/settings to change
-* wifi transmit power
-* band steering
-* netmask
-* dhcp
+* wifi transmit power max
+* band steering enabled
+* netmask to lan cidr block
+* disable dhcp server or remove domain name if set automatically
 * auto controller updates? (docker should take care of this)
 * auto firmware updates
 
@@ -12,6 +12,7 @@
 
 # How To
 ## adopt access point
+* ssh into access point use command `set-default` to reset AP to be ready for adoption
 
 ## remove items from an old controller (if they weren't abandoned from that controller)
 
