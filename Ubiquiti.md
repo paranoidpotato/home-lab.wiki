@@ -18,3 +18,4 @@
 
 
 ## references
+* https://help.ui.com/hc/en-us/articles/205143490-UniFi-How-to-Reset-Devices-to-Factory-Defaults#3
