@@ -3,6 +3,8 @@
 * band steering
 * netmask
 * dhcp
+* auto controller updates? (docker should take care of this)
+* auto firmware updates
 
 ## Switch setup/settings to change
 
