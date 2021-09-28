@@ -44,3 +44,4 @@
 * [Gaming on Linux](https://github.com/aesser11/home-lab/wiki/Gaming-on-Linux)
 #### Other
 * [Mech Keys](https://github.com/aesser11/home-lab/wiki/Mech-Keys)
+* [NIC Firmware Updates](https://github.com/aesser11/home-lab/wiki/NIC-Firmware-Updates)
