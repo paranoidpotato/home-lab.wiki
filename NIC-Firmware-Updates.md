@@ -9,4 +9,5 @@
 #### utility downloads
 * https://www.mellanox.com/products/adapter-software/firmware-tools
 * https://www.mellanox.com/products/adapter-software/ethernet/windows/winof-2
+
 for connect-x4 and newer use WinOF-2 `Mlx5cmd.exe -Stat` instead of `vstat.exe`
