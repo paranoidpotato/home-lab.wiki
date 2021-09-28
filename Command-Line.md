@@ -14,5 +14,5 @@ or
 ## Check/update the current active bonded interfaces
 #### check
 `cat /sys/class/net/bond0/bonding/active_slave`
-#### update
+#### update to eth0
 `echo eth0 > /sys/class/net/bond0/bonding/active_slave`
