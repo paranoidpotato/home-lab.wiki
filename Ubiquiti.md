@@ -13,6 +13,7 @@
 * rstp priority increase
 
 ## Other setup/settings to change
+* system -> controller configuration -> Override Inform Host to `192.168.1.69` (to prevent adoption drops after controller restarts when network is in bridge mode)
 * disable auto controller app updates? (docker should take care of this)
 * enable/setup auto firmware updates for devices
 * set domain name to `uber.lan` wherever applicable
