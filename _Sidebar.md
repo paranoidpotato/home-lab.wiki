@@ -27,6 +27,7 @@
 * [Expanding Cache](https://github.com/aesser11/home-lab/wiki/Expanding-Cache) 
 * [Changing the Flash Drive](https://github.com/aesser11/home-lab/wiki/Changing-the-Flash-Drive) 
 * [Increasing the Log Size](https://github.com/aesser11/home-lab/wiki/Increasing-the-Log-Size)
+* [Reinstalling w/ Config](https://github.com/aesser11/home-lab/wiki/Reinstalling-w-Config)
 * [Command Line](https://github.com/aesser11/home-lab/wiki/Command-Line)
 #### [Network](https://github.com/aesser11/home-lab/wiki/Network)
 * [pfSense](https://github.com/aesser11/home-lab/wiki/pfSense)
