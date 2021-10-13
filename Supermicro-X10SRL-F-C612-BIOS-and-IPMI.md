@@ -1,12 +1,13 @@
-## IPMI
-after bmc reset change the following located in configuration tab
+## IPMI Settings
+after bmc reset change the following located in configuration tab (uncheck all 3 preserve options to update)
 
 * Date and Time
 * Network
 * Users (update pwd)
 * Fan Mode
 
-## Settings
+## BIOS Settings
+(only uncheck the first 2 options when updating -- leave Preserve SMBIOS checked)
 * main
   * set date/time
 * advanced
