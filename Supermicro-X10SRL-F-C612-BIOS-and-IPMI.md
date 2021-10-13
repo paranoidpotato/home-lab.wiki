@@ -1,3 +1,10 @@
+## IPMI
+after bmc reset change the following located in configuration tab
+
+* NTP
+* Network
+* Fan mode
+
 ## Settings
 * main
   * set date/time
