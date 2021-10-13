@@ -34,7 +34,7 @@
 * [Ubiquiti](https://github.com/aesser11/home-lab/wiki/Ubiquiti)
 * [10GbE+](https://github.com/aesser11/home-lab/wiki/10GbE)
 #### [Reimaging](https://github.com/aesser11/home-lab/wiki/Reimaging)
-* [Supermicro X10SRL-F C612 BIOS](https://github.com/aesser11/home-lab/wiki/Supermicro-X10SRL-F-C612-BIOS)
+* [Supermicro X10SRL-F C612 BIOS](https://github.com/aesser11/home-lab/wiki/Supermicro-X10SRL-F-C612-BIOS-and-IPMI)
 * [Z390 BIOS](https://github.com/aesser11/home-lab/wiki/Z390-BIOS)
 * [X570 BIOS](https://github.com/aesser11/home-lab/wiki/X570-BIOS)
 * [macOS](https://github.com/aesser11/home-lab/wiki/macOS)
