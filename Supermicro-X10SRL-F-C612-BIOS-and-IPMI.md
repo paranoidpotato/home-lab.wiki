@@ -11,6 +11,11 @@ after bmc reset change the following located in configuration tab (uncheck all 3
 * main
   * set date/time
 * advanced
+  * advanced power management configuration
+    * power technology - `energy efficient`
+    * energy performance tuning - `disable`
+    * energy performance bias setting - `performance`
+    * energy efficient turbo - `disabled`
   * sata configuration
     * disable hot plug (could cause issues with OS defaulting to write_caching)
     * ssd ports as ssd
