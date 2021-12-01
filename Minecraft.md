@@ -59,6 +59,9 @@ docker template modifications:
 * UID: `1011` (minecraftjavasvc)
 * GID: `100`
 
+### ports to forward
+UDP and TCP 25565
+
 ***
 ### java server setup checklist
 `ops.json`
