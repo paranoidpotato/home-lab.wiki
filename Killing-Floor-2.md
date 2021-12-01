@@ -55,6 +55,7 @@ bUsedForTakeover=FALSE
 
 ### Linux servers currently do not create the proper cache folder, you must create it inside your server install directory:
 `mkdir -p ./KFGame/Cache`
+
 `chown -R steamcmdsvc:users /Cache`
 
 ***
