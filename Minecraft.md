@@ -1,13 +1,13 @@
 ## remote console access from command line
-`docker exec -u minecraft -ti minecraftjava screen -xS Minecraft`
-
-`docker exec -u minecraft -ti minecraftbedrock screen -xS Minecraft`
+`docker exec -u minecraft -ti <container name> screen -xS Minecraft`
 
 > to exit the screen session press `CTRL+A` and then `CTRL+D`
 
+Or user the web console http://192.168.1.69:9011/
+
 ## console command quick reference
 | command | description |
-|----------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|-|-|
 | **ban** `<playername> [reason]` | Blacklists the name playername from the server so that they can no longer connect. Note: Bans supersede any whitelisting in place. |
 | **ban-ip** `<ip \| playername>` | Blacklists an IP address so that all subsequent connections from it are rejected. |
 | **banlist** `[ips]` | Displays the banlist. To display banned IP addresses, use the command "banlist ips" |
@@ -25,50 +25,47 @@
 | **whitelist** `list` | Displays all players in the whitelist. |
 | **whitelist** `<on \| off>` | Enables/disables the server's use of a whitelist. Note: Server ops will alwaysbe able to connect when the whitelist is active, even if their names do not appear in the whitelist. |
 | **whitelist** `reload` | Reloads the list of playernames in white-list.txt from disk (used when white-list.txt has been modified outside of Minecraft). |
+***
 
+### users to whitelist
+| username | identity | notes |
+|----------|----------|----------|
+| `Steve0Kinev0` | me | all powerful server admin |
+| `Carlton` or `Carlton94` ??? | | |
+| `marmalade_toast` | Rachel | |
+| `Joshpoint0` | Josh | |
+| `MatsMaLife` | Yourri | |
+| `BartFart68` | Brian | |
+| `annabingsu` | Anna | |
+| `emptyseatcushion`??? | who dis? ||
+| `Purps98` | who dis? | |
+| `Atticus85` | | quynhs friend |
+| `J4yv1L ` | | quynhs friend |
+| `` | tyler | |
+| `` | yayi | |
+| `` | reese | |
+| `` | quynh | |
+| `` | | |
 ***
 
 ## installation
-* using `ich777` images - [unraid forum](https://forums.unraid.net/topic/79530-support-ich777-gameserver-dockers/)
-* install through the community applications plugin
-
-#### java: 
-* https://hub.docker.com/r/ich777/minecraftbasicserver
-* https://github.com/ich777/docker-minecraft-basic-server
+* install ich777 minecraft basic server through the community applications plugin
 
 docker template modifications:
 * Name: minecraftjava
 * ServerFiles: /mnt/user/apps/docker/appdata/minecraft
-* XMS Size: 8192
-* XMX Size: 8192
 * Accept EULA: true
-* UDP - Game Port: 25565
+* add UDP - Game Port: 25565
 * UID: 1011 (minecraftjavasvc)
 * GID: 100
 
-#### bedrock: 
-* https://hub.docker.com/r/ich777/minecraftbedrockserver/
-* https://github.com/ich777/docker-minecraft-bedrock
-
-docker template modifications:
-* Name: minecraftbedrock
-* ServerFiles: /mnt/user/apps/docker/appdata/minecraftbedrockedition
-* UID: 1010 (minecraftbedrocksvc)
-* GID: 100
-
-#### launch parameters
-* currently used `${EXTRA_JVM_PARAMS}`
-
-`-server -XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:+AlwaysPreTouch -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:InitiatingHeapOccupancyPercent=15 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1 -Dusing.aikars.flags=https://mcflags.emc.gs -Daikars.new.flags=true`
-
-* Xms and Xmx size `10240`
-
-`screen -S Minecraft -L -Logfile ${SERVER_DIR}/masterLog.0 -d -m ${SERVER_DIR}/runtime/${RUNTIME_NAME}/bin/java ${EXTRA_JVM_PARAMS} -Xmx${XMX_SIZE}M -Xms${XMS_SIZE}M -jar ${SERVER_DIR}/${JAR_NAME}.jar nogui ${GAME_PARAMS}`
-
-* check http://192.168.1.69/Tools/Processes for actual args that were passed
+reference
+* using `ich777` images - [unraid forum](https://forums.unraid.net/topic/79530-support-ich777-gameserver-dockers/)
+#### java sources: 
+* [docker hub](https://hub.docker.com/r/ich777/minecraftbasicserver)
+* [github source](https://github.com/ich777/docker-minecraft-basic-server)
 
 ***
-
 ## java server setup checklist
 #### ops.json
 ``` json
@@ -111,6 +108,16 @@ network-compression-threshold=256 [-1,0,64-1500]
 0 - compress everything
 MTU max 1500
 ```
+***
+#### bedrock: 
+* https://hub.docker.com/r/ich777/minecraftbedrockserver/
+* https://github.com/ich777/docker-minecraft-bedrock
+
+docker template modifications:
+* Name: minecraftbedrock
+* ServerFiles: /mnt/user/apps/docker/appdata/minecraftbedrockedition
+* UID: 1010 (minecraftbedrocksvc)
+* GID: 100
 
 ## bedrock server setup checklist
 #### ops.json
@@ -145,7 +152,18 @@ motd=snarf snarf
 ```
 
 *** 
+#### custom launch parameters (experimental)
+* currently used `${EXTRA_JVM_PARAMS}`
 
+`-server -XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:+AlwaysPreTouch -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:InitiatingHeapOccupancyPercent=15 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1 -Dusing.aikars.flags=https://mcflags.emc.gs -Daikars.new.flags=true`
+
+* Xms and Xmx size `10240`
+
+`screen -S Minecraft -L -Logfile ${SERVER_DIR}/masterLog.0 -d -m ${SERVER_DIR}/runtime/${RUNTIME_NAME}/bin/java ${EXTRA_JVM_PARAMS} -Xmx${XMX_SIZE}M -Xms${XMS_SIZE}M -jar ${SERVER_DIR}/${JAR_NAME}.jar nogui ${GAME_PARAMS}`
+
+* check http://192.168.1.69/Tools/Processes for actual args that were passed
+
+***
 ## TPS (tick per second) lag troubleshooting
 IN-GAME CAUSES OF TPS LAG
 
@@ -189,25 +207,3 @@ There is a bug regarding the dat files in the "world/data" folder: https://bugs.
 * https://www.reddit.com/r/admincraft/comments/87i0hi/keeping_up_with_cant_keep_up_an_overloaded_guide/
 * https://www.reddit.com/r/feedthebeast/comments/b1wd7n/should_i_use_the_xxuseparallelgc_jvm_argument_or/
 * https://aikar.co/2018/07/02/tuning-the-jvm-g1gc-garbage-collector-flags-for-minecraft/
-
-***
-
-### users to whitelist
-| username | identity | notes |
-|----------|----------|----------|
-| `Steve0Kinev0` | me | all powerful server admin |
-| `Carlton` or `Carlton94` ??? | | |
-| `marmalade_toast` | Rachel | |
-| `Joshpoint0` | Josh | |
-| `MatsMaLife` | Yourri | |
-| `BartFart68` | Brian | |
-| `annabingsu` | Anna | |
-| `emptyseatcushion`??? | who dis? ||
-| `Purps98` | who dis? | |
-| `Atticus85` | | quynhs friend |
-| `J4yv1L ` | | quynhs friend |
-| `` | tyler | |
-| `` | yayi | |
-| `` | reese | |
-| `` | quynh | |
-| `` | | |
