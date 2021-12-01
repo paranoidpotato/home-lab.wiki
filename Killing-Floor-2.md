@@ -15,6 +15,7 @@ or with admin credentials in the game console
 ```
 start .\Binaries\win64\kfserver kf-bioticslab
 ```
+
 `./KFGame/Config/LinuxServer-KFGame.ini`
 ```
 [Engine.GameInfo]
@@ -57,6 +58,14 @@ bUsedForTakeover=FALSE
 `mkdir -p ./KFGame/Cache`
 
 `chown -R steamcmdsvc:users /Cache`
+
+### Future improvements/additions
+
+can edit `./KF2Server.bat` to add `?configsubdir=`
+
+this creates and reads settings from a sub directory under ./KFGame/Config which allows you to configure .INI settings on a per server basis.
+
+e.g. `start .\Binaries\win64\kfserver kf-bioticslab?configsubdir=KF2Server-Normal-Long1` 
 
 ***
 ### Sources
