@@ -69,24 +69,24 @@ docker template modifications:
 
 `server.properties`
 change from defaults
-``` json
-pvp=false
-snooper-enabled=false
-max-players=32
-enable-rcon=true
-rcon.password=saved in password manager
-online-mode=true
+``` 
+level-name=minegoblins
 motd=gabagool
-spawn-protection=0
-enforce-whitelist=true
-white-list=true
-sync-chunk-writes=false
-level-name=minegoblins or whatever
+pvp=false
+max-players=32
+online-mode=true
 max-build-height=320 (part of 1.18 update)
+enable-rcon=true
+sync-chunk-writes=false
+rcon.password=saved in password manager
+white-list=true
+snooper-enabled=false
+enforce-whitelist=true
+spawn-protection=0
 ```
 
 possibly change in the future
-``` json
+```
 view-distance=10 [3-32]
 network-compression-threshold=256 [-1,0,64-1500]
 ```
