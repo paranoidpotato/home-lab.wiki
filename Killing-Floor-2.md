@@ -3,6 +3,7 @@
 - steamcmd `/mnt/user/apps/docker/appdata/steamcmd`
 - server files `/mnt/user/apps/docker/appdata/killingfloor2`
 - tcp web admin `8888` (container port 8080)
+- uid `1020` (steamcmdsvc)
 
 ### Modified configs
 `./KF2Server.bat`
