@@ -1,11 +1,11 @@
-## remote console access from command line
+### remote console access from command line
 `docker exec -u minecraft -ti <container name> screen -xS Minecraft`
 
 > to exit the screen session press `CTRL+A` and then `CTRL+D`
 
 Or user the web console http://192.168.1.69:9011/
 
-## console command quick reference
+### console command quick reference
 | command | description |
 |-|-|
 | **ban** `<playername> [reason]` | Blacklists the name playername from the server so that they can no longer connect. Note: Bans supersede any whitelisting in place. |
@@ -48,7 +48,7 @@ Or user the web console http://192.168.1.69:9011/
 | `` | | |
 ***
 
-## installation
+### installation
 * install ich777 minecraft basic server through the community applications plugin
 
 docker template modifications:
@@ -58,12 +58,6 @@ docker template modifications:
 * add UDP - Game Port: 25565
 * UID: 1011 (minecraftjavasvc)
 * GID: 100
-
-reference
-* using `ich777` images - [unraid forum](https://forums.unraid.net/topic/79530-support-ich777-gameserver-dockers/)
-#### java sources: 
-* [docker hub](https://hub.docker.com/r/ich777/minecraftbasicserver)
-* [github source](https://github.com/ich777/docker-minecraft-basic-server)
 
 ***
 ## java server setup checklist
@@ -109,3 +103,8 @@ network-compression-threshold=256 [-1,0,64-1500]
 MTU max 1500
 ```
 ***
+### reference
+* using `ich777` images - [unraid forum](https://forums.unraid.net/topic/79530-support-ich777-gameserver-dockers/)
+#### java sources: 
+* [docker hub](https://hub.docker.com/r/ich777/minecraftbasicserver)
+* [github source](https://github.com/ich777/docker-minecraft-basic-server)
