@@ -1,4 +1,5 @@
 #### bedrock: 
+* install through community applications plugin
 * https://hub.docker.com/r/ich777/minecraftbedrockserver/
 * https://github.com/ich777/docker-minecraft-bedrock
 
