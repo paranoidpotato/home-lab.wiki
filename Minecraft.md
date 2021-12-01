@@ -189,3 +189,25 @@ There is a bug regarding the dat files in the "world/data" folder: https://bugs.
 * https://www.reddit.com/r/admincraft/comments/87i0hi/keeping_up_with_cant_keep_up_an_overloaded_guide/
 * https://www.reddit.com/r/feedthebeast/comments/b1wd7n/should_i_use_the_xxuseparallelgc_jvm_argument_or/
 * https://aikar.co/2018/07/02/tuning-the-jvm-g1gc-garbage-collector-flags-for-minecraft/
+
+***
+
+### users to whitelist
+| username | identity | notes |
+|----------|----------|----------|
+| `Steve0Kinev0` | me | all powerful server admin |
+| `Carlton` or `Carlton94` ??? | | |
+| `marmalade_toast` | Rachel | |
+| `Joshpoint0` | Josh | |
+| `MatsMaLife` | Yourri | |
+| `BartFart68` | Brian | |
+| `annabingsu` | Anna | |
+| `emptyseatcushion`??? | who dis? ||
+| `Purps98` | who dis? | |
+| `Atticus85` | | quynhs friend |
+| `J4yv1L ` | | quynhs friend |
+| `` | tyler | |
+| `` | yayi | |
+| `` | reese | |
+| `` | quynh | |
+| `` | | |
