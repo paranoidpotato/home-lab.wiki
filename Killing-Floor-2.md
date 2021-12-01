@@ -29,6 +29,13 @@ ShortName=SnarfKFServer
 bEnabled=true
 ```
 
+ports
+udp game 7777
+udp query 27015
+tcp web admin 8080:8888
+udp steam 20560
+
+
 ***
 ### Sources
 * https://forums.unraid.net/topic/79530-support-ich777-gameserver-dockers/
