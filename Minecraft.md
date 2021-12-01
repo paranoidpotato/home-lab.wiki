@@ -3,7 +3,7 @@
 
 > to exit the screen session press `CTRL+A` and then `CTRL+D`
 
-Or user the web console http://192.168.1.69:9011/
+Or user the web console http://192.168.1.69:9011
 
 ### console command quick reference
 | command | description |
@@ -52,26 +52,22 @@ Or user the web console http://192.168.1.69:9011/
 * install ich777 minecraft basic server through the community applications plugin
 
 docker template modifications:
-* Name: minecraftjava
-* ServerFiles: /mnt/user/apps/docker/appdata/minecraft
-* Accept EULA: true
-* add UDP - Game Port: 25565
-* UID: 1011 (minecraftjavasvc)
-* GID: 100
+* Name: `minecraftjava`
+* ServerFiles: `/mnt/user/apps/docker/appdata/minecraft`
+* Accept EULA: `true`
+* add `UDP - Game Port: 25565`
+* UID: `1011` (minecraftjavasvc)
+* GID: `100`
 
 ***
-## java server setup checklist
-#### ops.json
-``` json
-add usernames in the console
-```
+### java server setup checklist
+`ops.json`
+> add usernames in the console
 
-#### whitelist.json
-``` json
-add usernames in the console 
-```
+`whitelist.json`
+> add usernames in the console 
 
-#### server.properties
+`server.properties`
 change from defaults
 ``` json
 pvp=false
@@ -80,16 +76,15 @@ max-players=32
 enable-rcon=true
 rcon.password=saved in password manager
 online-mode=true
-motd=snarf snarf
+motd=gabagool
 spawn-protection=0
 enforce-whitelist=true
 white-list=true
 sync-chunk-writes=false
+level-name=minegoblins or whatever
+max-build-height=320 (part of 1.18 update)
 ```
-set this if config allows
-``` json
-server-name=minegoblins or whatever assuming the parameter exists
-```
+
 possibly change in the future
 ``` json
 view-distance=10 [3-32]
