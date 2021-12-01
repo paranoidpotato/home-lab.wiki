@@ -36,12 +36,15 @@ ShortName=SnarfKFServer
 bEnabled=true
 ```
 
-ports
-udp game 7777
-udp query 27015
-tcp web admin 8080:8888
-udp steam 20560
+### ports
+- udp game 7777 (forward?)
+- udp query 27015 (forward?)
+- tcp web admin 8080:8888
+- udp steam 20560 (forward?)
 
+### Linux servers currently do not create the proper cache folder, you must create it inside your server install directory:
+`mkdir -p ./KFGame/Cache`
+`chown -R steamcmdsvc:users /Cache`
 
 ***
 ### Sources
