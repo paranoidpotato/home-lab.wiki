@@ -31,7 +31,7 @@ Or user the web console http://192.168.1.69:9011
 | username | identity | notes |
 |----------|----------|----------|
 | `Steve0Kinev0` | me | all powerful server admin |
-| `carlton94` | | |
+| `Carlton94` | | |
 | `marmalade_toast` | Rachel | |
 | `Joshpoint0` | Josh | |
 | `MatsMaLife` | Yourri | |
