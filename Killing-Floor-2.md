@@ -1,3 +1,9 @@
+### Installation
+- pull down ich777 killingfloor2 server from the unraid community applications plugin [steamcmd:killingfloor2]
+- steamcmd `/mnt/user/apps/docker/appdata/steamcmd`
+- server files `/mnt/user/apps/docker/appdata/killingfloor2`
+- tcp web admin `8888` (container port 8080)
+
 ### Modified configs
 `./KF2Server.bat`
 ```
