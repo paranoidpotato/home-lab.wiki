@@ -13,6 +13,7 @@
 * [Jackett](https://github.com/aesser11/home-lab/wiki/Jackett)
 * [Lancache](https://github.com/aesser11/home-lab/wiki/lancache)
 * [Minecraft](https://github.com/aesser11/home-lab/wiki/Minecraft)
+* [Minecraft Experimental](https://github.com/aesser11/home-lab/wiki/Minecraft-Experimental)
 * [Nessus](https://github.com/aesser11/home-lab/wiki/Nessus)
 * [Ombi](https://github.com/aesser11/home-lab/wiki/Ombi)
 * [Plex](https://github.com/aesser11/home-lab/wiki/Plex)
