@@ -1,3 +1,8 @@
+### Moderating
+web ui http://192.168.1.69:8888/ServerAdmin/current/info
+
+or with admin credentials in the game console
+
 ### Installation
 - pull down ich777 killingfloor2 server from the unraid community applications plugin [steamcmd:killingfloor2]
 - steamcmd `/mnt/user/apps/docker/appdata/steamcmd`
@@ -34,6 +39,12 @@ ShortName=SnarfKFServer
 ```
 [IpDrv.WebServer]
 bEnabled=true
+```
+
+`./KFGame/Config/LinuxServer-KFEngine.ini`
+```
+[Engine.GameEngine]
+bUsedForTakeover=FALSE
 ```
 
 ### ports
