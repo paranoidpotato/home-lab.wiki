@@ -48,10 +48,10 @@ bUsedForTakeover=FALSE
 ```
 
 ### ports
-- udp game 7777 (forward)
-- udp query 27015 (forward)
-- udp steam 20560 (forward)
-- tcp web admin 8080:8888
+- udp game `7777` (forward)
+- udp query `27015` (forward)
+- udp steam `20560` (forward)
+- tcp web admin `8080:8888`
 
 ### Linux servers currently do not create the proper cache folder, you must create it inside your server install directory:
 `mkdir -p ./KFGame/Cache`
