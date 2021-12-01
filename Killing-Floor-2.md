@@ -53,7 +53,7 @@ bUsedForTakeover=FALSE
 - udp steam `20560` (forward)
 - tcp web admin `8080:8888`
 
-### Linux servers currently do not create the proper cache folder, you must create it inside your server install directory:
+### Linux servers currently do not create the proper cache folder for workshop content. It must be created manually inside the server install directory:
 `mkdir -p ./KFGame/Cache`
 
 `chown -R steamcmdsvc:users /Cache`
