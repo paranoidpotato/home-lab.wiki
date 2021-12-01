@@ -3,9 +3,7 @@
 ```
 start .\Binaries\win64\kfserver kf-bioticslab
 ```
-`./KFGame/Config/`
-
-`LinuxServer-KFGame.ini`
+`./KFGame/Config/LinuxServer-KFGame.ini`
 ```
 [Engine.GameInfo]
 DefaultGame=KFGameContent.KFGameInfo_Survival
@@ -25,7 +23,7 @@ ServerName=Snarftastic Killing Floor 2 Server
 ShortName=SnarfKFServer
 ```
 
-`KFWeb.ini`
+`./KFGame/Config/KFWeb.ini`
 ```
 [IpDrv.WebServer]
 bEnabled=true
