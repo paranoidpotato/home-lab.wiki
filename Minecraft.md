@@ -26,17 +26,6 @@
 | **whitelist** `<on \| off>` | Enables/disables the server's use of a whitelist. Note: Server ops will alwaysbe able to connect when the whitelist is active, even if their names do not appear in the whitelist. |
 | **whitelist** `reload` | Reloads the list of playernames in white-list.txt from disk (used when white-list.txt has been modified outside of Minecraft). |
 
-#### launch parameters
-* currently used `${EXTRA_JVM_PARAMS}`
-
-`-server -XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:+AlwaysPreTouch -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:InitiatingHeapOccupancyPercent=15 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1 -Dusing.aikars.flags=https://mcflags.emc.gs -Daikars.new.flags=true`
-
-* Xms and Xmx size `10240`
-
-`screen -S Minecraft -L -Logfile ${SERVER_DIR}/masterLog.0 -d -m ${SERVER_DIR}/runtime/${RUNTIME_NAME}/bin/java ${EXTRA_JVM_PARAMS} -Xmx${XMX_SIZE}M -Xms${XMS_SIZE}M -jar ${SERVER_DIR}/${JAR_NAME}.jar nogui ${GAME_PARAMS}`
-
-* check http://192.168.1.69/Tools/Processes for actual args that were passed
-
 ***
 
 ## installation
@@ -67,17 +56,28 @@ docker template modifications:
 * UID: 1010 (minecraftbedrocksvc)
 * GID: 100
 
+#### launch parameters
+* currently used `${EXTRA_JVM_PARAMS}`
+
+`-server -XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:+AlwaysPreTouch -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:InitiatingHeapOccupancyPercent=15 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1 -Dusing.aikars.flags=https://mcflags.emc.gs -Daikars.new.flags=true`
+
+* Xms and Xmx size `10240`
+
+`screen -S Minecraft -L -Logfile ${SERVER_DIR}/masterLog.0 -d -m ${SERVER_DIR}/runtime/${RUNTIME_NAME}/bin/java ${EXTRA_JVM_PARAMS} -Xmx${XMX_SIZE}M -Xms${XMS_SIZE}M -jar ${SERVER_DIR}/${JAR_NAME}.jar nogui ${GAME_PARAMS}`
+
+* check http://192.168.1.69/Tools/Processes for actual args that were passed
+
 ***
 
 ## java server setup checklist
 #### ops.json
 ``` json
-add usernames
+add usernames in the console
 ```
 
 #### whitelist.json
 ``` json
-add usernames
+add usernames in the console 
 ```
 
 #### server.properties
@@ -97,7 +97,7 @@ sync-chunk-writes=false
 ```
 set this if config allows
 ``` json
-server-name=Snarftastic Java??? does java server support this option?
+server-name=minegoblins or whatever assuming the parameter exists
 ```
 possibly change in the future
 ``` json
@@ -126,7 +126,7 @@ add usernames
 #### server.properties
 change from defaults
 ``` json
-server-name=Snarftastic Bedrock
+server-name=minebedrockgoblins
 max-players=32
 player-idle-timeout=0
 max-threads=20
