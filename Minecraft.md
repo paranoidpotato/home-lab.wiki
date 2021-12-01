@@ -98,8 +98,7 @@ network-compression-threshold=256 [-1,0,64-1500]
 MTU max 1500
 ```
 ***
-### reference
-* using `ich777` images - [unraid forum](https://forums.unraid.net/topic/79530-support-ich777-gameserver-dockers/)
-#### java sources: 
-* [docker hub](https://hub.docker.com/r/ich777/minecraftbasicserver)
-* [github source](https://github.com/ich777/docker-minecraft-basic-server)
+### references
+* https://forums.unraid.net/topic/79530-support-ich777-gameserver-dockers/
+* https://hub.docker.com/r/ich777/minecraftbasicserver
+* https://github.com/ich777/docker-minecraft-basic-server
