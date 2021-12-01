@@ -60,7 +60,7 @@ docker template modifications:
 * GID: `100`
 
 ### ports to forward
-UDP and TCP 25565
+- UDP and TCP `25565`
 
 ***
 ### java server setup checklist
