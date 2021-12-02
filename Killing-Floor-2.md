@@ -13,7 +13,7 @@ or with admin credentials in the game console
 ### Modified configs
 `./KF2Server.bat`
 ```
-start .\Binaries\win64\kfserver kf-bioticslab
+./Binaries/Win64/KFGameSteamServer.bin.x86_64 kf-bioticslab
 ```
 
 `./KFGame/Config/LinuxServer-KFGame.ini`
