@@ -54,6 +54,9 @@ bUsedForTakeover=FALSE
 - udp steam `20560` (forward)
 - tcp web admin `8080:8888`
 
+### Image url
+https://user-images.githubusercontent.com/9578875/144365598-be5c39ee-a575-41e1-8a74-8546bba65eb8.png
+
 ### Linux servers currently do not create the proper cache folder for workshop content. It must be created manually inside the server install directory:
 `mkdir -p ./KFGame/Cache`
 
