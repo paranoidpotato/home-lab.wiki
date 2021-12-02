@@ -12,7 +12,7 @@ Plugin|Description
 [Unassigned Devices Plus](https://forums.unraid.net/topic/44104-unassigned-devices-managing-disk-drives-and-remote-shares-outside-of-the-unraid-array/)|Format stand alone drives
 
 ### Deprecated
-Plugin|Description|Justification
-:-|:-
-[Dynamix SSD TRIM](https://forums.unraid.net/topic/34889-dynamix-v6-plugins/)|Trim cache drives|[v6.9](https://forums.unraid.net/topic/108308-trim-ssds-on-69/)
+|Plugin|Description|Justification|
+|-|-|
+|[Dynamix SSD TRIM](https://forums.unraid.net/topic/34889-dynamix-v6-plugins/)|Trim cache drives|[v6.9](https://forums.unraid.net/topic/108308-trim-ssds-on-69/)|
 
