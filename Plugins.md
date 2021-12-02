@@ -14,5 +14,5 @@ Plugin|Description
 ### Deprecated
 Plugin|Description|Justification
 :-|:-
-[Dynamix SSD TRIM](https://forums.unraid.net/topic/34889-dynamix-v6-plugins/)|Trim cache drives|https://forums.unraid.net/topic/108308-trim-ssds-on-69/
+[Dynamix SSD TRIM](https://forums.unraid.net/topic/34889-dynamix-v6-plugins/)|Trim cache drives|[v6.9](https://forums.unraid.net/topic/108308-trim-ssds-on-69/)
 
