@@ -51,7 +51,7 @@ Or user the web console http://192.168.1.69:9011
 ### World seeds
 |seed|notes|
 |-|-|
-|`-55529531141856116774`|1.18 mountains!|
+|`-5552953114185611674`|1.18 mountains!|
 ### installation
 * install ich777 minecraft basic server through the community applications plugin
 
