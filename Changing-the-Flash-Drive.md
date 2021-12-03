@@ -7,5 +7,10 @@
 * re-register key on start up
 * take note of previous array assignment, make sure everything looks good and start the array
 
+### NOTE: You can only do this once per year otherwise you have to contact support 
+* https://unraid.net/contact
+* An alternative is setting up a trial key if you need to get up and running right away (start a new install basically, and go from there)
+  * if you want to restore your config and you're within that 12 month replacement window you **MUST** wait for support to help >.<
+
 ## References
 * https://wiki.unraid.net/Manual/Changing_The_Flash_Device
