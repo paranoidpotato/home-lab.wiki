@@ -8,5 +8,4 @@
 * take note of previous array assignment, make sure everything looks good and start the array
 
 ## References
-* https://wiki.unraid.net/UnRAID_6/Changing_The_Flash_Device
 * https://wiki.unraid.net/Manual/Changing_The_Flash_Device
