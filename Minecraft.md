@@ -77,6 +77,7 @@ docker template modifications:
 `server.properties`
 change from defaults
 ``` 
+level-seed=insert seed here if applicable
 level-name=minegoblins
 motd=gabagool
 pvp=false
