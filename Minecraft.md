@@ -110,3 +110,5 @@ MTU max 1500
 * https://forums.unraid.net/topic/79530-support-ich777-gameserver-dockers/
 * https://hub.docker.com/r/ich777/minecraftbasicserver
 * https://github.com/ich777/docker-minecraft-basic-server
+* https://minecraft.fandom.com/wiki/Commands#List_and_summary_of_commands
+* https://minecraft.fandom.com/wiki/Game_rule
