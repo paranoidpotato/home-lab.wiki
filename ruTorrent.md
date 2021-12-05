@@ -22,18 +22,6 @@ Looking at how rtorrent manages files, it looks like it holds every file of ever
 
 I increased it's user limit in `/etc/security/limits.conf` and then set it's max open files with `network.max_open_files.set` in your `rtorrent.rc` file. Once I tuned that appropriately (roughly 10x what I originally had it as) everything started working great.
 ## Plugins
-### Plugins to enable
-```
-erasedata
-
-
-
-unpack
-autotools
-
-history?
-```
-
 ### Plugins to disable
 ```
 extsearch
@@ -60,11 +48,8 @@ cookies
 diskspace
 cpuload
 show_peers_like_wtorrent
-
-channels
-
-
-
+trafic
+chunks
 ```
 
 ### References
