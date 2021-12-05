@@ -50,6 +50,15 @@ cpuload
 show_peers_like_wtorrent
 trafic
 chunks
+_cloudflare
+_getdir
+_noty
+_noty2
+data
+datadir
+
+rpc (since httprpc is enabled?)
+
 ```
 
 ### References
