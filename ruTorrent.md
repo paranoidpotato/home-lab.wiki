@@ -40,6 +40,7 @@ extsearch
 uploadeta
 screenshots
 ratio (ratio groups)
+extratio
 scheduler
 feeds
 retracker
@@ -48,12 +49,20 @@ seedingtime
 throttle
 lookat (find at)
 loginmgr (accounts)
+rss
+rssurlrewrite
+rutracker_check
+spectrogram
+theme
+mediainfo
+edit
+cookies
+diskspace
+cpuload
+show_peers_like_wtorrent
 
 channels
-cookies?
 
-lookat
-loginmgr
 
 
 ```
