@@ -57,9 +57,6 @@ _noty2
 data
 datadir
 bulk_magnet
-
-rpc (since httprpc is enabled?)
-
 ```
 
 ### References
