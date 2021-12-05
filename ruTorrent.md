@@ -24,25 +24,37 @@ I increased it's user limit in `/etc/security/limits.conf` and then set it's max
 ## Plugins
 ### Plugins to enable
 ```
+erasedata
+
+
+
 unpack
 autotools
+
+history?
 ```
 
 ### Plugins to disable
 ```
 extsearch
 uploadeta
-
 screenshots
-ratio groups
-channels
+ratio (ratio groups)
 scheduler
 feeds
 retracker
-findat
-cookies
 xmpp
-accounts
+seedingtime
+throttle
+lookat (find at)
+loginmgr (accounts)
+
+channels
+cookies?
+
+lookat
+loginmgr
+
 
 ```
 
