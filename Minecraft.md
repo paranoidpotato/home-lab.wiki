@@ -31,7 +31,7 @@ Or user the web console http://192.168.1.69:9011
 | username | identity | notes |
 |----------|----------|----------|
 | `Steve0Kinev0` | me | all powerful server admin |
-| `Carlton94` | | |
+| `Carlton94` | Andrew | |
 | `marmalade_toast` | Rachel | |
 | `Joshpoint0` | Josh | |
 | `milabelle32` | Santi | Josh's wife|
@@ -47,6 +47,7 @@ Or user the web console http://192.168.1.69:9011
 | `` | reese | |
 | `UghCatFarts` | quynh | |
 | `Babjira` | Abbay | |
+| `Iceblock23` | Spencer | |
 ***
 
 ### World seeds
