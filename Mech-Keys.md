@@ -1,7 +1,7 @@
 ## QMK Setup
 * install qmk msys [QMK MSYS](https://msys.qmk.fm/)
 * setup build env `qmk setup`
-* keymaps are stored in the /keyboards/ directory
+* keymaps are stored in the `keyboards/` directory
 
 ## Useful QMK commands
 ### Set qmk_firmware to a new home directory
