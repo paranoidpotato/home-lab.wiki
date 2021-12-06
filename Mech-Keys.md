@@ -4,7 +4,7 @@
 * for reference see: https://github.com/aesser11/home-lab/tree/master/keyboards 
 
 ## Useful QMK commands
-### Set qmk_firmware home directory
+### Set qmk_firmware to a new home directory
 ``` bash
 qmk setup -H "C:/Users/Hackerman/Documents/GitHub/qmk_firmware"
 ```
