@@ -30,7 +30,7 @@ qmk compile -kb gmmk/pro -km aesser11
 qmk flash -kb <keyboard> -km <keymap>
 ```
 
-### Putting keyboard into dfu/bootloader mode
+### Putting keyboard into dfu/bootloader mode (my keymap uses `fn` + `r`)
 * Hold down both `shift` keys and press `Pause`
 * Hold down both `shift` keys and press `B`
 * Unplug your keyboard, hold down the `Spacebar` and `B` at the same time, plug in your keyboard and wait a second before releasing the keys
