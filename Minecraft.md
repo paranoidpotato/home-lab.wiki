@@ -37,7 +37,7 @@ Or user the web console http://192.168.1.69:9011
 | `milabelle32` | Santi | Josh's wife|
 | `MatsMaLife` | Yourri | |
 | `BartFart68` | Brian | |
-| `annabingsu` | Anna | |
+| `AnnaBingsu` | Anna | |
 | `emptyseatcushion`??? | who dis? ||
 | `Purps98` | who dis? | |
 | `Atticus85` | | quynhs friend |
