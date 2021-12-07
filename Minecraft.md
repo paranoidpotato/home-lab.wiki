@@ -29,7 +29,7 @@ Or user the web console http://192.168.1.69:9011
 
 ### users to whitelist
 | username | identity | notes |
-|----------|----------|----------|
+|----------|----------|-------|
 | `Steve0Kinev0` | me | all powerful server admin |
 | `Carlton94` | Andrew | |
 | `marmalade_toast` | Rachel | |
@@ -38,16 +38,16 @@ Or user the web console http://192.168.1.69:9011
 | `MatsMaLife` | Yourri | |
 | `BartFart68` | Brian | |
 | `AnnaBingsu` | Anna | |
-| `emptyseatcushion`??? | who dis? ||
+| `Babjira` | Abbay | |
+| `Iceblock23` | Spencer | |
+| `UghCatFarts` | Quynh | |
+| `Atticus85` | name? | Quynhs friend |
+| `J4yv1L ` | Jonathan | Quynhs friend |
+| `emptyseatcushion` | who dis? | |
 | `Purps98` | who dis? | |
-| `Atticus85` | | quynhs friend |
-| `J4yv1L ` | | quynhs friend |
 | `` | tyler | |
 | `` | yayi | |
 | `` | reese | |
-| `UghCatFarts` | quynh | |
-| `Babjira` | Abbay | |
-| `Iceblock23` | Spencer | |
 ***
 
 ### World seeds
