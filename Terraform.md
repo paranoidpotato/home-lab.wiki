@@ -14,6 +14,8 @@
 #### verify you can run docker commands
 `docker run hello-world`
 
+***
+
 ### Terraform!
 #### initialize terraform 
 `terraform init` 
