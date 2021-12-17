@@ -2,7 +2,7 @@
 ### Essential Improvements for all
 ### Essential Improvements for myself
 ***
-## Win10 & 11 txt copied
+# Win10 & 11 txt copied
 #### essential windows 10 settings to change for all installs
 - rename pc
 - download 3rd party software
@@ -19,9 +19,7 @@
 - re-enable right click context menus
 - default browser (fix edge links >.<)
 
-################
-# Manual Steps #
-################
+# Manual Steps
 - disable GeForce Experience game optimization (install bundled w/ nvidia drivers)
 - disable GeForce Experience in-game overlay
 
