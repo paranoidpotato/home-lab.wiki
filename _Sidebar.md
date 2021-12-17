@@ -46,6 +46,7 @@
 * [Sublime Text](https://github.com/aesser11/home-lab/wiki/SublimeText)
 #### **Linux**
 * [Gaming on Linux](https://github.com/aesser11/home-lab/wiki/Gaming-on-Linux)
+* [Terraform](https://github.com/aesser11/home-lab/wiki/Terraform)
 #### Other
 * [Mech Keys](https://github.com/aesser11/home-lab/wiki/Mech-Keys)
 * [NIC Firmware Updates](https://github.com/aesser11/home-lab/wiki/NIC-Firmware-Updates)
