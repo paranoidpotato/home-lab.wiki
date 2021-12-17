@@ -1,13 +1,9 @@
 ## General steps
-
 ### Essential Improvements for all
-
-
 ### Essential Improvements for myself
-
+***
 ## Win10 & 11 txt copied
-
-essential windows 10 settings to change for all installs
+#### essential windows 10 settings to change for all installs
 - rename pc
 - download 3rd party software
 - uninstall built in trash apps
@@ -18,21 +14,25 @@ essential windows 10 settings to change for all installs
 - disable mouse acceleration
 - modify windows features
 - set power profile
+#### windows 11 settings to change
+- move taskbar to left
+- re-enable right click context menus
+- default browser (fix edge links >.<)
 
 ################
 # Manual Steps #
 ################
-# disable GeForce Experience game optimization (install bundled w/ nvidia drivers)
-# disable GeForce Experience in-game overlay
+- disable GeForce Experience game optimization (install bundled w/ nvidia drivers)
+- disable GeForce Experience in-game overlay
 
-# disable Windows Privacy Permissions settings manually
+- disable Windows Privacy Permissions settings manually
 
-# unpin default groups from start menu
-# unpin default items from taskbar
+- unpin default groups from start menu
+- unpin default items from taskbar
 
-# check removal for missed built-in apps 
-# review default apps
+- check removal for missed built-in apps 
+- review default apps
 
-# set task manager startup apps to disabled from running at boot
+- set task manager startup apps to disabled from running at boot
 
 7zip: change file type associations, reduce context menus to extract files, check hash, and add to archive
