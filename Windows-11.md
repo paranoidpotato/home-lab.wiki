@@ -30,7 +30,9 @@
 - set task manager startup apps to disabled from running at boot
 
 7zip: change file type associations, reduce context menus to extract files, check hash, and add to archive
+
 ***
+
 ## General steps
 ### How to get the Windows N media pack update (for "N" versions of windows)
 - On Windows 10 N: Select the Start button, then select Settings > Apps > Apps and Features > Optional features > Add a feature. Find the Media Feature Pack in the list of available optional features.
