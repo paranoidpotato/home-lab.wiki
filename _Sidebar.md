@@ -39,14 +39,15 @@
 * [Supermicro X10SRL-F C612 BIOS and IPMI](https://github.com/aesser11/home-lab/wiki/Supermicro-X10SRL-F-C612-BIOS-and-IPMI)
 * [Z390 BIOS](https://github.com/aesser11/home-lab/wiki/Z390-BIOS)
 * [X570 BIOS](https://github.com/aesser11/home-lab/wiki/X570-BIOS)
-* [macOS](https://github.com/aesser11/home-lab/wiki/macOS)
 * [Windows 10](https://github.com/aesser11/home-lab/wiki/Windows-10)
+* [Windows 11](https://github.com/aesser11/home-lab/wiki/Windows-11)
+* [macOS](https://github.com/aesser11/home-lab/wiki/macOS)
 * [Android](https://github.com/aesser11/home-lab/wiki/Android)
-* [TeamViewer](https://github.com/aesser11/home-lab/wiki/TeamViewer)
-* [Sublime Text](https://github.com/aesser11/home-lab/wiki/SublimeText)
 #### **Linux**
 * [Gaming on Linux](https://github.com/aesser11/home-lab/wiki/Gaming-on-Linux)
 * [Terraform](https://github.com/aesser11/home-lab/wiki/Terraform)
 #### Other
 * [Mech Keys](https://github.com/aesser11/home-lab/wiki/Mech-Keys)
 * [NIC Firmware Updates](https://github.com/aesser11/home-lab/wiki/NIC-Firmware-Updates)
+* [TeamViewer](https://github.com/aesser11/home-lab/wiki/TeamViewer)
+* [Sublime Text](https://github.com/aesser11/home-lab/wiki/SublimeText)
