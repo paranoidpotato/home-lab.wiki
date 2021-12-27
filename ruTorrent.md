@@ -19,7 +19,15 @@
 
 edit `rtorrent.rc`
 
-set a higher max open files limit such as `network.max_open_files.set = 6000`
+set a higher max open limits
+
+`network.max_open_files.set = 2048`
+
+`network.max_open_sockets.set = 1024`
+
+**be careful not to set this too high as it can cause http timeouts -- the very problem we're trying to solve**
+
+`network.http.max_open.set = 128`
 
 check system wide ulimits with `ulimit -a`
 
