@@ -25,7 +25,7 @@ set a higher max open limits
 
 `network.max_open_sockets.set = 1024`
 
-**be careful not to set this too high as it can cause http timeouts -- the very problem we're trying to solve**
+**be careful not to set http.max_open too high as it can cause http timeouts -- the very problem we're trying to solve**
 
 `network.http.max_open.set = 128`
 
