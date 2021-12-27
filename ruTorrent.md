@@ -21,11 +21,11 @@ edit `rtorrent.rc`
 
 set a higher max open files limit such as `network.max_open_files.set = 6000`
 
-check ulimits with `ulimit -a`
+check system wide ulimits with `ulimit -a`
 
-check soft open files with `ulimit -Sn`
+check system wide soft open files with `ulimit -Sn`
 
-check hard open files with `ulimit -Hn`
+check system wide hard open files with `ulimit -Hn`
 
 ***
 
