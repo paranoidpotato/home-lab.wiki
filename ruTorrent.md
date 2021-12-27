@@ -35,13 +35,6 @@ check system wide soft open files with `ulimit -Sn`
 
 check system wide hard open files with `ulimit -Hn`
 
-***
-
-I know that this is a bit of an old thread, but I had this exact same problem and it turned out that the problem was just that rtorrent was running out of open files. The system wasn't under any significant load. It had lots of available memory. Even iops weren't all that high.
-
-Looking at how rtorrent manages files, it looks like it holds every file of every torrent open for the duration of it's run. So you end up needing a significant amount of open files for it.
-
-I increased it's user limit in `/etc/security/limits.conf` and then set it's max open files with `network.max_open_files.set` in your `rtorrent.rc` file. Once I tuned that appropriately (roughly 10x what I originally had it as) everything started working great.
 ## Plugins
 ### Plugins to disable
 ```
