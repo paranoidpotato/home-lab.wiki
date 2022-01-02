@@ -12,7 +12,7 @@ after bmc reset change the following located in configuration tab (uncheck all 3
   * set date/time
 * advanced
   * advanced power management configuration
-    * power technology - `energy efficient`
+    * power technology - `energy efficient` (might need to set to `disabled` if it causes issues with my config)
     * energy performance tuning - `disable`
     * energy performance bias setting - `performance`
     * energy efficient turbo - `disabled`
