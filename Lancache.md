@@ -206,103 +206,103 @@ local-data: "patch-dl.ffxiv.com 30 IN A 192.168.1.71"
 
 # Configuration for steam
 local-zone: "akamai.steamstatic.com" redirect
-local-data: "akamai.steamstatic.com 30 IN A 192.168.1.71"
+local-data: "akamai.steamstatic.com 30 IN A 192.168.1.69"
 local-zone: "cm.steampowered.com" redirect
-local-data: "cm.steampowered.com 30 IN A 192.168.1.71"
+local-data: "cm.steampowered.com 30 IN A 192.168.1.69"
 local-zone: "content.steampowered.com" redirect
-local-data: "content.steampowered.com 30 IN A 192.168.1.71"
+local-data: "content.steampowered.com 30 IN A 192.168.1.69"
 local-zone: "cs.steampowered.com" redirect
-local-data: "cs.steampowered.com 30 IN A 192.168.1.71"
+local-data: "cs.steampowered.com 30 IN A 192.168.1.69"
 local-zone: "edgecast.steamstatic.com" redirect
-local-data: "edgecast.steamstatic.com 30 IN A 192.168.1.71"
+local-data: "edgecast.steamstatic.com 30 IN A 192.168.1.69"
 local-zone: "hsar.steampowered.com.edgesuite.net" redirect
-local-data: "hsar.steampowered.com.edgesuite.net 30 IN A 192.168.1.71"
+local-data: "hsar.steampowered.com.edgesuite.net 30 IN A 192.168.1.69"
 local-zone: "steam-content-dnld-1.apac-1-cdn.cqloud.com" redirect
-local-data: "steam-content-dnld-1.apac-1-cdn.cqloud.com 30 IN A 192.168.1.71"
+local-data: "steam-content-dnld-1.apac-1-cdn.cqloud.com 30 IN A 192.168.1.69"
 local-zone: "steam-content-dnld-1.eu-c1-cdn.cqloud.com" redirect
-local-data: "steam-content-dnld-1.eu-c1-cdn.cqloud.com 30 IN A 192.168.1.71"
+local-data: "steam-content-dnld-1.eu-c1-cdn.cqloud.com 30 IN A 192.168.1.69"
 local-zone: "steam-content-dnld-1.qwilted-cds.cqloud.com" redirect
-local-data: "steam-content-dnld-1.qwilted-cds.cqloud.com 30 IN A 192.168.1.71"
+local-data: "steam-content-dnld-1.qwilted-cds.cqloud.com 30 IN A 192.168.1.69"
 local-zone: "steamcontent.com" redirect
-local-data: "steamcontent.com 30 IN A 192.168.1.71"
+local-data: "steamcontent.com 30 IN A 192.168.1.69"
 local-zone: "cdn.mileweb.cs.steampowered.com.8686c.com" redirect
-local-data: "cdn.mileweb.cs.steampowered.com.8686c.com 30 IN A 192.168.1.71"
+local-data: "cdn.mileweb.cs.steampowered.com.8686c.com 30 IN A 192.168.1.69"
 local-zone: "cdn1-sea1.valve.net" redirect
-local-data: "cdn1-sea1.valve.net 30 IN A 192.168.1.71"
+local-data: "cdn1-sea1.valve.net 30 IN A 192.168.1.69"
 local-zone: "cdn2-sea1.valve.net" redirect
-local-data: "cdn2-sea1.valve.net 30 IN A 192.168.1.71"
+local-data: "cdn2-sea1.valve.net 30 IN A 192.168.1.69"
 local-zone: "client-download.steampowered.com" redirect
-local-data: "client-download.steampowered.com 30 IN A 192.168.1.71"
+local-data: "client-download.steampowered.com 30 IN A 192.168.1.69"
 local-zone: "clientconfig.akamai.steamtransparent.com" redirect
-local-data: "clientconfig.akamai.steamtransparent.com 30 IN A 192.168.1.71"
+local-data: "clientconfig.akamai.steamtransparent.com 30 IN A 192.168.1.69"
 local-zone: "content-origin.steampowered.com" redirect
-local-data: "content-origin.steampowered.com 30 IN A 192.168.1.71"
+local-data: "content-origin.steampowered.com 30 IN A 192.168.1.69"
 local-zone: "content1.steampowered.com" redirect
-local-data: "content1.steampowered.com 30 IN A 192.168.1.71"
+local-data: "content1.steampowered.com 30 IN A 192.168.1.69"
 local-zone: "content2.steampowered.com" redirect
-local-data: "content2.steampowered.com 30 IN A 192.168.1.71"
+local-data: "content2.steampowered.com 30 IN A 192.168.1.69"
 local-zone: "content3.steampowered.com" redirect
-local-data: "content3.steampowered.com 30 IN A 192.168.1.71"
+local-data: "content3.steampowered.com 30 IN A 192.168.1.69"
 local-zone: "content4.steampowered.com" redirect
-local-data: "content4.steampowered.com 30 IN A 192.168.1.71"
+local-data: "content4.steampowered.com 30 IN A 192.168.1.69"
 local-zone: "content5.steampowered.com" redirect
-local-data: "content5.steampowered.com 30 IN A 192.168.1.71"
+local-data: "content5.steampowered.com 30 IN A 192.168.1.69"
 local-zone: "content6.steampowered.com" redirect
-local-data: "content6.steampowered.com 30 IN A 192.168.1.71"
+local-data: "content6.steampowered.com 30 IN A 192.168.1.69"
 local-zone: "content7.steampowered.com" redirect
-local-data: "content7.steampowered.com 30 IN A 192.168.1.71"
+local-data: "content7.steampowered.com 30 IN A 192.168.1.69"
 local-zone: "content8.steampowered.com" redirect
-local-data: "content8.steampowered.com 30 IN A 192.168.1.71"
+local-data: "content8.steampowered.com 30 IN A 192.168.1.69"
 local-zone: "edge.steam-dns-2.top.comcast.net" redirect
-local-data: "edge.steam-dns-2.top.comcast.net 30 IN A 192.168.1.71"
+local-data: "edge.steam-dns-2.top.comcast.net 30 IN A 192.168.1.69"
 local-zone: "edge.steam-dns.top.comcast.net" redirect
-local-data: "edge.steam-dns.top.comcast.net 30 IN A 192.168.1.71"
+local-data: "edge.steam-dns.top.comcast.net 30 IN A 192.168.1.69"
 local-zone: "lancache.steamcontent.com" redirect
-local-data: "lancache.steamcontent.com 30 IN A 192.168.1.71"
+local-data: "lancache.steamcontent.com 30 IN A 192.168.1.69"
 local-zone: "st.dl.bscstorage.net" redirect
-local-data: "st.dl.bscstorage.net 30 IN A 192.168.1.71"
+local-data: "st.dl.bscstorage.net 30 IN A 192.168.1.69"
 local-zone: "steam.apac.qtlglb.com" redirect
-local-data: "steam.apac.qtlglb.com 30 IN A 192.168.1.71"
+local-data: "steam.apac.qtlglb.com 30 IN A 192.168.1.69"
 local-zone: "steam.apac.qtlglb.com.mwcloudcdn.com" redirect
-local-data: "steam.apac.qtlglb.com.mwcloudcdn.com 30 IN A 192.168.1.71"
+local-data: "steam.apac.qtlglb.com.mwcloudcdn.com 30 IN A 192.168.1.69"
 local-zone: "steam.cdn.on.net" redirect
-local-data: "steam.cdn.on.net 30 IN A 192.168.1.71"
+local-data: "steam.cdn.on.net 30 IN A 192.168.1.69"
 local-zone: "steam.eca.qtlglb.com" redirect
-local-data: "steam.eca.qtlglb.com 30 IN A 192.168.1.71"
+local-data: "steam.eca.qtlglb.com 30 IN A 192.168.1.69"
 local-zone: "steam.ix.asn.au" redirect
-local-data: "steam.ix.asn.au 30 IN A 192.168.1.71"
+local-data: "steam.ix.asn.au 30 IN A 192.168.1.69"
 local-zone: "steam.naeu.qtlglb.com" redirect
-local-data: "steam.naeu.qtlglb.com 30 IN A 192.168.1.71"
+local-data: "steam.naeu.qtlglb.com 30 IN A 192.168.1.69"
 local-zone: "steamcdn-a.akamaihd.net" redirect
-local-data: "steamcdn-a.akamaihd.net 30 IN A 192.168.1.71"
+local-data: "steamcdn-a.akamaihd.net 30 IN A 192.168.1.69"
 local-zone: "steampipe-kr.akamaized.net" redirect
-local-data: "steampipe-kr.akamaized.net 30 IN A 192.168.1.71"
+local-data: "steampipe-kr.akamaized.net 30 IN A 192.168.1.69"
 local-zone: "steampipe.akamaized.net" redirect
-local-data: "steampipe.akamaized.net 30 IN A 192.168.1.71"
+local-data: "steampipe.akamaized.net 30 IN A 192.168.1.69"
 local-zone: "update1.csgo.wmsj.cn" redirect
-local-data: "update1.csgo.wmsj.cn 30 IN A 192.168.1.71"
+local-data: "update1.csgo.wmsj.cn 30 IN A 192.168.1.69"
 local-zone: "update1.dota2.wmsj.cn" redirect
-local-data: "update1.dota2.wmsj.cn 30 IN A 192.168.1.71"
+local-data: "update1.dota2.wmsj.cn 30 IN A 192.168.1.69"
 local-zone: "update2.csgo.wmsj.cn" redirect
-local-data: "update2.csgo.wmsj.cn 30 IN A 192.168.1.71"
+local-data: "update2.csgo.wmsj.cn 30 IN A 192.168.1.69"
 local-zone: "update2.dota2.wmsj.cn" redirect
-local-data: "update2.dota2.wmsj.cn 30 IN A 192.168.1.71"
+local-data: "update2.dota2.wmsj.cn 30 IN A 192.168.1.69"
 local-zone: "update3.csgo.wmsj.cn" redirect
-local-data: "update3.csgo.wmsj.cn 30 IN A 192.168.1.71"
+local-data: "update3.csgo.wmsj.cn 30 IN A 192.168.1.69"
 local-zone: "update3.dota2.wmsj.cn" redirect
-local-data: "update3.dota2.wmsj.cn 30 IN A 192.168.1.71"
+local-data: "update3.dota2.wmsj.cn 30 IN A 192.168.1.69"
 local-zone: "update4.csgo.wmsj.cn" redirect
-local-data: "update4.csgo.wmsj.cn 30 IN A 192.168.1.71"
+local-data: "update4.csgo.wmsj.cn 30 IN A 192.168.1.69"
 local-zone: "update4.dota2.wmsj.cn" redirect
-local-data: "update4.dota2.wmsj.cn 30 IN A 192.168.1.71"
+local-data: "update4.dota2.wmsj.cn 30 IN A 192.168.1.69"
 local-zone: "update5.csgo.wmsj.cn" redirect
-local-data: "update5.csgo.wmsj.cn 30 IN A 192.168.1.71"
+local-data: "update5.csgo.wmsj.cn 30 IN A 192.168.1.69"
 local-zone: "update5.dota2.wmsj.cn" redirect
-local-data: "update5.dota2.wmsj.cn 30 IN A 192.168.1.71"
+local-data: "update5.dota2.wmsj.cn 30 IN A 192.168.1.69"
 local-zone: "update6.csgo.wmsj.cn" redirect
-local-data: "update6.csgo.wmsj.cn 30 IN A 192.168.1.71"
+local-data: "update6.csgo.wmsj.cn 30 IN A 192.168.1.69"
 local-zone: "update6.dota2.wmsj.cn" redirect
-local-data: "update6.dota2.wmsj.cn 30 IN A 192.168.1.71"
+local-data: "update6.dota2.wmsj.cn 30 IN A 192.168.1.69"
 
 # Configuration for teso
 local-zone: "live.patcher.elderscrollsonline.com" redirect
