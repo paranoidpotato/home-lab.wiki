@@ -25,6 +25,8 @@ civ
 server:
 
 # Configuration for steam
+local-zone: "lancache.steamcontent.com" redirect
+local-data: "lancache.steamcontent.com 30 IN A 192.168.1.69"
 local-zone: "akamai.steamstatic.com" redirect
 local-data: "akamai.steamstatic.com 30 IN A 192.168.1.69"
 local-zone: "cm.steampowered.com" redirect
@@ -77,8 +79,6 @@ local-zone: "edge.steam-dns-2.top.comcast.net" redirect
 local-data: "edge.steam-dns-2.top.comcast.net 30 IN A 192.168.1.69"
 local-zone: "edge.steam-dns.top.comcast.net" redirect
 local-data: "edge.steam-dns.top.comcast.net 30 IN A 192.168.1.69"
-local-zone: "lancache.steamcontent.com" redirect
-local-data: "lancache.steamcontent.com 30 IN A 192.168.1.69"
 local-zone: "st.dl.bscstorage.net" redirect
 local-data: "st.dl.bscstorage.net 30 IN A 192.168.1.69"
 local-zone: "steam.apac.qtlglb.com" redirect
