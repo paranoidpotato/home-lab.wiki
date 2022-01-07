@@ -9,6 +9,18 @@
 [info] ca-ontario.privacy.network
 ```
 
+## Enable ssl
+- Linux - Put deluge.cert.pem and deluge.key.pem in ~/.config/deluge/ssl/
+- Windows - Put deluge.cert.pem and deluge.key.pem in %APPDATA%\deluge\ssl\
+
+Then
+- Enable https in the webui config.
+- Restart the webui
+
+Useful commands for linux:
+- kill webUi
+
+
 ## Disable
 - pex, dht, lsd
 
