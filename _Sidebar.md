@@ -19,6 +19,7 @@
 * [Plex](https://github.com/aesser11/home-lab/wiki/Plex)
 * [Radarr](https://github.com/aesser11/home-lab/wiki/Radarr)
 * [ruTorrent](https://github.com/aesser11/home-lab/wiki/ruTorrent)
+* [Deluge](https://github.com/aesser11/home-lab/wiki/Deluge)
 * [Sonarr](https://github.com/aesser11/home-lab/wiki/Sonarr)
 * [Transmission](https://github.com/aesser11/home-lab/wiki/Transmission)
 * [Unifi](https://github.com/aesser11/home-lab/wiki/Unifi)
