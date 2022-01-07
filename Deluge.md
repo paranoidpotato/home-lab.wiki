@@ -3,10 +3,10 @@
 
 - OpenVPN setup -- set `Endpoint` to any of the following: (the list is generated in the logs on startup)
 ```
-[info] ca-toronto.privacy.network - ?
-[info] ca-montreal.privacy.network - ?
-[info] ca-vancouver.privacy.network - ?
-[info] ca-ontario.privacy.network - 15-30MB/s
+[info] ca-toronto.privacy.network 
+[info] ca-montreal.privacy.network 
+[info] ca-vancouver.privacy.network 
+[info] ca-ontario.privacy.network 
 ```
 
 ## Enable ssl
