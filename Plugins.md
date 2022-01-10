@@ -11,6 +11,8 @@ Plugin|Description
 [Tips and Tweaks](https://forums.unraid.net/topic/47527-tips-and-tweaks-plugin-to-possibly-improve-performance-of-unraid-and-vms/)|Performance knobs and dials
 
 ### Uninstalled
+Plugin|Description
+:----|:----
 [Unassigned Devices](https://forums.unraid.net/topic/44104-unassigned-devices-managing-disk-drives-and-remote-shares-outside-of-the-unraid-array/)|Add stand alone drives
 [Unassigned Devices Plus](https://forums.unraid.net/topic/44104-unassigned-devices-managing-disk-drives-and-remote-shares-outside-of-the-unraid-array/)|Format stand alone drives
 
