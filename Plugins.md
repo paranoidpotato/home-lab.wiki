@@ -10,6 +10,7 @@ Plugin|Description
 [Recycle Bin](https://forums.unraid.net/topic/41044-recycle-bin-vfs-recycle-for-64-and-later-versions/)|In lieu of snapshots
 [Unassigned Devices](https://forums.unraid.net/topic/44104-unassigned-devices-managing-disk-drives-and-remote-shares-outside-of-the-unraid-array/)|Add stand alone drives
 [Unassigned Devices Plus](https://forums.unraid.net/topic/44104-unassigned-devices-managing-disk-drives-and-remote-shares-outside-of-the-unraid-array/)|Format stand alone drives
+[Tips and Tweaks](https://forums.unraid.net/topic/47527-tips-and-tweaks-plugin-to-possibly-improve-performance-of-unraid-and-vms/)|Performance knobs and dials
 
 ### Deprecated
 |Plugin|Description|Justification|
