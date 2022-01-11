@@ -9,9 +9,8 @@
 ### Issues
 - disable ipv6 in pfsense
 - disable dnssec in pfsense
-- add a redirect for `steam.cache.lancache.net`?
-
-check http://diagnostics.lancache.net/
+- NOTE `steam.cache.lancache.net` will not resolve if not using the lancache-dns container, it's just a goss test to show that the dns container is up.
+- check http://diagnostics.lancache.net/ does not work on chromium, there is a CORS policy that blocks public names resolving to rfc1918 address space
 
 #### Log errors
 ```
