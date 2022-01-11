@@ -12,27 +12,24 @@ after bmc reset change the following located in configuration tab (uncheck all 3
   * set date/time
 * advanced
   * advanced power management configuration
-    * power technology - `custom` (setting to `energy efficient` causes stability issues with v3.4 bios)
+    * power technology - `custom` (setting to `energy efficient` causes stability issues with v3.4 bios, many linux threads indicate to disable c-states, so far the current config below is working)
     * energy performance tuning - `disable`
     * energy performance bias setting - `performance`
-    * energy efficient turbo - `disabled`
+    * energy efficient turbo - `disable`
     * cpu p state control
-      * 
-      * 
-      * hwpm enabled native
-      * enable all
+      * eist (p-states) - `enable`
+      * turbo mode - `enable`
+      * p-state coordination - `hw_all`
     * cpu hwpm state control
       * enable cpu hwpm - `hwpm native mode`
-      * enable cpu autonomous cstate - `disabled`
-      * 
-    * cpu c-states
-      * min c0/c1
-      * c3 report `disabled`
-      * c6 report `enabled`
-      * c1e enhanced halt `enabled`
-      * 
-
-
+      * enable cpu autonomous cstate - `disable`
+    * cpu c state control
+      * package c state limit - `c0/1 state`
+      * cpu c3 report - `disable`
+      * c6 report - `enable`
+      * enhanced halt state (c1e) - `enable`
+    * cpu t state control
+      * acpi t-states - `enable`
   * sata configuration
     * disable hot plug (could cause issues with OS defaulting to write_caching)
     * ssd ports as ssd
