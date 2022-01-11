@@ -30,7 +30,6 @@ civ
 ### Unbound custom config for steam as of `2021-08-12`
 ```
 server:
-
 # Configuration for steam
 local-zone: "lancache.steamcontent.com" redirect
 local-data: "lancache.steamcontent.com 30 IN A 192.168.1.69"
