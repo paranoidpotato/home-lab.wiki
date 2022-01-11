@@ -11,6 +11,8 @@
 - disable dnssec in pfsense
 - add a redirect for `steam.cache.lancache.net`?
 
+check http://diagnostics.lancache.net/
+
 - battle.net saw best performance at ~8m slice size, but still only tops out at ~`200mbps`
 - steam saw best performance at 1m or 2m slice size, but threw 504 errors when slice was configured to be 2m or greater
 - haven't benchmarked other services, origin was slow -- similar to battle.net
