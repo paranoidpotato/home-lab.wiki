@@ -1,8 +1,6 @@
 #### [Home](https://github.com/aesser11/home-lab/wiki)
 * [General](https://github.com/aesser11/home-lab/wiki/General)
 * [To Do](https://github.com/aesser11/home-lab/wiki/To-Do)
-#### **Programming**
-* [Removing Sensitive Commits](https://github.com/aesser11/home-lab/wiki/Removing-Sensitive-Commits)
 #### [Unraid](https://github.com/aesser11/home-lab/wiki/Unraid-Setup)
 * [Shares](https://github.com/aesser11/home-lab/wiki/Shares)
 * [Plugins](https://github.com/aesser11/home-lab/wiki/Plugins)
@@ -43,6 +41,8 @@
 * [Windows 11](https://github.com/aesser11/home-lab/wiki/Windows-11)
 * [macOS](https://github.com/aesser11/home-lab/wiki/macOS)
 * [Android](https://github.com/aesser11/home-lab/wiki/Android)
+#### **Programming**
+* [Removing Sensitive Commits](https://github.com/aesser11/home-lab/wiki/Removing-Sensitive-Commits)
 #### **Linux**
 * [Gaming on Linux](https://github.com/aesser11/home-lab/wiki/Gaming-on-Linux)
 * [Terraform](https://github.com/aesser11/home-lab/wiki/Terraform)
