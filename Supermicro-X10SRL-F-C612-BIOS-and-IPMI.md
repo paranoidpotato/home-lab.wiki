@@ -42,7 +42,7 @@ after bmc reset change the following located in configuration tab (uncheck all 3
   * boot mode select = uefi
   * reorder boot menu to only include flash drive (1) and application (2) boot order
 
-## Using ipmitool with linux live cd to fix fan thresholds on bios/ipmi update
+## Using ipmitool with linux to fix fan thresholds on bios/ipmi update
 
 https://github.com/ipmitool/ipmitool
 
