@@ -4,7 +4,13 @@
 - update host overrides in pfsense to point respective uklans CND domains to cache server
   - steam is officially supported by simply pointing `lancache.steamcontent.com` to cache server
 
+
+
 ### Issues
+- disable ipv6 in pfsense
+- disable dnssec in pfsense
+- add a redirect for `steam.cache.lancache.net`?
+
 - battle.net saw best performance at ~8m slice size, but still only tops out at ~`200mbps`
 - steam saw best performance at 1m or 2m slice size, but threw 504 errors when slice was configured to be 2m or greater
 - haven't benchmarked other services, origin was slow -- similar to battle.net
