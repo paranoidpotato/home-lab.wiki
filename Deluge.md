@@ -1,8 +1,10 @@
 ## Setup steps
 - Use binhex delugevpn docker template
 
-- /wireguard/wg0.conf -> change Endpoint to any of the following: (the list is generated in the logs on startup)
+- `/wireguard/wg0.conf` -> change `Endpoint` to any of the following: (the list is generated in the logs on startup)
+
 `ca-ontario.privacy.network`
+
 ```
 ca-toronto.privacy.network 
 ca-montreal.privacy.network 
