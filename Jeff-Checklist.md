@@ -15,5 +15,12 @@ see [Supermicro X10SRL-F C612 BIOS and IPMI](https://github.com/aesser11/home-la
   - install other plugins through community applications
 - run through plugins settings menu
 - install docker applications
+  - delugevpn
+  - jackett
+  - ombi
+  - plex
+  - radarr
+  - sonarr
+
 ## Network
 - configure port forwarding in router settings
