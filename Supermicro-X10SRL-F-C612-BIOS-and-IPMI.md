@@ -81,7 +81,7 @@ echo -n $macaddr | xxd -r -p | openssl dgst -sha1 -mac HMAC -macopt hexkey:8544E
 ```
 
 ## IPMI SSH commands 
-* update fan thresholds
+* update fan thresholds (might be outdated)
 ```
 FAN1: /system1/sensors1/sensor017
 FAN2: /system1/sensors1/sensor018
@@ -98,7 +98,7 @@ FANA: /system1/sensors1/sensor022
 `set [-options] [target] <property name => <value>` -- help for the **show** command but can't use set on fan sensors
 
 
-#### references: 
+## references: 
 https://www.supermicro.com/manuals/other/IPMI_Users_Guide.pdf
 
 https://www.dinotools.de/en/2020/01/21/use-supermicros-ipmi-and-ssh-to-power-on-a-server/
