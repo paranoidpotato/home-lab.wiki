@@ -3,8 +3,10 @@
 
 - `/wireguard/wg0.conf` -> change `Endpoint` to any of the following: (the list is generated in the logs on startup)
 
+ideal
 `ca-ontario.privacy.network`
 
+secondary
 ```
 ca-toronto.privacy.network 
 ca-montreal.privacy.network 
