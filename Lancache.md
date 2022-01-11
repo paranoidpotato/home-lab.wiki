@@ -13,9 +13,7 @@
 
 check http://diagnostics.lancache.net/
 
-- battle.net saw best performance at ~8m slice size, but still only tops out at ~`200mbps`
-- steam saw best performance at 1m or 2m slice size, but threw 504 errors when slice was configured to be 2m or greater
-- haven't benchmarked other services, origin was slow -- similar to battle.net
+#### Log errors
 ```
 star wars squadrons - normal cache entry
 [steam] 192.168.1.188 / - - - [01/Sep/2021:22:07:59 -0500] "GET /depot/1222731/chunk/1d1453eb7488b9b6561c258f87d7eb51c48ad181 HTTP/1.1" 200 1059232 "-" "Valve/Steam HTTP Client 1.0" "MISS" "cache25-iad1.steamcontent.com" "-"
@@ -409,6 +407,11 @@ local-data: "xboxone.vo.llnwd.net 30 IN A 192.168.1.71"
 local-zone: "xvcf1.xboxlive.com" redirect
 local-data: "xvcf1.xboxlive.com 30 IN A 192.168.1.71"
 ```
+
+### Benchmarking
+- battle.net saw best performance at ~8m slice size, but still only tops out at ~`200mbps`
+- steam saw best performance at 1m or 2m slice size, but threw 504 errors when slice was configured to be 2m or greater
+- haven't benchmarked other services, origin was slow -- similar to battle.net
 
 ## References
 - https://lancache.net/
