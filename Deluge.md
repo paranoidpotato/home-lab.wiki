@@ -8,9 +8,9 @@ ideal
 
 secondary
 ```
-ca-toronto.privacy.network 
 ca-montreal.privacy.network 
 ca-vancouver.privacy.network 
+ca-toronto.privacy.network 
 ```
 ## Settings
 - set folders
