@@ -12,10 +12,27 @@ after bmc reset change the following located in configuration tab (uncheck all 3
   * set date/time
 * advanced
   * advanced power management configuration
-    * power technology - `energy efficient` (might need to set to `disabled` if it causes issues with my config)
+    * power technology - `custom` (setting to `energy efficient` causes stability issues with v3.4 bios)
     * energy performance tuning - `disable`
     * energy performance bias setting - `performance`
     * energy efficient turbo - `disabled`
+    * cpu p state control
+      * 
+      * 
+      * hwpm enabled native
+      * enable all
+    * cpu hwpm state control
+      * enable cpu hwpm - `hwpm native mode`
+      * enable cpu autonomous cstate - `disabled`
+      * 
+    * cpu c-states
+      * min c0/c1
+      * c3 report `disabled`
+      * c6 report `enabled`
+      * c1e enhanced halt `enabled`
+      * 
+
+
   * sata configuration
     * disable hot plug (could cause issues with OS defaulting to write_caching)
     * ssd ports as ssd
