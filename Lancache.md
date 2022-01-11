@@ -20,7 +20,7 @@ civ
 [steam] 192.168.1.188 / - - - [01/Sep/2021:22:47:44 -0500] "GET /depot/8931/chunk/33d81ac1d2da07a0e04047e99dc1bae2813a0287 HTTP/1.1" 504 192 "-" "Valve/Steam HTTP Client 1.0" "MISS" "cache3-atl1.steamcontent.com" "-"
 ```
 
-### Unbound custom config as of `2021-08-12`
+### Unbound custom config for steam as of `2021-08-12`
 ```
 server:
 
@@ -123,7 +123,10 @@ local-zone: "update6.csgo.wmsj.cn" redirect
 local-data: "update6.csgo.wmsj.cn 30 IN A 192.168.1.69"
 local-zone: "update6.dota2.wmsj.cn" redirect
 local-data: "update6.dota2.wmsj.cn 30 IN A 192.168.1.69"
-
+```
+### Unbound custom config for all others
+```
+server:
 # Configuration for arenanet
 local-zone: "assetcdn.101.arenanetworks.com" redirect
 local-data: "assetcdn.101.arenanetworks.com 30 IN A 192.168.1.71"
