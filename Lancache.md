@@ -5,7 +5,7 @@
 - import saved docker template https://github.com/aesser11/home-lab/tree/master/unraid/docker-templates
   - see additional env variables here https://lancache.net/docs/containers/monolithic/variables/
 - update host overrides in pfsense to point respective uklans CND domains to cache server
-  - steam is officially supported by simply pointing `lancache.steamcontent.com` to cache server
+  - steam is officially supported by simply pointing `lancache.steamcontent.com` to cache server, however, on error the steam client will bypass the lancache for a timeout period. All CNDs in the unbound config are still required to bypass this issue at this time.
 
 ### Issues
 - disable ipv6 in pfsense
