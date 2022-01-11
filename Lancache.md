@@ -1,10 +1,11 @@
+### Monitoring logs
+`docker exec -it lancache tail -f /data/logs/access.log`
+
 ### Setup steps
 - import saved docker template https://github.com/aesser11/home-lab/tree/master/unraid/docker-templates
   - see additional env variables here https://lancache.net/docs/containers/monolithic/variables/
 - update host overrides in pfsense to point respective uklans CND domains to cache server
   - steam is officially supported by simply pointing `lancache.steamcontent.com` to cache server
-
-
 
 ### Issues
 - disable ipv6 in pfsense
