@@ -12,7 +12,7 @@
 - disable dnssec in pfsense
 - NOTE `steam.cache.lancache.net` will not resolve if not using the lancache-dns container, it's just a goss test to show that the dns container is up.
 - check http://diagnostics.lancache.net/ does not work on chromium, there is a CORS policy that blocks public names resolving to rfc1918 address space
-- for dhcp dns redirect servers to work the clients MUST exist in the dhcp address range (i.e. no static mappings outside of the range).
+- for dhcp dns redirect servers to work the clients MUST exist in the dhcp address range (i.e. no static mappings outside of the range even if it's in the same subnet).
 
 #### Log errors
 ```
