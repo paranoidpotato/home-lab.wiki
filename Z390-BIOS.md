@@ -21,15 +21,14 @@
 * Disable igpu
 * Q-led to show cpu temp
 * Fan config
+* Disable USB power delivery in soft sleep s5 state
+* Enable fast boot and set to 1 sec post delay
+* Disable network stack (pxe boot)
+* Set pch pcie_3 slot to x4 mode
+* Disable csm
+* Enable secure boot
+* Enable 4g decoding and enable resizable bar (on pcie 4.0 and newer platforms)
 
-Re enable fast boot and set to 1 sec post delay
 
-## Others (need to organize)
-
-xmp2 and maximums memory enhancement level 1 (lvl 1 for compatibility lvl 2 for overclocking), verify with spd settings
-
-Enable 4g decoding and enable resizable bar
-
-Set pch pcie slot to x4 mode
-
-Disable network stack
+## Others 
+* xmp2 and maximums memory enhancement level 1 (lvl 1 for compatibility lvl 2 for overclocking), verify with spd settings - I set it to auto
