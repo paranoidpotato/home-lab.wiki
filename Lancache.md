@@ -14,7 +14,7 @@
 - check http://diagnostics.lancache.net/ does not work, there is a CORS policy that blocks public names resolving to rfc1918 address space
 - for dhcp dns redirect servers to work the clients MUST exist in the dhcp address range (i.e. no static mappings outside of the range even if it's in the same subnet).
 - `unexpected status code 200 in slice response while reading response header from upstream` - disabled slicing for steam since chunks are already ~1M
-- `ipv6check-http.steamcontent.com could not be resolved (3: Host not found)` (non-issue - https://github.com/bntjah/lancache/issues/153)
+- `ipv6check-http.steamcontent.com could not be resolved (3: Host not found)` (annoying -- but apparently a non-issue - https://github.com/bntjah/lancache/issues/153)
 
 ### Unresolved Issues
 - `upstream timed out (110: Connection timed out) while connecting to upstream` (still present)
