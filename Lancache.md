@@ -7,28 +7,16 @@
 - update host overrides in pfsense to point respective uklans CND domains to cache server
   - steam is officially supported by simply pointing `lancache.steamcontent.com` to cache server, however, on error the steam client will bypass the lancache for a timeout period. All CNDs in the unbound config are still required to bypass this issue at this time.
 
-### Issues
+### Issues Identified
 - disable ipv6 in pfsense
 - disable dnssec in pfsense
 - NOTE `steam.cache.lancache.net` will not resolve if not using the lancache-dns container, it's just a goss test to show that the dns container is up.
-- check http://diagnostics.lancache.net/ does not work on chromium, there is a CORS policy that blocks public names resolving to rfc1918 address space
+- check http://diagnostics.lancache.net/ does not work, there is a CORS policy that blocks public names resolving to rfc1918 address space
 - for dhcp dns redirect servers to work the clients MUST exist in the dhcp address range (i.e. no static mappings outside of the range even if it's in the same subnet).
+- `ipv6check-http.steamcontent.com could not be resolved (3: Host not found)` (non-issue - https://github.com/bntjah/lancache/issues/153)
 
-error: `ipv6check-http.steamcontent.com could not be resolved (3: Host not found)`
-non-issue - https://github.com/bntjah/lancache/issues/153
-
-#### Log errors
-```
-star wars squadrons - normal cache entry
-[steam] 192.168.1.188 / - - - [01/Sep/2021:22:07:59 -0500] "GET /depot/1222731/chunk/1d1453eb7488b9b6561c258f87d7eb51c48ad181 HTTP/1.1" 200 1059232 "-" "Valve/Steam HTTP Client 1.0" "MISS" "cache25-iad1.steamcontent.com" "-"
-bastion
-[steam] 192.168.1.188 / - - - [01/Sep/2021:22:01:32 -0500] "GET /depot/107101/chunk/73384c3f86db31332bcbddffef4a67f3fd250d09 HTTP/1.1" 504 192 "-" "Valve/Steam HTTP Client 1.0" "MISS" "cache3-sea1.steamcontent.com" "-"
-star wars squadrons
-[steam] 192.168.1.188 / - - - [01/Sep/2021:22:08:12 -0500] "GET /depot/1222731/chunk/f4a415cb85d431ed3729df67f7a3db073a006d78 HTTP/1.1" 504 192 "-" "Valve/Steam HTTP Client 1.0" "MISS" "cache2-iad1.steamcontent.com" "-"
-civ
-[steam] 192.168.1.188 / - - - [01/Sep/2021:21:50:51 -0500] "GET /depot/8931/chunk/0ce23b67c7cbc5b99ee78484c0597eee7515c790 HTTP/1.1" 504 192 "-" "Valve/Steam HTTP Client 1.0" "MISS" "cache4-atl1.steamcontent.com" "-"
-[steam] 192.168.1.188 / - - - [01/Sep/2021:22:47:44 -0500] "GET /depot/8931/chunk/33d81ac1d2da07a0e04047e99dc1bae2813a0287 HTTP/1.1" 504 192 "-" "Valve/Steam HTTP Client 1.0" "MISS" "cache3-atl1.steamcontent.com" "-"
-```
+### Unresolved Issues
+- `upstream timed out (110: Connection timed out) while connecting to upstream` (still present)
 
 ### Unbound custom config for steam as of `2021-08-12`
 ```
