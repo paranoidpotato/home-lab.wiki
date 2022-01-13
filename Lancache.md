@@ -14,6 +14,9 @@
 - check http://diagnostics.lancache.net/ does not work on chromium, there is a CORS policy that blocks public names resolving to rfc1918 address space
 - for dhcp dns redirect servers to work the clients MUST exist in the dhcp address range (i.e. no static mappings outside of the range even if it's in the same subnet).
 
+error: `ipv6check-http.steamcontent.com could not be resolved (3: Host not found)`
+non-issue - https://github.com/bntjah/lancache/issues/153
+
 #### Log errors
 ```
 star wars squadrons - normal cache entry
