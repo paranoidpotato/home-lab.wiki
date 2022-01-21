@@ -24,7 +24,7 @@ after bmc reset change the following located in configuration tab (uncheck all 3
       * enable cpu hwpm - `hwpm native mode`
       * enable cpu autonomous cstate - `disable`
     * cpu c state control
-      * package c state limit - `c0/1 state`
+      * package c state limit - `C6 (Retention) state`
       * cpu c3 report - `disable`
       * c6 report - `enable`
       * enhanced halt state (c1e) - `enable`
