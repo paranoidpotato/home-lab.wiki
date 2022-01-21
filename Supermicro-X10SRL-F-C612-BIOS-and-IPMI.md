@@ -12,7 +12,7 @@ after bmc reset change the following located in configuration tab (uncheck all 3
   * set date/time
 * advanced
   * advanced power management configuration
-    * power technology - `custom` (setting to `energy efficient` causes stability issues with v3.4 bios, many linux threads indicate to disable c-states, so far the current config below is working)
+    * power technology - `energy efficient` if `custom` refer to below settings (fyi pretty sure c-states are causing stability issues with v3.4 bios, many linux threads indicate to disable c-states)
     * energy performance tuning - `disable`
     * energy performance bias setting - `performance`
     * energy efficient turbo - `disable`
