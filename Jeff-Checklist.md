@@ -1,6 +1,7 @@
 ## Hardware
 see [Supermicro X10SRL-F C612 BIOS and IPMI](https://github.com/aesser11/home-lab/wiki/Supermicro-X10SRL-F-C612-BIOS-and-IPMI) page
 - activate supermicro license
+- update ipmi (clear all checkboxes)
 - update bios (clear all checkboxes)
 - update fan thresholds
 - set boot/power/csm bios settings
