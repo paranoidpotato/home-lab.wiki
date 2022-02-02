@@ -1,44 +1,47 @@
-# Win10 & 11 txt copied
-order of ops
-
-* drivers, reimaging script, software, telemetry, software auto updates?
-
-1. bios update
-1. bios configure
- a. enable xmp II, disable or enforce power limits, disable armory crate, configure fans, disable csm, enable secure boot
-
-#### essential windows 10 settings to change for all installs
+# Order of operations
+### Essential
+1. update bios
+2. configure bios
+* enable xmp II (aka amd AMP or DOCP)
+* disable or enforce power limits
+* disable armory crate
+* configure fans
+* disable csm
+* enable secure boot 
+* set post timeout to 1s
+* disable network pxe boot
+* enable virtualization
+* enable resizable bar (aka amd SAM)
+3. install windows
+* OOB setup
+4. install drivers
+### Optional
+5. install applications
+6. update windows
+7. configure windows
 - rename pc
+- disable Windows Privacy Permissions settings manually
 - download 3rd party software
 - uninstall built in trash apps
-- disable telemetry
+- set file explorer to this pc, view hidden files, view file extensions
 - set time zone
 - disable sticky keys
 - set comms attenuation
 - disable mouse acceleration
-- modify windows features
 - set power profile
-#### windows 11 settings to change
 - move taskbar to left
-- re-enable right click context menus
-- default browser (fix edge links >.<)
-
-# Manual Steps
-- disable GeForce Experience game optimization (install bundled w/ nvidia drivers)
-- disable GeForce Experience in-game overlay
-
-- disable Windows Privacy Permissions settings manually
-
+- default browser
+- review default apps
 - unpin default groups from start menu
 - unpin default items from taskbar
-
-- check removal for missed built-in apps 
-- review default apps
-
-- set task manager startup apps to disabled from running at boot
-
-7zip: change file type associations, reduce context menus to extract files, check hash, and add to archive
-
+- modify windows features (enable sandbox and windows subsystem for linux, then get ubuntu from the app store)
+- install xbox accessories app for wireless controllers
+### App Configuration
+- disable GeForce Experience game optimization (install bundled w/ nvidia drivers)
+- disable GeForce Experience in-game overlay
+- disable discord in-game overlay
+- disable apps from running at boot
+- 7zip: change file type associations, reduce context menus to `extract files...` and `add to archive...`
 ***
 
 ### How to get the Windows N media pack update (for "N" versions of windows)
