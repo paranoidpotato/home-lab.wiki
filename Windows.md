@@ -2,7 +2,7 @@
 ### Essential
 1. prep flash drive [Create Windows 11 Installation Media](https://www.microsoft.com/software-download/windows11)
 1. update bios
-2. configure bios
+1. configure bios
 * enable xmp II (aka amd AMP or DOCP)
 * disable or enforce power limits
 * disable armory crate
