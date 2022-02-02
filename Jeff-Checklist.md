@@ -10,13 +10,13 @@ see [Supermicro X10SRL-F C612 BIOS and IPMI](https://github.com/aesser11/home-la
 - create user for jeff and service accounts [delugevpnsvc, jackettsvc, ombisvc, plexsvc, radarrsvc, sonarrsvc]
 - setup/configure current and additional shares & security settings
 - install community applications plugin
-  - install other plugins through community applications
+  - install other plugins through community applications [ca auto update applications, ca backup / restore appdata, community applications, fix common problems, preclear disks, recycle bin, tips and tweaks, user scripts]
 #### Settings Menu
 - enable turbo write etc...
-
+- set hdds to never spin down
 #### Plugin Settings
 - auto update etc...
-- set power mode to performance (via tips & tweaks plugin)
+- set power mode to on-demand probs (otherwise performance via tips & tweaks plugin)
 
 ## Apps
 - delugevpn
