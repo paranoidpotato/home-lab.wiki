@@ -1,4 +1,12 @@
 # Win10 & 11 txt copied
+order of ops
+
+* drivers, reimaging script, software, telemetry, software auto updates?
+
+1. bios update
+1. bios configure
+ a. enable xmp II, disable or enforce power limits, disable armory crate, configure fans, disable csm, enable secure boot
+
 #### essential windows 10 settings to change for all installs
 - rename pc
 - download 3rd party software
