@@ -7,7 +7,7 @@ see [Supermicro X10SRL-F C612 BIOS and IPMI](https://github.com/aesser11/home-la
 - set boot/power/csm bios settings
 ## Unraid Settings
 - set up flash drive for uefi boot
-- create user for jeff and service accounts
+- create user for jeff and service accounts [delugevpnsvc, jackettsvc, ombisvc, plexsvc, radarrsvc, sonarrsvc]
 - setup/configure current and additional shares & security settings
 - install community applications plugin
   - install other plugins through community applications
