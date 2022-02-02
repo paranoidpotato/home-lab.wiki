@@ -1,1 +1,0 @@
-* drivers, reimaging script, software, telemetry, software auto updates?
