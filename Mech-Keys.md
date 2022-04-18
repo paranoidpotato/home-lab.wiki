@@ -6,7 +6,7 @@
 ## Useful QMK commands
 ### Set qmk_firmware to a new home directory
 ``` bash
-qmk setup -H "C:/Users/Hackerman/Documents/GitHub/qmk_firmware"
+qmk setup -H "C:/Users/USERNAME/Documents/GitHub/qmk_firmware"
 ```
 
 ### Create a new keymap
