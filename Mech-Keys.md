@@ -30,10 +30,13 @@ qmk compile -kb gmmk/pro -km aesser11
 qmk flash -kb <keyboard> -km <keymap>
 ```
 
-### Putting keyboard into dfu/bootloader mode (my keymap uses `fn` + `r`)
+### Putting keyboard into dfu/bootloader mode 
+* my keymap uses `fn` + `r`
+* default gmmk pro keymap uses this method: Unplug your keyboard, hold down the `Spacebar` and `B` at the same time, plug in your keyboard and wait a second before releasing the keys
+
+#### Alternative methods
 * Hold down both `shift` keys and press `Pause`
 * Hold down both `shift` keys and press `B`
-* Unplug your keyboard, hold down the `Spacebar` and `B` at the same time, plug in your keyboard and wait a second before releasing the keys
 * Unplug your keyboard, hold down the top or bottom left key (usually `Escape` or `Left Control`) and plug in your keyboard
 * Press the physical `RESET` button, usually located on the underside of the PCB
 * Locate header pins on the PCB labeled `RESET` and `GND`, and short them together while plugging your PCB in
@@ -49,5 +52,6 @@ qmk flash -kb <keyboard> -km <keymap>
 ### Gmmk Pro Specific
 * https://www.reddit.com/r/glorious/comments/nuvo9w/input_latency_gmmk_pro/
 * https://www.pcgamingrace.com/pages/product-guides?guide=GMMK_PRO#How-To-Use
+* https://www.reddit.com/r/glorious/comments/qidnto/the_best_way_to_fix_gmmk_pro_input_latency_with/
 ### Drop ALT Specific
 * 
