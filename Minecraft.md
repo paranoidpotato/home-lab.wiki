@@ -8,7 +8,7 @@ Or user the web console http://192.168.1.69:9011
 ### console command quick reference
 | command | description |
 |-|-|
-|**say** `<message` | Broadcast message to the server |
+|**say** `<message>` | Broadcast message to the server |
 | **ban** `<playername> [reason]` | Blacklists the name playername from the server so that they can no longer connect. Note: Bans supersede any whitelisting in place. |
 | **ban-ip** `<ip \| playername>` | Blacklists an IP address so that all subsequent connections from it are rejected. |
 | **banlist** `[ips]` | Displays the banlist. To display banned IP addresses, use the command "banlist ips" |
