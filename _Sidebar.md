@@ -24,6 +24,7 @@
 * [Valheim](https://github.com/aesser11/home-lab/wiki/Valheim)
 
 #### **Unraid Tasks** 
+* [Restoring BTRFS Drive](https://github.com/aesser11/home-lab/wiki/Restoring-BTRFS-Drive) 
 * [Changing Drives](https://github.com/aesser11/home-lab/wiki/Changing-Drives) 
 * [Expanding Cache](https://github.com/aesser11/home-lab/wiki/Expanding-Cache) 
 * [Changing the Flash Drive](https://github.com/aesser11/home-lab/wiki/Changing-the-Flash-Drive) 
