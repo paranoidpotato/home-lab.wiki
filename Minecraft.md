@@ -26,7 +26,10 @@ Or user the web console http://192.168.1.69:9011
 | **whitelist** `list` | Displays all players in the whitelist. |
 | **whitelist** `<on \| off>` | Enables/disables the server's use of a whitelist. Note: Server ops will alwaysbe able to connect when the whitelist is active, even if their names do not appear in the whitelist. |
 | **whitelist** `reload` | Reloads the list of playernames in white-list.txt from disk (used when white-list.txt has been modified outside of Minecraft). |
+| `/gamerule playersSleepingPercentage ##` | sets the percentage of players sleeping required to initiate a sleep cycle |
 ***
+
+
 
 ### users to whitelist
 | username | identity | notes |
