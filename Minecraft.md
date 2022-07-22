@@ -58,10 +58,16 @@ Or user the web console http://192.168.1.69:9011
 |seed|notes|
 |-|-|
 |`-5552953114185611674`|1.18 mountains!|
-### installation
-* install ich777 minecraft basic server through the community applications plugin
 
-docker template modifications:
+### BinHex World
+|seed|notes|
+|-|-|
+|`-3287129803684535466`|1.19|
+
+### installation
+* install binhex minecraft server through the community applications plugin (previously ich777)
+
+docker template modifications (for ich777):
 * Name: `minecraftjava`
 * ServerFiles: `/mnt/user/apps/docker/appdata/minecraft`
 * Accept EULA: `true`
