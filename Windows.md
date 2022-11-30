@@ -1,3 +1,7 @@
+# How to bypass network requirements
+* `shift` + `f10`
+* `OOBE\BYPASSNRO`
+
 # Order of operations
 ### Essential
 1. prep flash drive [Create Windows 11 Installation Media](https://www.microsoft.com/software-download/windows11)
