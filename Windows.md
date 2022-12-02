@@ -17,6 +17,7 @@
 * disable network pxe boot
 * enable virtualization
 * enable resizable bar (aka amd SAM)
+* enable intel GNA (ai coprocessor)
 3. install windows
 * OOB setup
 4. install drivers
