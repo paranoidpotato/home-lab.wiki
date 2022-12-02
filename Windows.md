@@ -42,6 +42,9 @@
 - unpin default items from taskbar
 - modify windows features (enable sandbox and windows subsystem for linux, then get ubuntu from the app store)
 - install xbox accessories app for wireless controllers
+- settings -> display -> enable hardware accelerated gpu scheduling
+- settings -> display -> enable variable refresh rate
+- settings -> display -> enable optimizations for windowed games
 ### App Configuration
 - disable GeForce Experience game optimization (install bundled w/ nvidia drivers)
 - disable GeForce Experience in-game overlay
