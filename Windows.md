@@ -1,7 +1,3 @@
-# How to bypass network requirements
-* `shift` + `f10`
-* `OOBE\BYPASSNRO`
-
 # Order of operations
 ### Essential
 1. prep flash drive [Create Windows 11 Installation Media](https://www.microsoft.com/software-download/windows11)
@@ -19,11 +15,15 @@
 * enable resizable bar (aka amd SAM)
 * enable intel GNA (ai coprocessor)
 4. install windows
+   1. How to bypass network requirements
+   1. `shift` + `f10`
+   1. `OOBE\BYPASSNRO`
 5. install drivers
 ### Optional
 6. install applications
 7. update windows
-8. configure windows - (see config steps here) https://github.com/aesser11/windows-reimage-script/wiki/Manual-Steps
+8. configure windows
+   1. see config steps here -> https://github.com/aesser11/windows-reimage-script/wiki/Manual-Steps
 
 ### How to get the Windows N media pack update (for "N" versions of windows)
 - On Windows 10 N: Select the Start button, then select Settings > Apps > Apps and Features > Optional features > Add a feature. Find the Media Feature Pack in the list of available optional features.
