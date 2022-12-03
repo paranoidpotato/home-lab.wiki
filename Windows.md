@@ -2,6 +2,9 @@
 * `shift` + `f10`
 * `OOBE\BYPASSNRO`
 
+# See existing manual step documentation here (need migration to this wiki):
+* https://github.com/aesser11/windows-reimage-script/wiki/Manual-Steps
+
 # Order of operations
 ### Essential
 1. prep flash drive [Create Windows 11 Installation Media](https://www.microsoft.com/software-download/windows11)
