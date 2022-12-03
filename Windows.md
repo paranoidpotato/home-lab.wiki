@@ -21,13 +21,12 @@
 * enable virtualization
 * enable resizable bar (aka amd SAM)
 * enable intel GNA (ai coprocessor)
-3. install windows
-* OOB setup
-4. install drivers
+1. install windows
+1. install drivers
 ### Optional
-5. install applications
-6. update windows
-7. configure windows
+1. install applications
+1. update windows
+1. configure windows
 
 ### How to get the Windows N media pack update (for "N" versions of windows)
 - On Windows 10 N: Select the Start button, then select Settings > Apps > Apps and Features > Optional features > Add a feature. Find the Media Feature Pack in the list of available optional features.
