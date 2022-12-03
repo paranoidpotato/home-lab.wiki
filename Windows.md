@@ -20,9 +20,8 @@
    1. `OOBE\BYPASSNRO`
 5. install drivers
 ## Optional
-6. install applications (essential only)
-7. update windows
-8. configure windows
+6. update windows
+7. configure windows
    1. see config steps here -> https://github.com/aesser11/windows-reimage-script/wiki/Manual-Steps
 
 ## Random FIxes
