@@ -18,13 +18,12 @@
 * enable virtualization
 * enable resizable bar (aka amd SAM)
 * enable intel GNA (ai coprocessor)
-1. install windows
-1. install drivers
+4. install windows
+5. install drivers
 ### Optional
-1. install applications
-1. update windows
-1. configure windows
-a. see config steps here https://github.com/aesser11/windows-reimage-script/wiki/Manual-Steps
+6. install applications
+7. update windows
+8. configure windows - (see config steps here) https://github.com/aesser11/windows-reimage-script/wiki/Manual-Steps
 
 ### How to get the Windows N media pack update (for "N" versions of windows)
 - On Windows 10 N: Select the Start button, then select Settings > Apps > Apps and Features > Optional features > Add a feature. Find the Media Feature Pack in the list of available optional features.
