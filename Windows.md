@@ -2,9 +2,6 @@
 * `shift` + `f10`
 * `OOBE\BYPASSNRO`
 
-# See existing manual step documentation here (need migration to this wiki):
-* https://github.com/aesser11/windows-reimage-script/wiki/Manual-Steps
-
 # Order of operations
 ### Essential
 1. prep flash drive [Create Windows 11 Installation Media](https://www.microsoft.com/software-download/windows11)
@@ -27,6 +24,7 @@
 1. install applications
 1. update windows
 1. configure windows
+a. see config steps here https://github.com/aesser11/windows-reimage-script/wiki/Manual-Steps
 
 ### How to get the Windows N media pack update (for "N" versions of windows)
 - On Windows 10 N: Select the Start button, then select Settings > Apps > Apps and Features > Optional features > Add a feature. Find the Media Feature Pack in the list of available optional features.
