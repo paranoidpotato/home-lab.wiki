@@ -28,33 +28,6 @@
 5. install applications
 6. update windows
 7. configure windows
-- rename pc
-- disable Windows Privacy Permissions settings manually
-- download 3rd party software
-- uninstall built in trash apps
-- set file explorer to this pc, view hidden files, view file extensions
-- set time zone
-- disable sticky keys
-- set comms attenuation
-- disable mouse acceleration
-- set power profile
-- move taskbar to left
-- default browser
-- review default apps
-- unpin default groups from start menu
-- unpin default items from taskbar
-- modify windows features (enable sandbox and windows subsystem for linux, then get ubuntu from the app store)
-- install xbox accessories app for wireless controllers
-- settings -> display -> enable hardware accelerated gpu scheduling
-- settings -> display -> enable variable refresh rate
-- settings -> display -> enable optimizations for windowed games
-### App Configuration
-- disable GeForce Experience game optimization (install bundled w/ nvidia drivers)
-- disable GeForce Experience in-game overlay
-- disable discord in-game overlay
-- disable apps from running at boot
-- 7zip: change file type associations, reduce context menus to `extract files...` and `add to archive...`
-***
 
 ### How to get the Windows N media pack update (for "N" versions of windows)
 - On Windows 10 N: Select the Start button, then select Settings > Apps > Apps and Features > Optional features > Add a feature. Find the Media Feature Pack in the list of available optional features.
