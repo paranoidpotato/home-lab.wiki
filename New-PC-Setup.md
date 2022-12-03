@@ -99,3 +99,9 @@ powercfg -h off
 | `qmk msys` | https://github.com/qmk/qmk_distro_msys/releases/latest | |
 | `qmk toolbox` | https://github.com/qmk/qmk_toolbox/releases/latest | |
 | `ninite` | https://ninite.com | |
+
+***
+
+## References
+* old powershell code
+   * https://github.com/aesser11/windows-reimage-script/wiki/Removed-code-for-reference
