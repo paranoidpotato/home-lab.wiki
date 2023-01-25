@@ -17,6 +17,7 @@
 * [Ombi](https://github.com/aesser11/home-lab/wiki/Ombi)
 * [Plex](https://github.com/aesser11/home-lab/wiki/Plex)
 * [Radarr](https://github.com/aesser11/home-lab/wiki/Radarr)
+* [Requestrr](https://github.com/aesser11/home-lab/wiki/Requestrr)
 * [Rclone](https://github.com/aesser11/home-lab/wiki/Rclone)
 * [ruTorrent](https://github.com/aesser11/home-lab/wiki/ruTorrent)
 * [Deluge](https://github.com/aesser11/home-lab/wiki/Deluge)
