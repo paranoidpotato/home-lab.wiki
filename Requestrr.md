@@ -9,5 +9,5 @@
 - radarr: https://github.com/darkalfx/requestrr/wiki/Configuring-Radarr
 - sonarr: https://github.com/darkalfx/requestrr/wiki/Configuring-Sonarr
 
-## Bot location: 
-- https://discord.com/developers/applications/1067929473925795911/information
+## References
+- bot location: https://discord.com/developers/applications/1067929473925795911/information
