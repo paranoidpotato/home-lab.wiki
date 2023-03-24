@@ -25,6 +25,7 @@
 * [Transmission](https://github.com/aesser11/home-lab/wiki/Transmission)
 * [Unifi](https://github.com/aesser11/home-lab/wiki/Unifi)
 * [Valheim](https://github.com/aesser11/home-lab/wiki/Valheim)
+* [Custom Images](https://github.com/aesser11/home-lab/wiki/Custom-Images)
 
 #### **Unraid Tasks** 
 * [Restoring BTRFS Drive](https://github.com/aesser11/home-lab/wiki/Restoring-BTRFS-Drive) 
