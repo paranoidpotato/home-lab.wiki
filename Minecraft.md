@@ -42,6 +42,7 @@ Or user the web console http://192.168.1.69:9011
 | `MatsMaLife` | Yourri | |
 | `BartFart68` | Brian | |
 | `AnnaBingsu` | Anna | |
+| `Big_Daddy_Yeah` | Renny| |
 | `Babjira` | Abbay | |
 | `Iceblock23` | Spencer | |
 | `UghCatFarts` | Quynh | |
