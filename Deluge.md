@@ -22,6 +22,7 @@ ca-toronto.privacy.network
 - enable AutoAdd plugin
 - enable Extractor plugin
 - install LtConfig plugin and set to high performance
+- install extractor plus plugin https://github.com/d8ahazard/deluge-extractorplus-plugin
 
 ## TOS byte documentation
 ```
