@@ -20,7 +20,6 @@ ca-toronto.privacy.network
 - set dload speed cap
 - enable ssl
 - enable AutoAdd plugin
-- enable Extractor plugin
 - install LtConfig plugin and set to high performance
 - install extractor plus plugin https://github.com/d8ahazard/deluge-extractorplus-plugin
 
