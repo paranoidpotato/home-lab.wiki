@@ -43,7 +43,7 @@
 * [Windows](https://github.com/aesser11/home-lab/wiki/Windows)
 * [macOS](https://github.com/aesser11/home-lab/wiki/macOS)
 * [Android](https://github.com/aesser11/home-lab/wiki/Android)
-#### **Programming**
+#### **Developer Notes**
 * [Removing Sensitive Commits](https://github.com/aesser11/home-lab/wiki/Removing-Sensitive-Commits)
 #### **Linux**
 * [Gaming on Linux](https://github.com/aesser11/home-lab/wiki/Gaming-on-Linux)
