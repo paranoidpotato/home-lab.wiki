@@ -25,12 +25,14 @@
 - backblaze appdata backups (how to restore)
 - unraid flash drive backups (how to restore)
 
-#### how to set up from scratch? 
-- notifications
-- schedules
-- replacing a drive
+#### individual tasks
+- hit n run window
+- replacing the flash/os drive
+- replacing a data drive
+- replacing a cache drive
 - expanding array
-- expanding cache?
+- expanding cache
+- schedules (automation that might crash and burn)?
 
 ## References
 - external stuff
