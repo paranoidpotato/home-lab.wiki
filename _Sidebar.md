@@ -22,7 +22,6 @@
 * [Deluge](https://github.com/aesser11/home-lab/wiki/Deluge)
 * [Sonarr](https://github.com/aesser11/home-lab/wiki/Sonarr)
 * [Unifi](https://github.com/aesser11/home-lab/wiki/Unifi)
-* [Valheim](https://github.com/aesser11/home-lab/wiki/Valheim)
 * [Custom Images](https://github.com/aesser11/home-lab/wiki/Custom-Images)
 
 #### **Unraid Tasks** 
