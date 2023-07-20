@@ -1,1 +1,0 @@
-[Homelab Map Spreadsheet](https://docs.google.com/spreadsheets/d/1jtTP8fYkxbloFGa02qnnmp8nyd9SS7nWSwL_24jDjhU/)
