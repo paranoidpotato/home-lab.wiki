@@ -1,7 +1,7 @@
 #### [Home](https://github.com/aesser11/home-lab/wiki)
 * [General](https://github.com/aesser11/home-lab/wiki/General)
 * [To Do](https://github.com/aesser11/home-lab/wiki/To-Do)
-* [Jeff Checklist](https://github.com/aesser11/home-lab/wiki/Jeff-Checklist)
+* [Jeff Checklist](https://github.com/aesser11/home-lab/wiki/New-Server-Build-Checklist)
 * [Disaster Recovery](https://github.com/aesser11/home-lab/wiki/Disaster-Recovery)
 #### [Unraid](https://github.com/aesser11/home-lab/wiki/Unraid-Setup)
 * [Shares](https://github.com/aesser11/home-lab/wiki/Shares)
