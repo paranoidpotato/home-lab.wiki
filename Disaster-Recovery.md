@@ -1,5 +1,5 @@
 # Network
-### Modem
+#### Modem
 - comcast activation page/steps
 - comcast list for compatible ones
 
@@ -12,19 +12,20 @@
 - dhcp zone/reservation?
 - anything else?
 
-### Switch
+#### Switch
 - Any special configuration? 
 - plug server failover network port into switch
 
-### Access points
+#### Access points
 - Any special configuration?
+- PoE injectors?
 
-### Server
-- backblaze backups (how to restore)
+# Server
+#### Restore from backup
+- backblaze appdata backups (how to restore)
 - unraid flash drive backups (how to restore)
 
 #### how to set up from scratch? 
-- docker containers
 - notifications
 - schedules
 - replacing a drive
