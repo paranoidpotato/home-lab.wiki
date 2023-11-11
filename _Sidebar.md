@@ -39,7 +39,7 @@
 * [Supermicro X10SRL-F C612 BIOS and IPMI](https://github.com/aesser11/home-lab/wiki/Supermicro-X10SRL-F-C612-BIOS-and-IPMI)
 * [Z390 BIOS](https://github.com/aesser11/home-lab/wiki/Z390-BIOS)
 * [X570 BIOS](https://github.com/aesser11/home-lab/wiki/X570-BIOS)
-* [New PC Setup](https://github.com/aesser11/home-lab/wiki/New-PC-Setup)
+* [New Gaming Desktop Setup](https://github.com/aesser11/home-lab/wiki/New-Gaming-Desktop-Setup)
 * [Windows](https://github.com/aesser11/home-lab/wiki/Windows)
 * [macOS](https://github.com/aesser11/home-lab/wiki/macOS)
 * [Android](https://github.com/aesser11/home-lab/wiki/Android)
