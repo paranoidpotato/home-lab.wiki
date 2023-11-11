@@ -22,7 +22,7 @@
 ## Optional
 6. update windows
 7. configure windows
-   1. see config steps here -> https://github.com/aesser11/home-lab/wiki/New-PC-Setup
+   1. see config steps here -> https://github.com/aesser11/home-lab/wiki/Windows
 
 ## Random FIxes
 ### How to get the Windows N media pack update (for "N" versions of windows)
