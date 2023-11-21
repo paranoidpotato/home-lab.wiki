@@ -67,6 +67,13 @@ Power Scheme GUID: e9a42b02-d5df-448d-aa00-03f14749eb61  (Ultimate Performance)
 - settings -> display -> enable hardware accelerated gpu scheduling
 - settings -> display -> enable variable refresh rate
 - settings -> display -> enable optimizations for windowed games
+- Create Reg Key for steam.exe `above normal` processing priority to engage all cpu threads for game installs on intel big.LITTLE based cpus
+``` powershell
+$path="HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Image File Execution Options\steam.exe\PerfOptions"
+if (!(Test-Path $path)) { New-Item -Path $path -Force }
+Set-ItemProperty -Path $path -Name "CpuPriorityClass" -Type DWord -Value 6 -Force
+
+```
 
 ***
 
