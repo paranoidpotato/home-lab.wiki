@@ -43,8 +43,14 @@ after bmc reset change the following located in configuration tab (uncheck all 3
 
 **YOU MUST PERFORM A COLD BOOT FOR IPMI TO RE-INITIALIZE!**
 
-### reset admin password
+### Reset admin password
 
+**Method 1**
+`ipmitool -I open user set password 2 ADMIN`
+
+**Note: The number 2 there is the user id. The ADMIN account defaults to user id 2. So I'm setting user id 2's password to ADMIN which is the default, but you could put any other password there.**
+
+**Method 2**
 `ipmitool -I open lan set 1 password NEWPASSWORD`
 
 If you don't know which channel is your ethernet interface, just page through them one at at time, like so:
