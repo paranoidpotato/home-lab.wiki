@@ -52,11 +52,11 @@ after bmc reset change the following located in configuration tab (uncheck all 3
 
 **Method 1**
 
-`ipmitool -I open user set password 2 ADMIN`
+`sudo ipmitool -I open user set password 2 ADMIN`
 
 **Method 2**
 
-`ipmitool -I open lan set 1 password NEWPASSWORD`
+`sudo ipmitool -I open lan set 1 password NEWPASSWORD`
 
 If you don't know which channel is your ethernet interface, just page through them one at at time, like so:
 
