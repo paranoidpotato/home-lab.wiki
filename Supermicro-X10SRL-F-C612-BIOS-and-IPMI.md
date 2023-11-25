@@ -11,25 +11,6 @@ after bmc reset change the following located in configuration tab (uncheck all 3
 * main
   * set date/time
 * advanced
-  * advanced power management configuration
-    * power technology - `energy efficient` if `custom` refer to below settings (fyi pretty sure c-states are causing stability issues with v3.4 bios, many linux threads indicate to disable c-states)
-    * energy performance tuning - `disable`
-    * energy performance bias setting - `performance`
-    * energy efficient turbo - `disable`
-    * cpu p state control
-      * eist (p-states) - `enable`
-      * turbo mode - `enable`
-      * p-state coordination - `hw_all`
-    * cpu hwpm state control
-      * enable cpu hwpm - `hwpm native mode`
-      * enable cpu autonomous cstate - `disable`
-    * cpu c state control
-      * package c state limit - `C6 (Retention) state`
-      * cpu c3 report - `disable`
-      * c6 report - `enable`
-      * enhanced halt state (c1e) - `enable`
-    * cpu t state control
-      * acpi t-states - `enable`
   * sata configuration
     * disable hot plug (could cause issues with OS defaulting to write_caching)
     * ssd ports as ssd
@@ -42,9 +23,11 @@ after bmc reset change the following located in configuration tab (uncheck all 3
   * boot mode select = uefi
   * reorder boot menu to only include flash drive (1) and application (2) boot order
 
-## Using ipmitool with linux to fix fan thresholds on bios/ipmi update
+** FILL IN OTHERS HERE
 
-https://github.com/ipmitool/ipmitool
+## Using ipmitool with linux to adjust mobo settings remotely
+
+### Pre Requisites
 
 `sudo apt-get update`
 
@@ -52,21 +35,59 @@ https://github.com/ipmitool/ipmitool
 
 `sudo apt-get install automake gcc git libreadline-dev libssl-dev libtool make wget musl-dev ipmitool -y`
 
+### fix fan thresholds on bios/ipmi update
+
 `ipmitool -I lan -U ADMIN -H 192.168.1.70 sensor list all | grep FAN`
 
 `ipmitool -I lan -U ADMIN -H 192.168.1.70 sensor thresh FAN1 lower 100 200 300`
 
-`ipmitool -I lan -U ADMIN -H 192.168.1.70 sensor thresh FAN2 lower 100 200 300`
+**YOU MUST PERFORM A COLD BOOT FOR IPMI TO RE-INITIALIZE!**
 
-`ipmitool -I lan -U ADMIN -H 192.168.1.70 sensor thresh FAN3 lower 100 200 300`
+### reset admin password
 
-`ipmitool -I lan -U ADMIN -H 192.168.1.70 sensor thresh FAN4 lower 100 200 300`
+`ipmitool -I open lan set 1 password NEWPASSWORD`
 
-`ipmitool -I lan -U ADMIN -H 192.168.1.70 sensor thresh FAN5 lower 100 200 300`
+If you don't know which channel is your ethernet interface, just page through them one at at time, like so:
 
-`ipmitool -I lan -U ADMIN -H 192.168.1.70 sensor thresh FANA lower 100 200 300`
+`ipmitool -I open channel info 1`
 
-# YOU MUST PERFORM A COLD BOOT FOR IPMI TO RE-INITIALIZE!
+```
+Channel 0x1 info:
+  Channel Medium Type   : 802.3 LAN
+  Channel Protocol Type : IPMB-1.0
+  Session Support       : multi-session
+  Active Session Count  : 0
+  Protocol Vendor ID    : 7154
+  Volatile(active) Settings
+    Alerting            : disabled
+    Per-message Auth    : disabled
+    User Level Auth     : enabled
+    Access Mode         : always available
+  Non-Volatile Settings
+    Alerting            : disabled
+    Per-message Auth    : disabled
+    User Level Auth     : enabled
+    Access Mode         : always available
+```
+
+**Note that the medium type is "802.3 LAN". That's the one you want. Other channels may look like this:**
+
+`ipmitool -I open channel info 2`
+```
+Channel 0x2 info:
+  Channel Medium Type   : Serial/Modem
+  Channel Protocol Type : IPMB-1.0
+  Session Support       : single-session
+  Active Session Count  : 0
+  Protocol Vendor ID    : 7154
+# ipmitool -I open channel info 3
+Channel 0x3 info:
+  Channel Medium Type   : System Interface
+  Channel Protocol Type : KCS
+  Session Support       : session-less
+  Active Session Count  : 0
+  Protocol Vendor ID    : 7154
+```
 
 ## IPMI key reverse engineering
 * https://peterkleissner.com/2018/05/27/reverse-engineering-supermicro-ipmi/
@@ -104,3 +125,7 @@ https://www.dinotools.de/en/2020/01/21/use-supermicros-ipmi-and-ssh-to-power-on-
 https://calvin.me/quick-how-to-decrease-ipmi-fan-threshold
 
 https://forums.servethehome.com/index.php?resources/supermicro-x9-x10-x11-fan-speed-control.20/
+
+https://serverfault.com/questions/85042/is-it-possible-to-reset-the-password-on-a-supermicro-ipmi-interface
+
+https://github.com/ipmitool/ipmitool
