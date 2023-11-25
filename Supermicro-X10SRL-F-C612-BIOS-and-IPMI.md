@@ -46,13 +46,11 @@ after bmc reset change the following located in configuration tab (uncheck all 3
 
 https://github.com/ipmitool/ipmitool
 
-`sudo apt-get install automake gcc git libreadline-dev libssl-dev libtool make wget`
+`sudo apt-get update`
 
-`sudo apt-get install musl-dev`
+`sudo apt-get upgrade -y`
 
-`./bootstrap && ./configure && make && sudo make install`
-
-`./configure`
+`sudo apt-get install automake gcc git libreadline-dev libssl-dev libtool make wget musl-dev ipmitool -y`
 
 `ipmitool -I lan -U ADMIN -H 192.168.1.70 sensor list all | grep FAN`
 
