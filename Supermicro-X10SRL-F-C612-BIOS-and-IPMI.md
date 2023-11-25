@@ -23,7 +23,7 @@ after bmc reset change the following located in configuration tab (uncheck all 3
   * boot mode select = uefi
   * reorder boot menu to only include flash drive (1) and application (2) boot order
 
-** FILL IN OTHERS HERE
+** FILL IN OTHER SETTINGS HERE
 
 ## Using ipmitool with linux to adjust mobo settings remotely
 
