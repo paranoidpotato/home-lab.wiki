@@ -35,7 +35,7 @@ after bmc reset change the following located in configuration tab (uncheck all 3
 
 `sudo apt-get install automake gcc git libreadline-dev libssl-dev libtool make wget musl-dev ipmitool -y`
 
-### fix fan thresholds on bios/ipmi update
+### fix fan thresholds on bios/ipmi update remotely
 
 `ipmitool -I lan -U ADMIN -H 192.168.1.70 sensor list all | grep FAN`
 
@@ -45,12 +45,17 @@ after bmc reset change the following located in configuration tab (uncheck all 3
 
 ### Reset admin password
 
+
+**NOTE: The number 2 there is the user id. The ADMIN account defaults to user id 2. So I'm setting user id 2's password to ADMIN which is the default, but you could put any other password there.**
+
+**NOTE: this requires that you have physical access to the server and boot to a live linux flash drive to install ipmitool**
+
 **Method 1**
+
 `ipmitool -I open user set password 2 ADMIN`
 
-**Note: The number 2 there is the user id. The ADMIN account defaults to user id 2. So I'm setting user id 2's password to ADMIN which is the default, but you could put any other password there.**
-
 **Method 2**
+
 `ipmitool -I open lan set 1 password NEWPASSWORD`
 
 If you don't know which channel is your ethernet interface, just page through them one at at time, like so:
