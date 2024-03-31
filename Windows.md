@@ -83,7 +83,6 @@ Set-ItemProperty -Path $path -Name "CpuPriorityClass" -Type DWord -Value 6 -Forc
 |----------|----------|-------|
 | `hwinfo` | https://www.hwinfo.com/download/ | |
 | `wiztree` | https://diskanalyzer.com/download | |
-| `windirstat` | https://windirstat.net/download.html | |
 | `7zip` | https://www.7-zip.org/download.html change file type associations, set context menus to: extract files, add to archive, check hash | steps |
 
 | app | url | notes |
