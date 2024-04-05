@@ -1,6 +1,8 @@
 #### [Home](https://github.com/aesser11/home-lab/wiki)
 * [New Server Build Checklist](https://github.com/aesser11/home-lab/wiki/New-Server-Build-Checklist)
 * [Disaster Recovery](https://github.com/aesser11/home-lab/wiki/Disaster-Recovery)
+#### PC Builds
+* [New Build Checklist](https://github.com/aesser11/home-lab/wiki/New-Build-Checklist)
 #### [Unraid](https://github.com/aesser11/home-lab/wiki/Unraid-Setup)
 * [Shares](https://github.com/aesser11/home-lab/wiki/Shares)
 * [Plugins](https://github.com/aesser11/home-lab/wiki/Plugins)
