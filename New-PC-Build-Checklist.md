@@ -11,6 +11,8 @@
 - 
 >**When do you plan on building/buying the PC? Note: beyond a week or two from today means any parts list pricing you receive will be out of date when you want to buy.**
 - 
+>**What is your maximum budget before rebates/shipping/taxes?** 
+- 
 >**What, exactly, do you need included in the budget? (tower/operating system/monitor/keyboard/mouse/desk pad/headset/etc)**
 - 
 >**Are you okay with used parts?**
