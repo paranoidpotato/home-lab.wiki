@@ -1,5 +1,5 @@
 ## General process outline
-1. Answer these questions and I'll provide a parts list on [pcpartpicker](https://pcpartpicker.com/).
+1. Answer these questions and I'll provide a parts list on [pcpartpicker](https://pcpartpicker.com/list/).
 1. We'll review and revise as the purchase date gets closer to ensure you're getting the best deal.
 1. When it's time to order I can send purchase links for everything to make the buying process as easy as possible. 
    1. You can ship to parts to my house or we can arrange pickup if you want to acquire all of them yourself first.
