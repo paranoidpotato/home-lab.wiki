@@ -1,4 +1,4 @@
-## General process outline
+## General Process Outline
 1. Answer these questions and I'll provide a parts list on [pcpartpicker](https://pcpartpicker.com/list/).
 1. We'll review and revise as the purchase date gets closer to ensure you're getting the best deal.
 1. When it's time to order I can send purchase links for everything to make the buying process as easy as possible. 
@@ -6,7 +6,7 @@
 1. I'll build the PC which typically includes:
    1. assembly, bios/uefi updates and configuration, windows install, driver software install, and validating that everything is working as expected.
 
-## New build questionnaire
+## New Build Questionnaire
 >**What will you be doing with this PC? Be as specific as possible, and include specific games or programs you will be using.**
 - 
 >**When do you plan on building/buying the PC? Note: beyond a week or two from today means any parts list pricing you receive will be out of date when you want to buy.**
