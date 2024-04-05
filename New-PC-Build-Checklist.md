@@ -4,7 +4,7 @@
 1. When it's time to order I can send purchase links for everything to make the buying process as easy as possible. 
    1. You can ship to parts to my house or we can arrange pickup if you want to acquire all of them yourself first.
 1. I'll build the PC which typically includes:
-   1. assembly, bios updates and configuration, windows install, driver software install, and validating that everything is working as expected.
+   1. assembly, bios/uefi updates and configuration, windows install, driver software install, and validating that everything is working as expected.
 
 ## New build questionnaire
 >**What will you be doing with this PC? Be as specific as possible, and include specific games or programs you will be using.**
