@@ -25,6 +25,7 @@
 - https://pcpartpicker.com/list/dChdYN
 
 ## References
+- https://www.reddit.com/r/buildapcforme
 - https://www.reddit.com/r/buildapcsales
 - https://www.ebay.com
 - https://pcpartpicker.com 
