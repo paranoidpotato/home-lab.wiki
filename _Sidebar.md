@@ -4,6 +4,7 @@
 #### PC Builds
 * [New PC Build Process Overview](https://github.com/aesser11/home-lab/wiki/New-PC-Build-Process-Overview)
 * [New PC Build Questionnaire](https://github.com/aesser11/home-lab/wiki/New-PC-Build-Questionnaire)
+* [New PC Build White Glove Questionnaire](https://github.com/aesser11/home-lab/wiki/New-PC-Build-White-Glove-Questionnaire)
 #### [Unraid](https://github.com/aesser11/home-lab/wiki/Unraid-Setup)
 * [Shares](https://github.com/aesser11/home-lab/wiki/Shares)
 * [Plugins](https://github.com/aesser11/home-lab/wiki/Plugins)
