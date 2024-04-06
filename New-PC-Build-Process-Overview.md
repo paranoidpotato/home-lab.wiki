@@ -1,4 +1,4 @@
-## General Process Outline
+## Default Process Outline
 1. Fill out the [questionnaire](https://github.com/aesser11/home-lab/wiki/New-PC-Build-Questionnaire) and I'll provide a parts list on [pcpartpicker](https://pcpartpicker.com/list/).
 1. We'll review and revise as the purchase date gets closer to ensure you're getting the best deal.
 1. When it's time to order I can send purchase links for everything to make the buying process as easy as possible. 
