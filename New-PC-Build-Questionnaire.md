@@ -1,4 +1,3 @@
-## New Build Questionnaire
 >**What will you be doing with this PC? Be as specific as possible, and include specific games or programs you will be using.**
 - 
 >**When do you plan on building/buying the PC? Note: beyond a week or two from today means any parts list pricing you receive will be out of date when you want to buy.**
