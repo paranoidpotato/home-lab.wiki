@@ -13,7 +13,7 @@
    1. validating that everything is working as expected.
 
 ## Sample Parts List
-- 
+- https://pcpartpicker.com/list/dChdYN
 
 ## References
 - https://www.reddit.com/r/buildapcsales
