@@ -20,12 +20,3 @@
 - 
 >**Include any extra info or particulars here**
 - 
-
-## Sample build list(s)
-- https://pcpartpicker.com/list/dChdYN
-
-## References
-- https://www.reddit.com/r/buildapcforme
-- https://www.reddit.com/r/buildapcsales
-- https://www.ebay.com
-- https://pcpartpicker.com 
