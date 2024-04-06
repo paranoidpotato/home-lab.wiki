@@ -1,5 +1,5 @@
 ## General Process Outline
-1. Fill out the questionnaire and I'll provide a parts list on [pcpartpicker](https://pcpartpicker.com/list/).
+1. Fill out the [questionnaire](https://github.com/aesser11/home-lab/wiki/New-PC-Build-Questionnaire) and I'll provide a parts list on [pcpartpicker](https://pcpartpicker.com/list/).
 1. We'll review and revise as the purchase date gets closer to ensure you're getting the best deal.
 1. When it's time to order I can send purchase links for everything to make the buying process as easy as possible. 
    1. You can ship to parts to my house or we can arrange pickup if you want to acquire all of them yourself first.
@@ -10,10 +10,18 @@
    1. driver software install
    1. validating that everything is working as expected.
 
-## Sample build list(s)
-- https://pcpartpicker.com/list/dChdYN
+## White Glove Alternative
+### You will:
+1. Fill out the [questionnaire](https://github.com/aesser11/home-lab/wiki/New-PC-Build-Questionnaire).
+1. Send me a deposit up front.
+### I will:
+1. Purchase everything on your behalf
+1. Build the PC and get it all updated ready to go out of the box
+1. Provide a flash drive with a copy of windows and all of the drivers needed for future troubleshooting
+1. Create a writeup on how to submit warranty claims for each of the components 
 
 ## References
 - https://www.reddit.com/r/buildapcsales
+- https://www.reddit.com/r/buildapcforme
 - https://www.ebay.com
 - https://pcpartpicker.com 
