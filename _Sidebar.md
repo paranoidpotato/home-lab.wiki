@@ -1,9 +1,10 @@
 #### [Home](https://github.com/aesser11/home-lab/wiki)
 * [New Server Build Checklist](https://github.com/aesser11/home-lab/wiki/New-Server-Build-Checklist)
 * [Disaster Recovery](https://github.com/aesser11/home-lab/wiki/Disaster-Recovery)
-#### PC Builds
+#### General PC Builds
 * [New PC Build General Process Overview](https://github.com/aesser11/home-lab/wiki/New-PC-Build-General-Process-Overview)
 * [New PC Build General Questionnaire](https://github.com/aesser11/home-lab/wiki/New-PC-Build-General-Questionnaire)
+#### White Glove PC Builds
 * [New PC Build White Glove Process Overview](https://github.com/aesser11/home-lab/wiki/New-PC-Build-White-Glove-Process-Overview)
 * [New PC Build White Glove Questionnaire](https://github.com/aesser11/home-lab/wiki/New-PC-Build-White-Glove-Questionnaire)
 #### [Unraid](https://github.com/aesser11/home-lab/wiki/Unraid-Setup)
