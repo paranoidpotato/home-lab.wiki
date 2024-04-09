@@ -3,6 +3,7 @@
 1. Send me a deposit up front.
 ### I will:
 1. Purchase everything on your behalf.
+   1. Alternatively you can purchase everything and get the parts to me if you'd like.
 1. Build the PC and get it all updated ready to go out of the box.
 1. Email all of the invoices to you for future warranty claims.
 ### Not included:
