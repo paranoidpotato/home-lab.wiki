@@ -10,7 +10,7 @@
 - 
 >**What, exactly, do you need included in the budget? (tower/operating system/monitor/keyboard/mouse/desk pad/headset/etc)**
 - 
->**Are you reusing any parts (such as monitor(s)/keyboard/mouse/etc) Brands and models are appreciated.** 
+>**Are you reusing any parts? Brands and models of the existing setup are appreciated.** 
 - 
 >**Are there any specific features or items you want/need in the build? (ex: SSD with a large amount of storage, etc)**
 - 
