@@ -14,7 +14,7 @@
 - 
 >**Are you reusing any parts? Brands and models of the existing setup are appreciated.** 
 - 
->**Are there any specific features or items you want added to the build? 
+>**Are there any specific features or items you want added to the build?**
 - 
 >**Do you have any specific size or case preference? (Small form factor shoebox/mid tower/massive full tower) As well as styles, colors, window or not, etc), or a particular color theme preference for the parts?**
 - 
