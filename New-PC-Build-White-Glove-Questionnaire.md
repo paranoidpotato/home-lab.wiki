@@ -1,6 +1,6 @@
 >**What will you be doing with this PC? Be as specific as possible, and include specific games or programs you will be using.**
 - 
->**Will this computer be placed on the carpet?**
+>**Will this computer be placed on the floor on carpet?**
 - 
 >**When do you want the PC? (There's typically around a 1 week lead time to build, sometimes longer)**
 - 
