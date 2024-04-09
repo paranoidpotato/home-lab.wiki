@@ -1,8 +1,8 @@
 >**What will you be doing with this PC? Be as specific as possible, and include specific games or programs you will be using.**
 - 
->**When do you want the PC?
+>**When do you want the PC?**
 - 
->**What is your maximum budget?
+>**What is your maximum budget?**
 - 
 >**Are you okay with used parts?**
 - 
