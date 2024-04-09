@@ -5,23 +5,27 @@
 1. Purchase everything on your behalf.
 1. Build the PC and get it all updated ready to go out of the box.
 1. Email all of the invoices to you for future warranty claims.
-### This does not include tech support:
-- The new computer is guaranteed to work flawlessly, if there are any issues out of the box I will take care of them for free.
-- I do not backup or store data for you
-- I do not use cases with PCI express riser cables
+### Not included:
+- Tech support. The new computer is guaranteed to work flawlessly, if there are any issues out of the box I will take care of them for free.
+- Data backup or storage.
+- Graphics card custom water cooling.
+- I do not use cases with PCI express riser cables.
 
 ### Pricing:
 | item | price | notes |
 |----------|----------|-------|
 | New PC Build | $100 | A fully working desktop ready to go |
-| Graphics Card Upgrade | $20 | |
-| RAM Upgrade | $20 | |
+| Total System Upgrade Bundle | $100 | This is the maximum cost when adding multiple upgrades |
 | CPU Upgrade | $30 | |
-| Power Supply Upgrade | $40 | |
+| Cooler Upgrade | $30 | |
+| Custom Water Cooling | $300 | Includes the full loop. Cooling for the CPU Only. |
+| Motherboard Upgrade | $50 | |
+| RAM Upgrade | $20 | |
+| SSD Upgrade | $20 | Does not include an Operating System Reinstall |
+| Graphics Card Upgrade | $20 | |
 | Compatible Case Upgrade | $40 | |
-| Motherboard Upgrade | $60 | |
+| Power Supply Upgrade | $40 | |
 | Operating System Reinstall | $50 | This will delete all of your data |
-| Custom CPU Water Cooling | $300 | |
 | Delivery | $100 | I bring the PC to you |
 | At Home Setup | $100 | Cable manage and get everything setup ready to go |
 | Tech Support | $100/hr | All new PCs are guaranteed to work |
