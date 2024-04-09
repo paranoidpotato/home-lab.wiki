@@ -10,7 +10,6 @@
 - Data backup or storage.
 - Custom water cooling for graphics cards.
 - I do not use cases with PCI express riser cables.
-- 
 
 ### System Pricing:
 | item | price | notes |
