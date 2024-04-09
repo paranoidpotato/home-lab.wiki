@@ -11,7 +11,7 @@
 - Graphics card custom water cooling.
 - I do not use cases with PCI express riser cables.
 
-### Pricing:
+### System Pricing:
 | item | price | notes |
 |----------|----------|-------|
 | New PC Build | $100 | A fully working desktop ready to go |
@@ -26,6 +26,10 @@
 | Compatible Case Upgrade | $40 | |
 | Power Supply Upgrade | $40 | |
 | Operating System Reinstall | $50 | This will delete all of your data |
+
+### Service Pricing:
+| item | price | notes |
+|----------|----------|-------|
 | Delivery | $100 | I bring the PC to you |
 | At Home Setup | $100 | Cable manage and get everything setup ready to go |
 | Tech Support | $100/hr | All new PCs are guaranteed to work |
