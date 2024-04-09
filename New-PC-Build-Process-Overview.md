@@ -21,7 +21,7 @@
 | CPU Upgrade | $30 | |
 | Cooler Upgrade | $30 | For Air Coolers or NON-RGB All In One Liquid Coolers |
 | RGB Liquid Cooler Upgrade | $60 | RGB All In One Liquid Coolers |
-| Custom Water Cooling | $300 | Includes the full loop. Cooling for the CPU Only. |
+| Custom Water Cooling | $300 | Includes the full loop. Soft tubing only. Cooling for the CPU Only. |
 | Motherboard Upgrade | $50 | |
 | RAM Upgrade | $20 | |
 | SSD Upgrade | $20 | Does not include an Operating System Reinstall |
