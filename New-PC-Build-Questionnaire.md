@@ -8,7 +8,7 @@
 - 
 >**Are you okay with used parts?**
 - 
->**What, exactly, do you need included in the budget? (tower/operating system/monitor/keyboard/mouse/desk pad/headset/etc)**
+>**What exactly needs to be included in the budget? (tower/operating system/monitor/keyboard/mouse/desk pad/headset/etc)**
 - 
 >**How much storage do you need?**
 - 
