@@ -1,5 +1,5 @@
 ### You will:
-1. Fill out the [white glove questionnaire](https://github.com/aesser11/home-lab/wiki/New-PC-Build-White-Glove-Questionnaire).
+1. Fill out the [New Pc Build Questionaire](https://github.com/aesser11/home-lab/wiki/New-PC-Build-White-Glove-Questionnaire).
 1. Send me a deposit up front.
 ### I will:
 1. Purchase everything on your behalf.
