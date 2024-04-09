@@ -4,8 +4,7 @@
 ### I will:
 1. Purchase everything on your behalf.
 1. Build the PC and get it all updated ready to go out of the box.
-1. Provide a flash drive with a copy of windows and all of the drivers needed for future troubleshooting.
-1. Create a writeup on how to submit warranty claims for each of the components.
+1. Email all of the invoices to you for future warranty claims.
 
 ## References
 - https://www.reddit.com/r/buildapcsales
