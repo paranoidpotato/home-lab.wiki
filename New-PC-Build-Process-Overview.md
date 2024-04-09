@@ -8,8 +8,9 @@
 ### Not included:
 - Tech support. The new computer is guaranteed to work flawlessly, if there are any issues out of the box I will take care of them for free.
 - Data backup or storage.
-- Graphics card custom water cooling.
+- Custom water cooling for graphics cards.
 - I do not use cases with PCI express riser cables.
+- 
 
 ### System Pricing:
 | item | price | notes |
@@ -17,7 +18,8 @@
 | New PC Build | $100 | A fully working desktop ready to go |
 | Total System Upgrade Bundle | $100 | This is the maximum cost when adding multiple upgrades |
 | CPU Upgrade | $30 | |
-| Cooler Upgrade | $30 | |
+| Cooler Upgrade | $30 | For Air Coolers or NON-RGB All In One Liquid Coolers |
+| RGB Liquid Cooler Upgrade | $60 | RGB All In One Liquid Coolers |
 | Custom Water Cooling | $300 | Includes the full loop. Cooling for the CPU Only. |
 | Motherboard Upgrade | $50 | |
 | RAM Upgrade | $20 | |
