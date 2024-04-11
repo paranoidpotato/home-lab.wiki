@@ -33,7 +33,6 @@
 ### Service Pricing:
 | item | price | notes |
 |----------|----------|-------|
-| Delivery | $100 | I bring the PC to you |
 | At Home Setup | $100 | Cable manage and get everything setup ready to go |
 | Tech Support | $100/hr | All new PCs are guaranteed to work |
 
