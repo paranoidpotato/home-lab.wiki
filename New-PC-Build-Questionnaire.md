@@ -2,7 +2,7 @@
 - 
 >**Will this computer be placed on the floor? If yes, will it be placed on carpet? (On top of the desk is the recommended location).**
 - 
->**When do you want the PC? ASAP ETA is approximately 2 weeks. There's typically around a 1 week lead time to get all of the parts and up to another week to build, sometimes this process can take longer.**
+>**When do you want the PC? ASAP ETA is approximately 2 weeks.**
 - 
 >**What is your maximum budget?**
 - 
