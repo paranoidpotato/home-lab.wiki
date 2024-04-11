@@ -12,7 +12,7 @@
 - 
 >**How much storage do you need? 1TB, 2TB, 4TB, something else?**
 - 
->**Are you reusing any components or accessories of an existing setup? If so please list the brands and models.** 
+>**Are you reusing any components or accessories of an existing setup? If so, please list the brands and models for each.** 
 - 
 >**Are there any specific features or items you want added to the build?**
 - 
