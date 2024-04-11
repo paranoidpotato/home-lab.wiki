@@ -3,7 +3,6 @@
 1. Send me a deposit up front. Cash, check, Venmo, PayPal.
 ### I will:
 1. Purchase everything on your behalf.
-   1. Alternatively you can purchase everything and get the parts to me if you'd like.
 1. Build the PC and get it all updated ready to go out of the box. 
    1. This includes assembly, bios update, OS install, and driver install.
 1. Email all of the parts invoices to you for future warranty claims.
