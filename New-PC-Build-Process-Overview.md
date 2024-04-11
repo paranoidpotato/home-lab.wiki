@@ -33,8 +33,7 @@
 ### Service Pricing:
 | item | price | notes |
 |----------|----------|-------|
-| At Home Setup | $100 | Cable manage and get everything setup ready to go |
-| Tech Support | $100/hr | All new PCs are guaranteed to work |
+| At Home Setup | $100 | I come to your house and set up your PC. Cable manage and get everything setup ready to go |
 
 ## References
 - https://www.reddit.com/r/buildapcsales
