@@ -1,5 +1,5 @@
 ### You will:
-1. Fill out the [New PC Build Questionaire](https://github.com/aesser11/home-lab/wiki/New-PC-Build-Questionnaire). However is most convenient for you. 
+1. Fill out the [New PC Build Questionaire](https://github.com/aesser11/home-lab/wiki/New-PC-Build-Questionnaire). Answer these question in whatever format works best for you (email, text, discord, whatever). 
 1. Send me a deposit up front. Cash, check, Venmo 
 ### I will:
 1. Purchase everything on your behalf.
