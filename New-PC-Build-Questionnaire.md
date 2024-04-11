@@ -8,9 +8,9 @@
 - 
 >**Are you okay with used parts? If you’re not sure we can chat about the pros and cons.**
 - 
->**What exactly needs to be included in the budget? (tower/operating system/monitor/keyboard/mouse/desk pad/headset/etc)**
+>**What items need to be included in the budget? Tower, operating system, monitor, keyboard, mouse, desk pad, headset, anything else)**
 - 
->**How much storage do you need?**
+>**How much storage do you need? 1TB, 2TB, 4TB, something else?**
 - 
 >**Are you reusing any parts? Brands and models of the existing setup are appreciated.** 
 - 
