@@ -6,7 +6,7 @@
 - 
 >**What is your maximum budget?**
 - 
->**Are you okay with used parts?**
+>**Are you okay with used parts? If you’re not sure we can chat about the pros and cons.**
 - 
 >**What exactly needs to be included in the budget? (tower/operating system/monitor/keyboard/mouse/desk pad/headset/etc)**
 - 
