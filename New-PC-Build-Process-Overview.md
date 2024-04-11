@@ -8,7 +8,7 @@
    1. This includes assembly, bios update, os install, and driver install.
 1. Email all of the parts invoices to you for future warranty claims.
 ### Not included:
-- Tech support. The new computer is guaranteed to work flawlessly, if there are any issues out of the box I will take care of them for free.
+- Tech support. The new computer is guaranteed to work flawlessly, if there are any issues out of the box I will take care of them within 14 days for free.
 - Data backup or storage.
 - Custom water cooling for graphics cards.
 - I do not use cases with PCI express riser cables.
