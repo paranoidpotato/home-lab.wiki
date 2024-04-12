@@ -16,6 +16,10 @@
 | item | price | notes |
 |----------|----------|-------|
 | New PC Build | $100 | A fully working desktop ready to go |
+
+### Existing System Upgrade Pricing:
+| item | price | notes |
+|----------|----------|-------|
 | Total System Upgrade Bundle | $100 | This is the maximum cost when adding multiple upgrades listed below |
 | CPU Upgrade | $30 | |
 | Air Cooler Upgrade | $30 | |
