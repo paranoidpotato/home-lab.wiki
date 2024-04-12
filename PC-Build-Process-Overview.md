@@ -1,6 +1,6 @@
 ### You will:
 1. Fill out the [PC Build Questionaire](https://github.com/aesser11/home-lab/wiki/PC-Build-Questionnaire). Answer these question in whatever format works best for you (email, text, discord, whatever). 
-1. Send me a deposit up front. Cash, check, Venmo, PayPal.
+1. Send me a deposit up front for the parts plus $100 New PC Build Fee (listed in the table below) via Cash, check, Venmo, PayPal.
 ### I will:
 1. Purchase everything on your behalf.
 1. Build the PC and get it all updated ready to go out of the box. 
