@@ -20,7 +20,7 @@
 ### Existing System Upgrade Pricing:
 | item | price | notes |
 |----------|----------|-------|
-| Total System Upgrade Bundle | $100 | This is the maximum cost when adding multiple upgrades listed below |
+| Total System Upgrade Bundle | $100 | This is the maximum cost when bundling the individual upgrade options listed below |
 | CPU Upgrade | $30 | |
 | Air Cooler Upgrade | $30 | |
 | No LED AIO Liquid Cooler Upgrade | $40 | |
