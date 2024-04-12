@@ -4,7 +4,7 @@
 ### I will:
 1. Purchase everything on your behalf.
 1. Build the PC and get it all updated ready to go out of the box. 
-   1. This includes assembly, bios update, OS install, and driver install.
+   1. This includes assembly, bios update, OS install, driver install, and validation that everything works as expected.
 1. Email all of the parts invoices to you for future warranty claims.
 ### Not included:
 - Tech support. The new computer is guaranteed to work flawlessly, if there are any issues out of the box I will take care of them within 14 days for free.
