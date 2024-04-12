@@ -1,13 +1,13 @@
 ### You will:
 1. Fill out the [PC Build Questionaire](https://github.com/aesser11/home-lab/wiki/PC-Build-Questionnaire). Answer these question in whatever format works best for you (email, text, discord, whatever). 
 1. Send me a deposit up front for the parts plus $100 New PC Build Fee (listed in the table below) via Cash, check, Venmo, PayPal.
-1. Pick up the PC when it’s ready. (Alternatively I deliver and set it up at your place for $100). 
+1. Pick up the PC when it’s ready. (Alternatively I deliver and set it up at your place for an additional $100). 
 ### I will:
 1. Purchase everything on your behalf.
 1. Build the PC and get it all updated ready to go out of the box. 
    1. This includes assembly, bios update, OS install, driver install, and validation that everything works as expected.
 1. Email all of the parts invoices to you for future warranty claims.
-1. Optionally deliver and set it up at your place for $100. 
+1. Optionally deliver and set it up at your place for an additional $100. 
 ### Not included:
 - Tech support. The new computer is guaranteed to work flawlessly, if there are any issues out of the box I will take care of them within 14 days for free.
 - Data backup or storage.
