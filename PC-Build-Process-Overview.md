@@ -1,4 +1,6 @@
-### I’m happy to answer any questions you have! I offer free upgrade and build advice. 
+### Computers That Work 
+I’m happy to answer any questions you have! I offer free upgrade and build advice. 
+
 The general process for getting set up is as follows:
 
 ### You will:
