@@ -1,3 +1,6 @@
+### I’m happy to answer any questions you have! I offer free upgrade and build advice. 
+The general process for getting set up is as follows:
+
 ### You will:
 1. Fill out the [PC Build Questionaire](https://github.com/aesser11/home-lab/wiki/PC-Build-Questionnaire). Answer these question in whatever format works best for you (email, text, discord, whatever). 
 1. Send me a deposit up front for the parts I select on your behalf to fit your budget plus my $100 New PC Build Fee (listed in the table below) via Cash, check, Venmo, PayPal.
