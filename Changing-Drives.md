@@ -11,7 +11,7 @@
 * https://wiki.unraid.net/Replace_A_Cache_Drive
 
 ## Replacing a failed Data Drive
-* https://wiki.unraid.net/Replacing_a_Data_Drive
+* https://docs.unraid.net/legacy/FAQ/replacing-a-data-drive/
 
 
 
