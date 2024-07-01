@@ -13,7 +13,7 @@
 ## Replacing a failed Data Drive
 * https://docs.unraid.net/legacy/FAQ/replacing-a-data-drive/
 1. Stop the array
-1. Unassign the old drive if still assigned (to unassign, set it to No Device)
+1. Unassign the old drive if still assigned (to unassign, set it to `No Device`)
 1. Power down
 1. [ Optional ] Pull the old drive (you may want to leave it installed for Preclearing or testing)
 1. Install the new drive
