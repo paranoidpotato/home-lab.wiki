@@ -1,15 +1,3 @@
-## Replacing a parity drive
-* https://wiki.unraid.net/The_parity_swap_procedure
-
-## Replacing Multiple Data Drives with a Single Larger Drive
-* https://wiki.unraid.net/index.php/Replacing_Multiple_Data_Drives_with_a_Single_Larger_Drive
-
-## Removing old drives from the array
-* https://wiki.unraid.net/Shrink_array
-
-## Replace A Cache Drive
-* https://wiki.unraid.net/Replace_A_Cache_Drive
-
 ## Replacing a failed Data Drive
 * https://docs.unraid.net/legacy/FAQ/replacing-a-data-drive/
 1. Stop the array
@@ -23,7 +11,14 @@
 1. Put a check in the Yes, I'm sure checkbox (next to the information indicating the drive will be rebuilt), and click the `Start` button
 1. The rebuild will begin, with hefty disk activity on all drives, lots of writes on the new drive and lots of reads on all other drives 
 
+## Replacing a parity drive
+* https://wiki.unraid.net/The_parity_swap_procedure
 
+## Replacing Multiple Data Drives with a Single Larger Drive
+* https://wiki.unraid.net/index.php/Replacing_Multiple_Data_Drives_with_a_Single_Larger_Drive
 
+## Removing old drives from the array
+* https://wiki.unraid.net/Shrink_array
 
-
+## Replace A Cache Drive
+* https://wiki.unraid.net/Replace_A_Cache_Drive
