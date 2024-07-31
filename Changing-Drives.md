@@ -20,7 +20,7 @@
 
 This will trigger a Data-Rebuild
 
-The idea is to start the array temporarily with the drive “missing” so it changes from "disabled" to "emulated" status, then to stop it and "replace" the drive to get it back to "active" status.
+The idea is to start the array temporarily with the drive "missing" so it changes from "disabled" to "emulated" status, then to stop it and "replace" the drive to get it back to "active" status.
 
 ## Replacing a parity drive
 * https://wiki.unraid.net/The_parity_swap_procedure
