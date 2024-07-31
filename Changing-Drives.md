@@ -18,6 +18,8 @@
 1. stop the array again
 1. reassign the drive to the same slot. 
 
+This will trigger a Data-Rebuild
+
 The idea is to start the array temporarily with the drive “missing” so it changes from "disabled" to "emulated" status, then to stop it and "replace" the drive to get it back to "active" status.
 
 ## Replacing a parity drive
