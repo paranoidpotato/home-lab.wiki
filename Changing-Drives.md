@@ -11,6 +11,15 @@
 1. Put a check in the Yes, I'm sure checkbox (next to the information indicating the drive will be rebuilt), and click the `Start` button
 1. The rebuild will begin, with hefty disk activity on all drives, lots of writes on the new drive and lots of reads on all other drives 
 
+## Re-enabling a disabled disk
+1. Stop the array
+1. unassign the disk from the slot
+1. start the array in maintenance mode
+1. stop the array again
+1. reassign the drive to the same slot. 
+
+The idea is to start the array temporarily with the drive “missing” so it changes from "disabled" to "emulated" status, then to stop it and "replace" the drive to get it back to "active" status.
+
 ## Replacing a parity drive
 * https://wiki.unraid.net/The_parity_swap_procedure
 
