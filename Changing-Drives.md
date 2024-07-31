@@ -13,10 +13,10 @@
 
 ## Re-enabling a disabled disk
 1. Stop the array
-1. unassign the disk from the slot
-1. start the array in maintenance mode
-1. stop the array again
-1. reassign the drive to the same slot. 
+1. Unassign the disk from the slot
+1. Start the array in maintenance mode
+1. Stop the array again
+1. Reassign the drive to the same slot. 
 
 This will trigger a Data-Rebuild
 
