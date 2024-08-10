@@ -24,8 +24,8 @@ The idea is to start the array temporarily with the drive "missing" so it change
 
 
 ## Removing a drive from the array aka shrink array
-* https://docs.unraid.net/legacy/FAQ/shrink-array/#the-remove-drives-then-rebuild-parity-method
-* https://docs.unraid.net/legacy/FAQ/shrink-array/#the-clear-drive-then-remove-drive-method
+* [#the-remove-drives-then-rebuild-parity-method](https://docs.unraid.net/legacy/FAQ/shrink-array/#the-remove-drives-then-rebuild-parity-method)
+* [#the-clear-drive-then-remove-drive-method](https://docs.unraid.net/legacy/FAQ/shrink-array/#the-clear-drive-then-remove-drive-method)
 
 ## Replacing a parity drive
 * https://wiki.unraid.net/The_parity_swap_procedure
