@@ -5,6 +5,7 @@ Extract the archive from that download link to a location on your Windows system
 1. Erase the existing flash firmware, BIOS and SAS address with the command: `.\sas3flash.exe –o –e 6`
 1. Flash the IT firmware with the command: `.\sas3flash.exe -o -f SAS9305_24i_IT_P.bin`
 1. Optional: Flash the BIOS with the command: `.\sas3flash.exe -b mptsas3.rom`
+1. Optional: Flash the UEFI with the command: `.\sas3flash.exe -b mpt3x64.rom`
 1. Re-program the SAS Address with the command: `.\sas3flash.exe –o –sasadd <sasaddress>` where `<sasaddress>` is the value you recorded in step 2 EX: `500062b202b51cc0`.
 1. Re-check the 9305-24i to make sure it was updated by using the same command used in step 1. You should see the new firmware listed.
 
