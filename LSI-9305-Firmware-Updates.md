@@ -1,4 +1,4 @@
-Extract the archive from that download link to a location on your Windows system. In the extracted folder are sub-folders called `Firmware`, `sas3flash_win_x64_rel`, and `sasbios_rel`. Copy the `SAS9305_24i_IT_P.bin`, `sas3flash.exe`, and `mptsas3.rom` files from each folder respectively to another folder. The BIOS is optional.
+Extract the archive from that download link to a location on your Windows system. In the extracted folder are sub-folders called `Firmware`, `sas3flash_win_x64_rel`, and `sasbios_rel`. Copy the `SAS9305_24i_IT_P.bin`, `sas3flash.exe`, and `mptsas3.rom` files from each folder respectively to another folder. The BIOS is optional and only needed if you need to boot from drives attached to the HBA. It adds additional boot initialization time so only flash it if you know it's needed. 
 
 1. Validate that the sas3flash tool can see your 9305-24i with the command: `.\sas3flash.exe -listall`. If no adapters are found, you'll need to figure that out 1st.
 1. Use the command: `.\sas3flash.exe -o -listsasadd` to retrieve the SAS adapter address, similar to a MAC address on a NIC. Record the SAS address for future reference.
