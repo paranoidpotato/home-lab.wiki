@@ -53,5 +53,6 @@
 #### Other
 * [Mech Keys](https://github.com/aesser11/home-lab/wiki/Mech-Keys)
 * [NIC Firmware Updates](https://github.com/aesser11/home-lab/wiki/NIC-Firmware-Updates)
+* [LSI 9305 Firmware Updates](https://github.com/aesser11/home-lab/wiki/LSI-9305-Firmware-Updates)
 * [TeamViewer](https://github.com/aesser11/home-lab/wiki/TeamViewer)
 * [Sublime Text](https://github.com/aesser11/home-lab/wiki/SublimeText)
