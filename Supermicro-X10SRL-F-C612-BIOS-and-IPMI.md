@@ -10,6 +10,7 @@ after bmc reset change the following located in configuration tab (uncheck all 3
 ### PCIE Bifurcation 
 In the BIOS under `Advanced` -> `Chipset Configuration` -> `North Bridge` -> `IIO Configuration` -> `IIO1 Configuration` you can configure bifurcation on a per CPU PCIe Port (not PCIe Slot).
 - https://serverfault.com/questions/1155352/pcie-bifurcation-on-supermicro-x10srl-f
+- https://www.supermicro.com/manuals/motherboard/C612/MNL-1585.pdf
 
 (uncheck all 3 preserve options to update cleanly)
 * main
