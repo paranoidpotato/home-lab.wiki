@@ -1,8 +1,25 @@
-* move wifi to LAN net and setup dhcp reservation for all devices in need of static port outbound NAT mappings (2 ssids, separate 5GHz from 2.4GHz
+## How to connect to the USB console in case of emergency
+1. Connect the mini-usb to usb-a cable to the computer
+1. Run `ls -l /dev/cu.*` to get the device id of the pfsense system console
+   1. The device associated with the pfsense system console should look like `/dev/cu.usbserial-<id>`.
+1. Run `sudo screen /dev/cu.usbserial-<id> 115200`
+1. Login and follow the prompts
 
-* interface labels/diagram (OPT0 WAN, OPT1 LAN, OPT2 ServerDMZ, OPT3 n/a, OPT4, WLAN)
-* setup/config (rules, NAT, subnet(s), services (vpn, dhcp, dns, ntp)
+### Note
+If needed install the Silicon Labs CP210x USB to UART Bridge driver here [CP210x VCP for macOS](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers).
 
+### References
+https://docs.netgate.com/pfsense/en/latest/solutions/sg-3100/connect-to-console.html
+
+## Setting up a new device general steps
+Restore from backup is the best way to do this -> Services -> Auto Configuration Backup -> Restore - https://192.168.1.1/services_acb.php
+* setup dhcp reservation on 0-127 ips
+* set static nat outbound for dhcp space
+* set dhcp space for remaining 128-255 ips
+* set dns static mappings for lancache
+* disable dnssec (to allow cache poisoning which is for lancache)
 * email notifications require port `465`
-
-* references
+* set inbound firewall rules
+* enable wireguard vpn for remote management
+* enable ntp
+* enable auto backups
