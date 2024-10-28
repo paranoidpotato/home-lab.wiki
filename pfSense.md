@@ -2,9 +2,9 @@
 1. Connect the mini-usb to usb-a cable to the computer
 1. Launch a terminal window
 1. Run `ls -l /dev/cu.*` to get the device id of the pfsense system console
-   1. The device associated with the pfsense system console should look like `/dev/cu.usbserial-<id>`.
-1. Run `sudo screen /dev/cu.usbserial-<id> 115200`
-1. Login and follow the prompts
+   1. It should look like `/dev/cu.usbserial-<id>`.
+1. Run `sudo screen /dev/cu.usbserial-<id> 115200` with that id
+1. Login and follow the prompts to run whatever local command needed to restore the system.
 
 ### Note
 If needed install the Silicon Labs CP210x USB to UART Bridge driver here [CP210x VCP for macOS](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers).
