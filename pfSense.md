@@ -1,5 +1,6 @@
 ## How to connect to the SG-3100 USB console in case of emergency
 1. Connect the mini-usb to usb-a cable to the computer
+1. Launch a terminal window
 1. Run `ls -l /dev/cu.*` to get the device id of the pfsense system console
    1. The device associated with the pfsense system console should look like `/dev/cu.usbserial-<id>`.
 1. Run `sudo screen /dev/cu.usbserial-<id> 115200`
