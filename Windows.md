@@ -1,3 +1,8 @@
+## OOBE
+- create a local account
+- install drivers
+
+
 ## Steps
 ### Essential
 - disable privacy checkboxes
