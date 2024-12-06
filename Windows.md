@@ -1,6 +1,6 @@
 ## OOBE
 1. windows/OS
-   *. Disconnect from the network
+   * Disconnect from the network
    * Bypass network requirements
      * `shift` + `f10`
      * `OOBE\BYPASSNRO` 
