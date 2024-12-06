@@ -1,14 +1,14 @@
 ## OOBE
 1. windows/OS
-   * Disconnect from the network
+   *. Disconnect from the network
    * Bypass network requirements
      * `shift` + `f10`
-     * `OOBE\BYPASSNRO`
+     * `OOBE\BYPASSNRO` 
    * Run through OOBE
    * Create a local account
 1. install drivers
 1. configure windows
-   1. see config steps here -> https://github.com/aesser11/home-lab/wiki/Windows
+   * see config steps here -> https://github.com/aesser11/home-lab/wiki/Windows
 
 ## Random Fixes
 ### How to get the Windows N media pack update (for "N" versions of windows)
