@@ -6,6 +6,7 @@
    * enable XMP II (AMD EXPO aka AMP or DOCP)
    * disable or enforce power limits
    * disable armory crate
+   * set ASUS leds to normal when on and stealth when off
    * configure fans
    * disable csm
    * enable secure boot 
@@ -15,6 +16,7 @@
    * enable resizable bar (aka amd SAM)
    * enable intel GNA (ai coprocessor)
    * disable onboard graphics (if desired)
+
 4. install windows
    * How to bypass network requirements
    1. `shift` + `f10`
