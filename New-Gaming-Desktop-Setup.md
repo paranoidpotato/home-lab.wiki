@@ -17,7 +17,7 @@
    * enable intel GNA (ai coprocessor)
    * disable onboard graphics (if desired)
 
-4. install windows
+4. install windows/OS
    * Disconnect from the network
    * Create a local account
    * How to bypass network requirements
