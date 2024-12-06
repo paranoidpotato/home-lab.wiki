@@ -37,19 +37,18 @@
 * [pfSense](https://github.com/aesser11/home-lab/wiki/pfSense)
 * [Ubiquiti](https://github.com/aesser11/home-lab/wiki/Ubiquiti)
 * [10GbE+](https://github.com/aesser11/home-lab/wiki/10GbE)
-#### **Reimaging**
-* [Supermicro X10SRL-F C612 BIOS and IPMI](https://github.com/aesser11/home-lab/wiki/Supermicro-X10SRL-F-C612-BIOS-and-IPMI)
-* [Z390 BIOS](https://github.com/aesser11/home-lab/wiki/Z390-BIOS)
+#### **PC Building**
 * [New Gaming Desktop Setup](https://github.com/aesser11/home-lab/wiki/New-Gaming-Desktop-Setup)
 * [Windows](https://github.com/aesser11/home-lab/wiki/Windows)
-* [macOS](https://github.com/aesser11/home-lab/wiki/macOS)
-* [Android](https://github.com/aesser11/home-lab/wiki/Android)
 #### **Developer Notes**
 * [Removing Sensitive Commits](https://github.com/aesser11/home-lab/wiki/Removing-Sensitive-Commits)
 #### **Linux**
 * [Gaming on Linux](https://github.com/aesser11/home-lab/wiki/Gaming-on-Linux)
 * [Terraform](https://github.com/aesser11/home-lab/wiki/Terraform)
 #### Other
+* [Supermicro X10SRL-F C612 BIOS and IPMI](https://github.com/aesser11/home-lab/wiki/Supermicro-X10SRL-F-C612-BIOS-and-IPMI)
+* [Z390 BIOS](https://github.com/aesser11/home-lab/wiki/Z390-BIOS)
+* [macOS](https://github.com/aesser11/home-lab/wiki/macOS)
 * [Mech Keys](https://github.com/aesser11/home-lab/wiki/Mech-Keys)
 * [NIC Firmware Updates](https://github.com/aesser11/home-lab/wiki/NIC-Firmware-Updates)
 * [LSI 9305 Firmware Updates](https://github.com/aesser11/home-lab/wiki/LSI-9305-Firmware-Updates)
