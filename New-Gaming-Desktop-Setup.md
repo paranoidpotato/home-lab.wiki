@@ -16,19 +16,4 @@
    * enable resizable bar (aka amd SAM)
    * enable intel GNA (ai coprocessor)
    * disable onboard graphics (if desired)
-
-4. install windows/OS
-   * Disconnect from the network
-   * Create a local account
-   * How to bypass network requirements
-     * `shift` + `f10`
-     * `OOBE\BYPASSNRO`
-   * Run through OOBE
-5. install drivers
-6. configure windows
-   1. see config steps here -> https://github.com/aesser11/home-lab/wiki/Windows
-
-## Random Fixes
-### How to get the Windows N media pack update (for "N" versions of windows)
-- On Windows 10 N: Select the Start button, then select Settings > Apps > Apps and Features > Optional features > Add a feature. Find the Media Feature Pack in the list of available optional features.
-- On Windows 11 N: Select the Start button, then select Settings > Apps > Optional features. Select View features next to Add an optional feature, and then select the Media Feature Pack in the list of available optional features.
+1. install OS
