@@ -1,4 +1,4 @@
-## remove power/duration limits
+## Remove Power/Duration Limits
 Extreme tweaker\external digi+ power control
   * cpu current capability -> max
 
