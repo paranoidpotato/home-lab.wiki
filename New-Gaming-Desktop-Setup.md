@@ -11,7 +11,7 @@
    * enable secure boot 
    * set post timeout to 1s
    * disable network pxe boot
-   * enable virtualization
+   * enable virtualization (vtd and vmx)
    * enable resizable bar (aka amd SAM)
    * enable intel GNA (ai coprocessor)
    * disable onboard graphics (if desired)
