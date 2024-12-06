@@ -18,13 +18,14 @@
    * disable onboard graphics (if desired)
 
 4. install windows
+   * Disconnect from the network
+   * Create a local account
    * How to bypass network requirements
-   1. `shift` + `f10`
-   1. `OOBE\BYPASSNRO`
+     * `shift` + `f10`
+     * `OOBE\BYPASSNRO`
+   * Run through OOBE
 5. install drivers
-## Optional
-6. update windows
-7. configure windows
+6. configure windows
    1. see config steps here -> https://github.com/aesser11/home-lab/wiki/Windows
 
 ## Random Fixes
