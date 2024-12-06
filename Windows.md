@@ -107,7 +107,6 @@ Set-ItemProperty -Path $path -Name "CpuPriorityClass" -Type DWord -Value 6 -Forc
 | `minecraft java` | https://launcher.mojang.com/download/MinecraftInstaller.msi | |
 | `github-desktop` | https://central.github.com/deployments/desktop/desktop/latest/win32 | |
 | `spotify` | https://download.scdn.co/SpotifySetup.exe | |
-| `teamviewer` | https://download.teamviewer.com/download/TeamViewer_Setup_x64.exe whitelist my account, disable random password generation, assign to my account, anything else? | steps |
 | manual download | manual download | manual download | 
 | `vlc` | https://www.videolan.org/vlc/download-windows.html | |
 | `goggalaxy` | https://www.gog.com/galaxy | |
