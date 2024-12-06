@@ -14,32 +14,20 @@ Set-Service DiagTrack -Status Stopped -ErrorAction Ignore
 ``` powershell 
 Set-TimeZone -Name "Central Standard Time"
 ```
-- [install essential 3rd party apps](https://github.com/aesser11/windows-reimage-script/wiki/Manual-Steps#essential-manual)
 - uninstall trash apps (appx package commands)
-  - restart & validate
+- [install essential 3rd party apps](https://github.com/aesser11/windows-reimage-script/wiki/Manual-Steps#essential-manual)
 
 ***
 
 ### Personal
+- set background, lock screen, and login photo
+- settings -> display -> enable hardware accelerated gpu scheduling
+- settings -> display -> enable variable refresh rate
+- settings -> display -> enable optimizations for windowed games
+- disable show sync provider notifications
+- configure task manager
 - disable mouse acceleration
 - move taskbar to left
-- [install 3rd party apps](https://github.com/aesser11/windows-reimage-script/wiki/Manual-Steps#3rd-party-app-list)
-- configure 3rd party apps
-  - teamviewer: whitelist my account, disable random password generation, assign to my account, anything else? 
-  - disable GeForce Experience game optimization & in-game overlay (install bundled w/ nvidia drivers)
-- set default apps
-  - default browser (fix edge links >.<)
-- modify windows features
-  - install windows sandbox & subsystem for linux && uninstall psv2 & smbv1
-``` powershell
-Enable-WindowsOptionalFeature -Online -FeatureName "Microsoft-Windows-Subsystem-Linux" -NoRestart
-Enable-WindowsOptionalFeature -Online -FeatureName "Containers-DisposableClientVM" -All -NoRestart
-Disable-WindowsOptionalFeature -Online -FeatureName "MicrosoftWindowsPowerShellV2" -NoRestart
-Disable-WindowsOptionalFeature -Online -FeatureName "MicrosoftWindowsPowerShellV2Root" -NoRestart
-Disable-WindowsOptionalFeature -Online -FeatureName "SMB1Protocol" -NoRestart
-Disable-WindowsOptionalFeature -Online -FeatureName "SMB1Protocol-Client" -NoRestart
-Disable-WindowsOptionalFeature -Online -FeatureName "SMB1Protocol-Server" -NoRestart
-```
 - set power profile (balanced) 
 ``` powershell 
 powercfg -setactive 381b4222-f694-41f0-9685-ff5bb260df2e
@@ -53,27 +41,33 @@ Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)
 Power Scheme GUID: 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c  (High Performance)
 Power Scheme GUID: e9a42b02-d5df-448d-aa00-03f14749eb61  (Ultimate Performance)
 ```
+- modify windows features
+  - install windows sandbox & subsystem for linux && uninstall psv2 & smbv1
+``` powershell
+Enable-WindowsOptionalFeature -Online -FeatureName "Microsoft-Windows-Subsystem-Linux" -NoRestart
+Enable-WindowsOptionalFeature -Online -FeatureName "Containers-DisposableClientVM" -All -NoRestart
+Disable-WindowsOptionalFeature -Online -FeatureName "MicrosoftWindowsPowerShellV2" -NoRestart
+Disable-WindowsOptionalFeature -Online -FeatureName "MicrosoftWindowsPowerShellV2Root" -NoRestart
+Disable-WindowsOptionalFeature -Online -FeatureName "SMB1Protocol" -NoRestart
+Disable-WindowsOptionalFeature -Online -FeatureName "SMB1Protocol-Client" -NoRestart
+Disable-WindowsOptionalFeature -Online -FeatureName "SMB1Protocol-Server" -NoRestart
+```
 
 - disable local intranet file warnings
 - set launch new folder windows to this pc
 - show hidden files/folders
 - show file extensions
-- disable show sync provider notifications
-- configure task manager
 - disable xbox in-game overlay
-- set background, lock screen, and login photo
 - map network drives
 - pin %username% github and watch to quick access
-- settings -> display -> enable hardware accelerated gpu scheduling
-- settings -> display -> enable variable refresh rate
-- settings -> display -> enable optimizations for windowed games
 - Create Reg Key for steam.exe `above normal` processing priority to engage all cpu threads for game installs on intel big.LITTLE based cpus
 ``` powershell
 $path="HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Image File Execution Options\steam.exe\PerfOptions"
 if (!(Test-Path $path)) { New-Item -Path $path -Force }
 Set-ItemProperty -Path $path -Name "CpuPriorityClass" -Type DWord -Value 6 -Force
-
 ```
+- [install 3rd party apps below](https://github.com/aesser11/windows-reimage-script/wiki/Manual-Steps#3rd-party-app-list)
+- set default browser (fix edge links >.<)
 
 ***
 
