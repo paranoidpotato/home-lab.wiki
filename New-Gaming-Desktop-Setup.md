@@ -16,5 +16,6 @@
    * enable resizable bar (aka AMD SAM)
    * enable intel GNA (ai coprocessor)
    * disable onboard graphics (if desired)
+   * create and save a profile
 1. install OS
    * Windows --> https://github.com/aesser11/home-lab/wiki/Windows
