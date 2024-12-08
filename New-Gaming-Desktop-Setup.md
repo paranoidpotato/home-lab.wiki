@@ -12,8 +12,8 @@
    * enable secure boot 
    * set post timeout to 1s
    * disable network pxe boot
-   * enable virtualization (vtd and vmx)
-   * enable resizable bar (aka amd SAM)
+   * enable virtualization (Intel `vtd` and `vmx` or AMD `vsm`)
+   * enable resizable bar (aka AMD SAM)
    * enable intel GNA (ai coprocessor)
    * disable onboard graphics (if desired)
 1. install OS
