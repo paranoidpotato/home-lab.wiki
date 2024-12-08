@@ -8,7 +8,7 @@
    * Create a local account
 1. install drivers
 1. configure windows
-   * see config steps here -> https://github.com/aesser11/home-lab/wiki/Windows
+   * start with the config steps below -> https://github.com/aesser11/home-lab/wiki/Windows#Steps
 
 ## Random Fixes
 ### How to get the Windows N media pack update (for "N" versions of windows)
