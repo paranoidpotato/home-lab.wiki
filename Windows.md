@@ -32,6 +32,7 @@ Set-Service DiagTrack -Status Stopped -ErrorAction Ignore
 ``` powershell 
 Set-TimeZone -Name "Central Standard Time"
 ```
+- create a system restore snapshot 
 - uninstall trash apps (appx package commands)
 - [install essential 3rd party apps](https://github.com/aesser11/windows-reimage-script/wiki/Manual-Steps#essential-manual)
 
