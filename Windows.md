@@ -7,14 +7,8 @@
    * Run through OOBE
    * Create a local account
 1. install drivers
-1. configure windows
-   * start with the config steps below -> https://github.com/aesser11/home-lab/wiki/Windows#Steps
-
-## Random Fixes
-### How to get the Windows N media pack update (for "N" versions of windows)
-- On Windows 10 N: Select the Start button, then select Settings > Apps > Apps and Features > Optional features > Add a feature. Find the Media Feature Pack in the list of available optional features.
-- On Windows 11 N: Select the Start button, then select Settings > Apps > Optional features. Select View features next to Add an optional feature, and then select the Media Feature Pack in the list of available optional features.
-
+1. connect to the network
+1. configure windows below 
 
 ## Steps
 ### Essential
@@ -122,6 +116,11 @@ Set-ItemProperty -Path $path -Name "CpuPriorityClass" -Type DWord -Value 6 -Forc
 | `ninite` | https://ninite.com | |
 
 ***
+
+## Random Windows Fixes
+### How to get the Windows N media pack update (for "N" versions of windows)
+- On Windows 10 N: Select the Start button, then select Settings > Apps > Apps and Features > Optional features > Add a feature. Find the Media Feature Pack in the list of available optional features.
+- On Windows 11 N: Select the Start button, then select Settings > Apps > Optional features. Select View features next to Add an optional feature, and then select the Media Feature Pack in the list of available optional features.
 
 ## References
 * old powershell code
