@@ -9,7 +9,7 @@
 1. install drivers
 1. connect to the network
 1. configure windows below 
-1. download files here
+1. download setup shortcut files here - https://github.com/aesser11/computers-that-work/archive/refs/heads/main.zip
 
 ## Steps
 ### Essential
