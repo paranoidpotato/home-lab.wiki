@@ -9,6 +9,7 @@
 1. install drivers
 1. connect to the network
 1. configure windows below 
+1. download files here
 
 ## Steps
 ### Essential
