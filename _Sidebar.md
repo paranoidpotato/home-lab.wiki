@@ -40,6 +40,7 @@
 #### **PC Building**
 * [New Gaming Desktop Setup](https://github.com/aesser11/home-lab/wiki/New-Gaming-Desktop-Setup)
 * [Windows](https://github.com/aesser11/home-lab/wiki/Windows)
+* [Extracting Windows Key](https://github.com/aesser11/home-lab/wiki/Extracting-Windows-Key)
 #### **Developer Notes**
 * [Removing Sensitive Commits](https://github.com/aesser11/home-lab/wiki/Removing-Sensitive-Commits)
 #### **Linux**
