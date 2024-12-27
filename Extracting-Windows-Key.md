@@ -35,6 +35,6 @@ End Function
 ```
 
 ## Run this command to to uninstall the key from the system
-This is for OEM keys so they can be used elsewhere
-
-`slmgr /upk <insertkeyhere>`
+This is for OEM keys so they can be used elsewhere. If there's an error with the key in the command, try the second one without the key.
+- `slmgr /upk <insertkeyhere>`
+   - `slmgr /upk`
