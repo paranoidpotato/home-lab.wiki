@@ -4,7 +4,7 @@ Run in a powershell or cmd window
 1. `wmic path softwarelicensingservice get OA3xOriginalProductKey`
 
 ## Registry Options
-save the following as a .vbs script
+save the following as a `.vbs` script
 ``` ps1
 Set WshShell = CreateObject("WScript.Shell")
 MsgBox ConvertToKey(WshShell.RegRead("HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\DigitalProductId"))
