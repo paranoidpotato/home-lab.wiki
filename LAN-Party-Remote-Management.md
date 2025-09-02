@@ -1,6 +1,9 @@
 ## Setting Up A New Machine (Windows)
 1. Enable Wake On LAN (aka whatever Asus called it)
 1. Install OpenSSH Server - Settings -> System -> Optional features -> Search and add `OpenSSH Server` - [Windows Guide](https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh_install_firstuse?tabs=gui&pivots=windows-11)
+   1. Enable service to start automatically
+   1. Setup public key
+   1. 
 
 # --- extras --- 
 1. Set a computer name 
