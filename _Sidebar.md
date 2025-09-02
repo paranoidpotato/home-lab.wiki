@@ -41,6 +41,7 @@
 * [New Gaming Desktop Setup](https://github.com/aesser11/home-lab/wiki/New-Gaming-Desktop-Setup)
 * [Windows](https://github.com/aesser11/home-lab/wiki/Windows)
 * [Extracting Windows Key](https://github.com/aesser11/home-lab/wiki/Extracting-Windows-Key)
+* [LAN Party Remote Management](https://github.com/aesser11/home-lab/wiki/LAN-Party-Remote-Management)
 #### **Developer Notes**
 * [Removing Sensitive Commits](https://github.com/aesser11/home-lab/wiki/Removing-Sensitive-Commits)
 #### **Linux**
