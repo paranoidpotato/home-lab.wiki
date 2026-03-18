@@ -5,8 +5,8 @@
    1. Equipment ID | `iONT320505X`
    1. Hardware Version | `BGW320-505_2.2`
    1. Sync Circuit Pack Version | `check`
-   1. Software Version A | `<current version from AT&T BGW device page 3.47.0`
-   1. Software Version B | `<current version from AT&T BGW device page 3.47.0`
+   1. Software Version A | `<current version from AT&T BGW device page 6.34.7`
+   1. Software Version B | `<current version from AT&T BGW device page 6.34.7`
    1. MIB File | `/etc/mibs/prx300_1U.ini`
    1. ISP Fixes tab -> enable Fix VLANs 
 
