@@ -46,7 +46,7 @@
 * [LAN Party Remote Management](https://github.com/aesser11/home-lab/wiki/LAN-Party-Remote-Management)
 #### **Developer Notes**
 * [Removing Sensitive Commits](https://github.com/aesser11/home-lab/wiki/Removing-Sensitive-Commits)
-* [AI Development - OSN Claude Code Setup](https://github.com/aesser11/home-lab/wiki/OSN-Claude-Code-Setup)
+* [AI Development - OSN Claude Code Setup](https://github.com/aesser11/home-lab/wiki/AI-Development-‐-OSN-Claude-Code-Setup)
 
 #### **Linux**
 * [Gaming on Linux](https://github.com/aesser11/home-lab/wiki/Gaming-on-Linux)
