@@ -1,11 +1,9 @@
-Michelle Thorsell
+# Michelle Thorsell
 
 Agent vs single feature
 - Instead of "code this thing for me" it's "solve this problem for me"
 
-Claude code is optimized for anthropic models -- similar to cursor but for those models
-
-"enterprise first" designed for enticing corpos
+Claude code is optimized for anthropic models -- similar to cursor but for those models. "enterprise first" designed for enticing corpos.
 
 Claude code runs in all stages of the SDLC
 1. Discover
@@ -16,7 +14,7 @@ Claude code runs in all stages of the SDLC
 
 Other phases (intermediate is like mce servers/github actions) (advanced is more)
 
-Getting started intro 
+# Getting started intro 
 
 - Model selection
   - Opus 4.7 (4.8 is latest) - most capable
