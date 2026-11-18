@@ -34,6 +34,7 @@
 * [Increasing the Log Size](https://github.com/aesser11/home-lab/wiki/Increasing-the-Log-Size)
 * [Reinstalling w/ Config](https://github.com/aesser11/home-lab/wiki/Reinstalling-w-Config)
 * [Command Line](https://github.com/aesser11/home-lab/wiki/Command-Line)
+* [Clearing Space for Updates](https://github.com/aesser11/home-lab/wiki/Clearing-Space-for-Updates)
 #### [Network](https://github.com/aesser11/home-lab/wiki/Network)
 * [pfSense](https://github.com/aesser11/home-lab/wiki/pfSense)
 * [XGS PON Stick](https://github.com/aesser11/home-lab/wiki/XGS-PON-Stick)
